@@ -236,6 +236,11 @@ h3.fasl .ar{text-align:right;text-align-last:right}
  main:has(.dengan-samping){max-width:min(990px,calc(100% - 264px));margin-left:max(0px,calc((100% - 264px - 990px)/2));margin-right:0}
  .samping{width:264px;padding:14px 12px 90px}
  .samping button{font-size:12px}
+ .samping h3.srubu{font-size:11px;font-weight:700;color:var(--redup);text-transform:uppercase;margin:12px 0 2px}
+ .samping details{border-bottom:1px solid var(--garis)}
+ .samping summary{cursor:pointer;padding:6px 2px;font-size:12px;line-height:1.4;font-weight:600;color:var(--aksen)}
+ .samping details[open]>summary{font-weight:800}
+ .samping details button{padding:5px 6px 5px 14px;min-height:30px}
  .dok{right:272px}
 }
 </style>
@@ -360,11 +365,17 @@ const mp3Bab=g=>!MEDIA&&TEKS?'':`<div class="mp3"><span class="tanda">MP3 bab in
 function unduhMp3(){const g=H[halaman];if(!DL||!g)return;kabar('Menyiapkan MP3…');
  ambil(MEDIA+'mp3/'+g.n+'.mp3').then(r=>r.blob()).then(d=>DL.save({filename:'Mukhtashar Minhaj - '+g.id.replace(/[\\/:*?"<>|]/g,'').slice(0,80)+'.mp3',data:d}))
  .then(()=>kabar('MP3 disimpan'),e=>kabar(e&&e.code==='declined'?'Unduhan dibatalkan':'MP3 belum bisa diunduh di sini'))}
-function baca(n){const g=H[n],ada=S.b.includes(String(g.i));
+/* daftar isi samping: seluruh kitab; hanya kitab yang dibaca yang terbuka */
+function sampingIsi(g){const nama=x=>esc(S.m=='a'?arab(x.ar):(x.id||x.ar));
+ return D.toc.map(t=>{if(t.rubu)return`<h3 class="srubu">${nama(t)}</h3>`;
+  const h0=H[HL(t.pemb?t.i:(t.sub.find(x=>x.demo)||{}).i)];if(!h0)return'';
+  return`<details${h0.pdf===g.pdf?' open':''}><summary>${nama(t)}</summary>${H.filter(x=>x.pdf===h0.pdf).map(x=>`<button data-b="${x.i}"${x===g?' class="kini" aria-current="page"':''}>${esc(S.m=='a'?x.ar:x.id)}</button>`).join('')}</details>`}).join('')}
+function geserSamping(){const a=$('.samping'),k=a&&a.querySelector('.kini');if(k&&a.clientHeight)a.scrollTop=Math.max(0,k.offsetTop-a.clientHeight/3)}
+function baca(n){const g=H[n],ada=S.b.includes(String(g.i));setTimeout(geserSamping);
  const nav=(k,cls,lbl)=>{const x=H[k];return x?`<button class="${cls}" data-b="${x.i}"><small>${lbl}</small><span>${esc(S.m=='a'?x.ar:x.id)}</span></button>`:'<button style="visibility:hidden"></button>'};
  const sek=H.filter(x=>x.pdf===g.pdf),no=sek.indexOf(g)+1;
  const geser=(k,ikon,lbl)=>H[k]?`<button data-b="${H[k].i}">${ik(ikon)}<span>${lbl}</span></button>`:`<button disabled>${ik(ikon)}<span>${lbl}</span></button>`;
- const samping=`<aside class="samping"><h2>Daftar Isi</h2><p class="tanda">Bagian ${no} dari ${sek.length} dalam kitab ini</p><div class="jalur"><i style="width:${no/sek.length*100}%"></i></div>${sek.map(x=>`<button data-b="${x.i}"${x===g?' class="kini"':''}>${esc(S.m=='a'?x.ar:x.id)}</button>`).join('')}<p class="tanda">${S.b.length} penanda</p><button data-x="bintang">Buka daftar tersimpan</button></aside>`;
+ const samping=`<aside class="samping"><h2>Daftar Isi</h2><p class="tanda">Bagian ${no} dari ${sek.length} dalam kitab ini</p><div class="jalur"><i style="width:${no/sek.length*100}%"></i></div>${sampingIsi(g)}<p class="tanda">${S.b.length} penanda</p><button data-x="bintang">Buka daftar tersimpan</button></aside>`;
  const dok=`<nav class="dok" aria-label="Pindah bab">${geser(n-1,'kiri','Sebelum')}<button class="${ada?'on':''}" data-x="star">${ik('bintang')}<span>Tandai</span></button><button class="hitung" data-x="isi" aria-label="Bab ${no} dari ${sek.length}, buka daftar isi">Bab ${no} / ${sek.length}</button><a data-x="wa" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(ringkas(g))}">${ik('bagikan')}<span>Bagikan</span></a>${geser(n+1,'kanan','Lanjut')}</nav>`;
  return `<div class="dengan-samping"><div class="kicker">Bacaan Maktabah</div><div class="judulbab">${g.kid!==g.id?`<div class="induk">${esc(g.kid)}</div>`:''}<p class="ar">${esc(arab(g.ar))}</p><h1 class="kecil">${esc(g.id)}</h1></div>
  ${mp3Bab(g)}${lembaran(g)}<div class="navbab">${nav(n-1,'','‹ Sebelumnya')}${nav(n+1,'lanjut','Selanjutnya ›')}</div></div>${samping}${dok}`}
