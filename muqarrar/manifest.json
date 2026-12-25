@@ -2,7 +2,7 @@
  "aplikasi": "muqarrar",
  "sumber": "markazinayah.com/muqarrar-data-terjemahan-N/",
  "total_berkas": 47,
- "total_byte": 37877845,
+ "total_byte": 38249563,
  "total_kunci": 982,
  "berkas": [
   {
@@ -145,9 +145,9 @@
   },
   {
    "berkas": "data-terjemahan-3-bagian2.json",
-   "byte": 2759647,
+   "byte": 3131365,
    "kunci": 5,
-   "sha256": "2be144dbdb544141bc64356e9c2c6c53b126a5a4cdfcdecf47dba4a0227cf871"
+   "sha256": "b8e938fee4becf3bce65cd821b5139eb3ef7e38afcc604af1607aa58a7b3d35c"
   },
   {
    "berkas": "data-terjemahan-3-bagian3.json",

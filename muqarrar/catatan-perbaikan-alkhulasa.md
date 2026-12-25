@@ -10,3 +10,11 @@
 - Untuk Claude: sambungkan data ini ke pembaca Muqarrar sekali jalan;
   WordPress tidak diubah oleh Muse. Uji URL jsDelivr terpin sebelum
   dipasang (repo >50 MB, sebagian berkas bisa 403; pakai @main bila 403).
+
+## Perbaikan Syarah Nazham Al-Ajurrumiyyah (25 Des 2026)
+- Kunci `kitab-sharh-nazm-alajurrumiyya` di `data-terjemahan-3-bagian2.json`
+  diperbarui: seluruh 172 halaman diterjemahkan ulang dari PDF Arab asli
+  (154 bait berharakat + terjemahan per bait, diagram diuraikan).
+- Verifikasi 172 section berurutan; 94 catatan ragu, terpenting hlm 169
+  (bait 153 bi-hubb Ahmad vs syarah bi-jah Muhammad, dipertahankan cetakan)
+  — perlu Tim Ilmiah sebelum tayang.
