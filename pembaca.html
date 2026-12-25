@@ -200,7 +200,8 @@ h3.fasl .ar{text-align:right;text-align-last:right}
 .lembar .kp{background:var(--lembut);padding:6px 8px 6px 14px;border:0}
 .lembar .kp b{font-size:15px}
 .lembar .kp .ikon{width:34px;height:34px;min-height:34px;border:1px solid var(--garis);border-radius:9px;background:var(--kartu)}
-.lembar .gulir{padding:8px 12px 20px}
+.lembar .gulir{padding:8px 12px 20px;overflow-x:hidden}
+.cetak label{min-width:0;width:100%}.cetak label select{width:0}
 .tab{display:flex;gap:6px;margin:2px 0 10px}
 .tab button{flex:1;min-height:34px;padding:2px 6px;font-size:12px;font-weight:700}
 .tab button[aria-pressed=true]{background:var(--hijau);color:#fff}
@@ -401,7 +402,7 @@ function panel(){return pil('Huruf Arab','sa',[['-','A−'],['+','A+']])+pil('Hu
 +pil('Jenis huruf','fa',[['Amiri','Amiri'],['Noto Naskh Arabic','Naskh'],['Scheherazade New','Syahrazad']])
 +pil('Warna','w',[['hijau','Hijau'],['tembaga','Tembaga']])
 +pil('Harakat','h',[[1,'Tampil'],[0,'Sembunyi']])+pil('Catatan & derajat','k',[[1,'Tampil'],[0,'Sembunyi']])+'<p class="tanda">Harakat hasil bacaan konteks, belum dimurajaah.</p>'}
-function lembar(j,isi){const k=$('.atas');if(k&&k.offsetHeight)document.documentElement.style.setProperty('--atas',k.offsetHeight+'px');$('#lj').textContent=j;$('#lg').innerHTML=isi;$('#lembar').hidden=$('#tirai').hidden=false}
+function lembar(j,isi){const k=$('.atas');if(k&&k.offsetHeight)document.documentElement.style.setProperty('--atas',k.offsetHeight+'px');$('#lj').textContent=j;$('#lg').innerHTML=isi;$('#lg').scrollTop=0;$('#lembar').hidden=$('#tirai').hidden=false}
 function tutup(){$('#lembar').hidden=$('#tirai').hidden=true}
 let halaman=-1;
 function tampil(){
