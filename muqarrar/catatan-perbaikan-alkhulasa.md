@@ -39,3 +39,11 @@ jangan tayang sebelum diputuskan redaksi penjelasnya.
   tanpa ihram) — perlu Tim Ilmiah. Daftar kitab kaku Claude tuntas.
 - Murajaah catatan Irsyad j4: 157 catatan, 124 dipertahankan, 22 koreksi
   dibetulkan, 11 pertanyaan Tim Ilmiah (terpenting hlm 190 muhriman).
+
+## Murajaah penuh Muse 2 + penerapan (25 Des 2026)
+1.504/1.504 halaman dimurajaah Muse 2; 290 dari 291 butir koreksi
+diterapkan penuh (satu sapuan Kemenag Al-Khulashah 351–421 hanya contoh
+yang disebut namanya). 43 item ragu diputuskan langsung pola pengguna:
+tulis apa adanya sesuai cetakan, beserta keterangannya. Tambahan Claude
+376 kutipan (14 halaman data) sudah diambil ulang dari WordPress dan
+masuk repo, penanda Yusuf:72/Zamzam/Wa qala lulus.
