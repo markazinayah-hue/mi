@@ -18,3 +18,9 @@
 - Verifikasi 172 section berurutan; 94 catatan ragu, terpenting hlm 169
   (bait 153 bi-hubb Ahmad vs syarah bi-jah Muhammad, dipertahankan cetakan)
   — perlu Tim Ilmiah sebelum tayang.
+
+## Perbaikan Mujaz Al-Kalam 'ala 'Umdat Al-Ahkam (25 Des 2026)
+- Kunci `kitab-mujaz-alkalam-umda` di `data-terjemahan-4.json` diperbarui:
+  seluruh 545 halaman diterjemahkan ulang dari PDF Arab asli.
+- Verifikasi 545 section berurutan; 84 catatan ragu, terpenting hlm 140,
+  161, 256, 351, 492 — perlu Tim Ilmiah sebelum tayang.
