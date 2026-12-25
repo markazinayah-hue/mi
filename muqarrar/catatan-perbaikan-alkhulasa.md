@@ -37,3 +37,5 @@ jangan tayang sebelum diputuskan redaksi penjelasnya.
 - Kunci `kitab-irshad-alkiram-j4` di `data-terjemahan-5.json`: 556 halaman
   diterjemahkan ulang. Catatan ragu terpenting hlm 190 (muhriman vs konteks
   tanpa ihram) — perlu Tim Ilmiah. Daftar kitab kaku Claude tuntas.
+- Murajaah catatan Irsyad j4: 157 catatan, 124 dipertahankan, 22 koreksi
+  dibetulkan, 11 pertanyaan Tim Ilmiah (terpenting hlm 190 muhriman).
