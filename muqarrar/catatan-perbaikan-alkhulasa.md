@@ -24,3 +24,16 @@
   seluruh 545 halaman diterjemahkan ulang dari PDF Arab asli.
 - Verifikasi 545 section berurutan; 84 catatan ragu, terpenting hlm 140,
   161, 256, 351, 492 — perlu Tim Ilmiah sebelum tayang.
+
+## Murajaah catatan ragu + dalil (25 Des 2026)
+215 catatan tiga kitab dicek ke naskah Arab asli: 172 dipertahankan
+(kejanggalan cetakan), 32 koreksi terjemah kami dibetulkan (terpenting
+Al-Khulashah hlm 247 rujukan ayat Al-Qashash:78; Ajurrumiyyah hlm 26/120/130;
+Mujaz hlm 91 nomor Bukhari 827), 11 pertanyaan Tim Ilmiah — terpenting
+Ajurrumiyyah hlm 169 bait 153 bi-hubb Ahmad vs syarah bi-jah Muhammad,
+jangan tayang sebelum diputuskan redaksi penjelasnya.
+
+## Perbaikan Irsyad Al-Kiram jilid 4 (25 Des 2026)
+- Kunci `kitab-irshad-alkiram-j4` di `data-terjemahan-5.json`: 556 halaman
+  diterjemahkan ulang. Catatan ragu terpenting hlm 190 (muhriman vs konteks
+  tanpa ihram) — perlu Tim Ilmiah. Daftar kitab kaku Claude tuntas.
