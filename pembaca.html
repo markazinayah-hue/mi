@@ -218,6 +218,24 @@ h3.fasl .ar{text-align:right;text-align-last:right}
  .samping button.kini{background:var(--lembut);color:var(--aksen);font-weight:700;border-left:3px solid var(--aksen);border-radius:8px}
  .dok{right:288px}
 }
+/* desktop: mengikuti pembaca Maktabah (kolom 920, teks 18px, kotak judul, daftar isi 264); HP tetap */
+@media (min-width:900px){
+ .baris,.alatbar{max-width:none;padding-left:14px;padding-right:14px}
+ main{max-width:990px;padding:18px 35px 104px}
+ .id{font-size:calc(18px*var(--si));line-height:1.8;margin-top:8px}
+ .judulbab{border-radius:0 12px 12px 0;padding:13px 15px;margin-bottom:24px}
+ .judulbab h1,.judulbab h1.kecil{font-size:25px}
+ h3.fasl{font-size:24px;margin-top:30px}
+ .derajat{font-size:14px}
+ .cat{font-size:15px}
+ .dok{max-width:980px}
+}
+@media (min-width:1100px){
+ .dengan-samping{padding-right:264px}
+ .samping{width:264px;padding:14px 12px 90px}
+ .samping button{font-size:12px}
+ .dok{right:272px}
+}
 </style>
 </head>
 <body class="m-d">
