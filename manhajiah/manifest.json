@@ -1,0 +1,153 @@
+{
+ "aplikasi": "manhajiah",
+ "sumber": "markazinayah.com/alaql-data-*/",
+ "total_berkas": 24,
+ "total_byte": 10590566,
+ "total_kunci": 239,
+ "berkas": [
+  {
+   "berkas": "alaql-data-biografi-kursus.json",
+   "byte": 18628,
+   "kunci": 8,
+   "sha256": "cc3f7e02f0c897d0f57728031dbf925c6832bbfdbaf4e246f53be62312b7a6a4"
+  },
+  {
+   "berkas": "alaql-data-kitab-1.json",
+   "byte": 184477,
+   "kunci": 3,
+   "sha256": "87c49cb841ce5cf4fa8031615c3b3d170cf345f982ecbe3aef9f84de5e6bea06"
+  },
+  {
+   "berkas": "alaql-data-kitab-2.json",
+   "byte": 369207,
+   "kunci": 3,
+   "sha256": "2c8e45c68659e344b00f312f573b75450c2dbba891eac1199b37cfdc013a144b"
+  },
+  {
+   "berkas": "alaql-data-kitab-3.json",
+   "byte": 468736,
+   "kunci": 3,
+   "sha256": "68549e78644dfd57ec34f41c11f0b6aba4caff47384e40e266da17a8e046e130"
+  },
+  {
+   "berkas": "alaql-data-kitab-4.json",
+   "byte": 516435,
+   "kunci": 3,
+   "sha256": "54e6708c50e8eeb2f56cce633bda77e2470279b26fb4a62c88667fd5099ec392"
+  },
+  {
+   "berkas": "alaql-data-kitab-5.json",
+   "byte": 396773,
+   "kunci": 3,
+   "sha256": "f2869f87a8ec1e3884499775c02d2641a7f249038caa0447f23bdf32641a1ccc"
+  },
+  {
+   "berkas": "alaql-data-kitab-6.json",
+   "byte": 1190277,
+   "kunci": 3,
+   "sha256": "93dabaad2e96274aac4bfded098250b8802d7cf310499327b73bd69eb3289a7a"
+  },
+  {
+   "berkas": "alaql-data-kitab-7.json",
+   "byte": 1531412,
+   "kunci": 3,
+   "sha256": "0be42f939290d6df2b33f2b37c0a0dac56c77705149e48569caa13958bba4d92"
+  },
+  {
+   "berkas": "alaql-data-kitab-8.json",
+   "byte": 1588785,
+   "kunci": 1,
+   "sha256": "203f79b896702b9643fe50ad0ff24781b1a9279ad676eef421a0ab7f25148790"
+  },
+  {
+   "berkas": "alaql-data-kitab-9.json",
+   "byte": 2506018,
+   "kunci": 1,
+   "sha256": "25a3d575e08d5df2d75b31bb638fad0bf19e6a70c2abcd059f048311494de682"
+  },
+  {
+   "berkas": "alaql-data-majelis-tertulis-1.json",
+   "byte": 63623,
+   "kunci": 4,
+   "sha256": "4757f7d7c9de717ebb8b199aa0dffa621876ec7acbe69db5f2d0bf4611210560"
+  },
+  {
+   "berkas": "alaql-data-majelis-tertulis-2.json",
+   "byte": 47399,
+   "kunci": 4,
+   "sha256": "18ac620aaf823dd5f2279c0ab82f93238585f12ad831b130b288322952d7f2eb"
+  },
+  {
+   "berkas": "alaql-data-majelis-tertulis-3.json",
+   "byte": 79185,
+   "kunci": 5,
+   "sha256": "50821734786d5fbacd165a741b83bb4d294fd5dfc940121683101d5d3a27d23b"
+  },
+  {
+   "berkas": "alaql-data-majelis-tertulis-4.json",
+   "byte": 88147,
+   "kunci": 1,
+   "sha256": "d0cfc42e04ade848fa56f30348d998ad307c30304da49434562efc83bfe4adcb"
+  },
+  {
+   "berkas": "alaql-data-majelis.json",
+   "byte": 248611,
+   "kunci": 37,
+   "sha256": "386575c85151c6ae330fbf88adcd18d0bebf86e3b43b1389be78994f72e23df8"
+  },
+  {
+   "berkas": "alaql-data-terjemahan-1.json",
+   "byte": 301235,
+   "kunci": 72,
+   "sha256": "0d835e35723004f0329a67f741672de32aa6fbe7a6cc86f96cc60c33e3ad579e"
+  },
+  {
+   "berkas": "alaql-data-terjemahan-2.json",
+   "byte": 298481,
+   "kunci": 52,
+   "sha256": "923f183f10e68ed0c286879f12067bed347885c8dfec2efbfcaba30494f67bc0"
+  },
+  {
+   "berkas": "alaql-data-terjemahan-3.json",
+   "byte": 123125,
+   "kunci": 22,
+   "sha256": "31afc740917f490e138bdf500ab8c8060a4f2bca316b508f54969db941d0f06e"
+  },
+  {
+   "berkas": "alaql-data-transkripsi-1.json",
+   "byte": 54713,
+   "kunci": 1,
+   "sha256": "368d39ae961259316f7ee6147898fe86a7a8089173cfce56aad815d0352da45a"
+  },
+  {
+   "berkas": "alaql-data-transkripsi-2.json",
+   "byte": 89095,
+   "kunci": 2,
+   "sha256": "bb7c4cc45deb83627241157dd106458ae118b4c27495359681132c5baa823907"
+  },
+  {
+   "berkas": "alaql-data-transkripsi-3.json",
+   "byte": 104974,
+   "kunci": 2,
+   "sha256": "08f028b55ab284cc606f008bd8b913b279e5142513db12353622154fda8760e5"
+  },
+  {
+   "berkas": "alaql-data-transkripsi-4.json",
+   "byte": 120035,
+   "kunci": 2,
+   "sha256": "aed6f139069e17140839cbc1daf47c7c724dc3d556a4540e53d94133c9ae1274"
+  },
+  {
+   "berkas": "alaql-data-transkripsi-5.json",
+   "byte": 118948,
+   "kunci": 2,
+   "sha256": "5214e4c9cee656a4229d943145dd67ccd0f0ee1cc52bbcba927e844991aae26b"
+  },
+  {
+   "berkas": "alaql-data-transkripsi-6.json",
+   "byte": 82247,
+   "kunci": 2,
+   "sha256": "c17cbcecbbda4d72871c42307d17cc60289a7e8ca58dcf4e8405ef23bc9ecd9c"
+  }
+ ]
+}
