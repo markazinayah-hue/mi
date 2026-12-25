@@ -1,0 +1,560 @@
+🏠|بَيْتٌ|rumah|m|0
+🚪|بَابٌ|pintu|m|0
+🪟|نَافِذَةٌ|jendela|f|0
+🛋️|غُرْفَةٌ|kamar|f|0
+🥘|مَطْبَخٌ|dapur|m|0
+🚿|حَمَّامٌ|kamar mandi|m|0
+🪑|كُرْسِيٌّ|kursi|m|0
+🛏️|سَرِيرٌ|tempat tidur|m|0
+💡|مِصْبَاحٌ|lampu|m|0
+🔑|مِفْتَاحٌ|kunci|m|0
+🧱|جِدَارٌ|dinding|m|0
+🪞|مِرْآةٌ|cermin|f|0
+🏫|مَدْرَسَةٌ|sekolah|f|1
+📖|كِتَابٌ|kitab / buku|m|1
+📓|دَفْتَرٌ|buku tulis|m|1
+🖊️|قَلَمٌ|pena|m|1
+✏️|قَلَمُ رَصَاصٍ|pensil|m|1
+🎒|حَقِيبَةٌ|tas|f|1
+📚|مَكْتَبَةٌ|perpustakaan|f|1
+📄|وَرَقَةٌ|kertas|f|1
+📏|مِسْطَرَةٌ|penggaris|f|1
+✂️|مِقَصٌّ|gunting|m|1
+🗺️|خَرِيطَةٌ|peta|f|1
+📋|سَبُّورَةٌ|papan tulis|f|1
+🕌|مَسْجِدٌ|masjid|m|2
+📗|مُصْحَفٌ|mushaf|m|2
+🗼|مِئْذَنَةٌ|menara masjid|f|2
+🧭|قِبْلَةٌ|kiblat|f|2
+🚰|وُضُوءٌ|wudhu|m|2
+📢|أَذَانٌ|azan|m|2
+🌙|صَوْمٌ|puasa|m|2
+🕋|حَجٌّ|haji|m|2
+💰|زَكَاةٌ|zakat|f|2
+🪥|سِوَاكٌ|siwak|m|2
+📿|سُبْحَةٌ|tasbih|f|2
+📜|حَدِيثٌ|hadis|m|2
+🍞|خُبْزٌ|roti|m|3
+🍚|أَرُزٌّ|nasi / beras|m|3
+🥩|لَحْمٌ|daging|m|3
+🍗|دَجَاجٌ|ayam (makanan)|m|3
+🥚|بَيْضٌ|telur|m|3
+🥛|حَلِيبٌ|susu|m|3
+💧|مَاءٌ|air|m|3
+🍵|شَايٌ|teh|m|3
+☕|قَهْوَةٌ|kopi|f|3
+🍯|عَسَلٌ|madu|m|3
+🍎|فَاكِهَةٌ|buah|f|3
+🥦|خُضَارٌ|sayur|m|3
+☀️|شَمْسٌ|matahari|f|4
+🌙|قَمَرٌ|bulan|m|4
+⭐|نَجْمٌ|bintang|m|4
+☁️|سَحَابٌ|awan|m|4
+🌧️|مَطَرٌ|hujan|m|4
+🍃|رِيحٌ|angin|f|4
+🌊|بَحْرٌ|laut|m|4
+⛰️|جَبَلٌ|gunung|m|4
+🌳|شَجَرَةٌ|pohon|f|4
+🌸|زَهْرَةٌ|bunga|f|4
+🌍|أَرْضٌ|bumi|f|4
+🌌|سَمَاءٌ|langit|f|4
+🔴|أَحْمَرُ|merah|m|5
+🔵|أَزْرَقُ|biru|m|5
+🟢|أَخْضَرُ|hijau|m|5
+🟡|أَصْفَرُ|kuning|m|5
+⚪|أَبْيَضُ|putih|m|5
+⚫|أَسْوَدُ|hitam|m|5
+🟣|بَنَفْسَجِيٌّ|ungu|m|5
+🟠|بُرْتُقَالِيٌّ|oranye|m|5
+🟤|بُنِّيٌّ|cokelat|m|5
+🌷|وَرْدِيٌّ|merah muda|m|5
+🟨|ذَهَبِيٌّ|emas (warna)|m|5
+⬜|فِضِّيٌّ|perak (warna)|m|5
+1️⃣|وَاحِدٌ|satu|m|6
+2️⃣|اِثْنَانِ|dua|m|6
+3️⃣|ثَلَاثَةٌ|tiga|m|6
+4️⃣|أَرْبَعَةٌ|empat|m|6
+5️⃣|خَمْسَةٌ|lima|m|6
+6️⃣|سِتَّةٌ|enam|m|6
+7️⃣|سَبْعَةٌ|tujuh|m|6
+8️⃣|ثَمَانِيَةٌ|delapan|m|6
+9️⃣|تِسْعَةٌ|sembilan|m|6
+🔟|عَشَرَةٌ|sepuluh|m|6
+💯|مِائَةٌ|seratus|f|6
+🔢|أَلْفٌ|seribu|m|6
+📅|يَوْمٌ|hari|m|7
+🌙|لَيْلٌ|malam|m|7
+☀️|نَهَارٌ|siang|m|7
+🌅|صَبَاحٌ|pagi|m|7
+🌇|مَسَاءٌ|sore / petang|m|7
+🌄|فَجْرٌ|fajar|m|7
+⏰|سَاعَةٌ|jam|f|7
+⏱️|دَقِيقَةٌ|menit|f|7
+🗓️|أُسْبُوعٌ|pekan|m|7
+📆|شَهْرٌ|bulan (waktu)|m|7
+🎆|سَنَةٌ|tahun|f|7
+🕛|ظُهْرٌ|zuhur / tengah hari|m|7
+🚗|سَيَّارَةٌ|mobil|f|8
+🚌|حَافِلَةٌ|bus|f|8
+🚆|قِطَارٌ|kereta|m|8
+✈️|طَائِرَةٌ|pesawat|f|8
+🚢|سَفِينَةٌ|kapal|f|8
+🚲|دَرَّاجَةٌ|sepeda|f|8
+🛣️|طَرِيقٌ|jalan|m|8
+🌉|جِسْرٌ|jembatan|m|8
+🏙️|مَدِينَةٌ|kota|f|8
+🏡|قَرْيَةٌ|desa|f|8
+🏪|سُوقٌ|pasar|m|8
+🛫|مَطَارٌ|bandara|m|8
+📱|هَاتِفٌ|telepon / HP|m|9
+💻|حَاسُوبٌ|komputer|m|9
+👓|نَظَّارَةٌ|kacamata|f|9
+☂️|مِظَلَّةٌ|payung|f|9
+👟|حِذَاءٌ|sepatu|m|9
+👕|ثَوْبٌ|pakaian|m|9
+🧢|قَلَنْسُوَةٌ|peci / topi|f|9
+🍽️|صَحْنٌ|piring|m|9
+🥄|مِلْعَقَةٌ|sendok|f|9
+📦|صُنْدُوقٌ|kotak|m|9
+🕯️|شَمْعَةٌ|lilin|f|9
+🧼|صَابُونٌ|sabun|m|9
+🍏|تُفَّاحٌ أَخْضَرُ|apel hijau|m|10|آكُلُ تُفَّاحًا أَخْضَرَ.|Saya makan apel hijau.
+🍐|كُمَّثْرَى|pir|m|10|آكُلُ كُمَّثْرَى.|Saya makan pir.
+🍊|بُرْتُقَالٌ|jeruk|m|10|آكُلُ بُرْتُقَالًا.|Saya makan jeruk.
+🍋|لَيْمُونٌ|lemon|m|10|أُحِبُّ لَيْمُونًا.|Saya suka lemon.
+🍋‍🟩|لَيْمُونٌ أَخْضَرُ|jeruk nipis|m|10|آكُلُ لَيْمُونًا أَخْضَرَ.|Saya makan jeruk nipis.
+🍌|مَوْزٌ|pisang|m|10|آكُلُ مَوْزًا.|Saya makan pisang.
+🍉|بِطِّيخٌ|semangka|m|10|آكُلُ بِطِّيخًا.|Saya makan semangka.
+🍇|عِنَبٌ|anggur|m|10|آكُلُ عِنَبًا.|Saya makan anggur.
+🍓|فَرَاوِلَةٌ|stroberi|f|10|آكُلُ فَرَاوِلَةً.|Saya makan stroberi.
+🫐|تُوتٌ أَزْرَقُ|blueberry|m|10|آكُلُ تُوتًا أَزْرَقَ.|Saya makan blueberry.
+🍈|شَمَّامٌ|melon|m|10|آكُلُ شَمَّامًا.|Saya makan melon.
+🍒|كَرَزٌ|ceri|m|10|أُحِبُّ كَرَزًا.|Saya suka ceri.
+🍑|خَوْخٌ|persik|m|10|آكُلُ خَوْخًا.|Saya makan persik.
+🥭|مَانْجُو|mangga|m|10|آكُلُ مَانْجُو.|Saya makan mangga.
+🍍|أَنَانَاسٌ|nanas|m|10|آكُلُ أَنَانَاسًا.|Saya makan nanas.
+🥥|جَوْزُ الْهِنْدِ|kelapa|m|10|آكُلُ جَوْزَ الْهِنْدِ.|Saya makan kelapa.
+🥝|كِيوِي|kiwi|m|10|آكُلُ كِيوِي.|Saya makan kiwi.
+🫒|زَيْتُونٌ|zaitun|m|10|أُحِبُّ زَيْتُونًا.|Saya suka zaitun.
+🥑|أَفُوكَادُو|alpukat|m|10|آكُلُ أَفُوكَادُو.|Saya makan alpukat.
+🌰|كَسْتَنَاءٌ|kastanye|m|10|آكُلُ كَسْتَنَاءً.|Saya makan kastanye.
+🍅|طَمَاطِمُ|tomat|m|11|آكُلُ طَمَاطِمَ.|Saya makan tomat.
+🥔|بَطَاطِسُ|kentang|m|11|آكُلُ بَطَاطِسَ.|Saya makan kentang.
+🥕|جَزَرٌ|wortel|m|11|آكُلُ جَزَرًا.|Saya makan wortel.
+🌽|ذُرَةٌ|jagung|f|11|آكُلُ ذُرَةً.|Saya makan jagung.
+🥒|خِيَارٌ|mentimun|m|11|آكُلُ خِيَارًا.|Saya makan mentimun.
+🍆|بَاذِنْجَانٌ|terung|m|11|آكُلُ بَاذِنْجَانًا.|Saya makan terung.
+🫑|فِلْفِلٌ حُلْوٌ|paprika|m|11|آكُلُ فِلْفِلًا حُلْوًا.|Saya makan paprika.
+🌶️|فِلْفِلٌ حَارٌّ|cabai|m|11|آكُلُ فِلْفِلًا حَارًّا.|Saya makan cabai.
+🧄|ثُومٌ|bawang putih|m|11|أَسْتَعْمِلُ ثُومًا.|Saya menggunakan bawang putih.
+🧅|بَصَلٌ|bawang|m|11|أَسْتَعْمِلُ بَصَلًا.|Saya menggunakan bawang.
+🥬|خَسٌّ|selada|m|11|آكُلُ خَسًّا.|Saya makan selada.
+🍄|فُطْرٌ|jamur|m|11|آكُلُ فُطْرًا.|Saya makan jamur.
+🫘|فَاصُولِيَاءُ|kacang merah|m|11|آكُلُ فَاصُولِيَاءَ.|Saya makan kacang merah.
+🫛|بَازِلَّاءُ|kacang polong|m|11|آكُلُ بَازِلَّاءَ.|Saya makan kacang polong.
+🫚|زَنْجَبِيلٌ|jahe|m|11|أَسْتَعْمِلُ زَنْجَبِيلًا.|Saya menggunakan jahe.
+🍠|بَطَاطَا حُلْوَةٌ|ubi jalar|f|11|آكُلُ بَطَاطَا حُلْوَةً.|Saya makan ubi jalar.
+🎃|يَقْطِينٌ|labu|m|11|آكُلُ يَقْطِينًا.|Saya makan labu.
+🧂|مِلْحٌ|garam|m|11|أَسْتَعْمِلُ مِلْحًا.|Saya menggunakan garam.
+🧈|زُبْدَةٌ|mentega|f|11|أَسْتَعْمِلُ زُبْدَةً.|Saya menggunakan mentega.
+🥜|فُولٌ سُودَانِيٌّ|kacang tanah|m|11|آكُلُ فُولًا سُودَانِيًّا.|Saya makan kacang tanah.
+🍕|بِيتْزَا|pizza|m|12|آكُلُ بِيتْزَا.|Saya makan pizza.
+🍔|هَمْبُرْغَرٌ|burger|m|12|آكُلُ هَمْبُرْغَرًا.|Saya makan burger.
+🌭|نَقَانِقُ|sosis|m|12|آكُلُ نَقَانِقَ.|Saya makan sosis.
+🍟|بَطَاطِسُ مَقْلِيَّةٌ|kentang goreng|f|12|آكُلُ بَطَاطِسَ مَقْلِيَّةً.|Saya makan kentang goreng.
+🍿|فُشَارٌ|berondong jagung|m|12|آكُلُ فُشَارًا.|Saya makan berondong jagung.
+🥞|بَانْكِيكْ|panekuk|m|12|آكُلُ بَانْكِيكْ.|Saya makan panekuk.
+🧇|وَافِلٌ|wafel|m|12|آكُلُ وَافِلًا.|Saya makan wafel.
+🥪|شَطِيرَةٌ|roti lapis|f|12|آكُلُ شَطِيرَةً.|Saya makan roti lapis.
+🌮|تَاكُو|tako|m|12|آكُلُ تَاكُو.|Saya makan tako.
+🌯|بُورِيتُو|burito|m|12|آكُلُ بُورِيتُو.|Saya makan burito.
+🥗|سَلَطَةٌ|salad|f|12|آكُلُ سَلَطَةً.|Saya makan salad.
+🍲|حَسَاءٌ|sup|m|12|آكُلُ حَسَاءً.|Saya makan sup.
+🍜|شَعِيرِيَّةٌ|mi|f|12|آكُلُ شَعِيرِيَّةً.|Saya makan mi.
+🍝|سْبَاغِيتِي|spageti|m|12|آكُلُ سْبَاغِيتِي.|Saya makan spageti.
+🍣|سُوشِي|sushi|m|12|آكُلُ سُوشِي.|Saya makan sushi.
+🍤|رُبْيَانٌ|udang|m|12|آكُلُ رُبْيَانًا.|Saya makan udang.
+🍦|آيِسْ كْرِيمْ|es krim|m|12|آكُلُ آيِسْ كْرِيمْ.|Saya makan es krim.
+🍩|دُوناتْ|donat|m|12|آكُلُ دُوناتْ.|Saya makan donat.
+🍪|بِسْكَوِيتٌ|biskuit|m|12|آكُلُ بِسْكَوِيتًا.|Saya makan biskuit.
+🎂|كَعْكَةٌ|kue|f|12|آكُلُ كَعْكَةً.|Saya makan kue.
+🍴|شَوْكَةٌ وَسِكِّينٌ|garpu dan pisau|m|13|أَسْتَعْمِلُ شَوْكَةً وَسِكِّينًا.|Saya menggunakan garpu dan pisau.
+🔪|سِكِّينٌ|pisau|m|13|أَسْتَعْمِلُ سِكِّينًا.|Saya menggunakan pisau.
+🥢|عِيدَانُ الْأَكْلِ|sumpit|m|13|أَسْتَعْمِلُ عِيدَانَ الْأَكْلِ.|Saya menggunakan sumpit.
+🥣|وِعَاءٌ|mangkuk|m|13|أَسْتَعْمِلُ وِعَاءً.|Saya menggunakan mangkuk.
+🍳|مِقْلَاةٌ|wajan|f|13|أَسْتَعْمِلُ مِقْلَاةً.|Saya menggunakan wajan.
+🫕|قِدْرُ فُونْدُو|panci fondue|m|13|أَسْتَعْمِلُ قِدْرَ فُونْدُو.|Saya menggunakan panci fondue.
+🫙|بَرْطَمَانٌ|stoples|m|13|أَسْتَعْمِلُ بَرْطَمَانًا.|Saya menggunakan stoples.
+🧽|إِسْفِنْجَةٌ|spons|f|13|أَسْتَعْمِلُ إِسْفِنْجَةً.|Saya menggunakan spons.
+🪣|دَلْوٌ|ember|m|13|أَسْتَعْمِلُ دَلْوًا.|Saya menggunakan ember.
+🧺|سَلَّةٌ|keranjang|f|13|أَسْتَعْمِلُ سَلَّةً.|Saya menggunakan keranjang.
+🛒|عَرَبَةُ تَسَوُّقٍ|keranjang belanja|m|13|أَسْتَعْمِلُ عَرَبَةَ تَسَوُّقٍ.|Saya menggunakan keranjang belanja.
+🧊|ثَلْجٌ|es batu|m|13|أَسْتَعْمِلُ ثَلْجًا.|Saya menggunakan es batu.
+🫖|إِبْرِيقُ شَايٍ|teko teh|m|13|أَسْتَعْمِلُ إِبْرِيقَ شَايٍ.|Saya menggunakan teko teh.
+🥤|كُوبٌ بِمَصَّاصَةٍ|gelas bersedotan|f|13|أَسْتَعْمِلُ كُوبًا بِمَصَّاصَةٍ.|Saya menggunakan gelas bersedotan.
+🧃|عُلْبَةُ عَصِيرٍ|kotak jus|m|13|عِنْدِي عُلْبَةُ عَصِيرٍ.|Saya punya kotak jus.
+🥫|عُلْبَةٌ مَعْدِنِيَّةٌ|kaleng makanan|f|13|عِنْدِي عُلْبَةٌ مَعْدِنِيَّةٌ.|Saya punya kaleng makanan.
+🍱|صُنْدُوقُ طَعَامٍ|kotak makanan|m|13|عِنْدِي صُنْدُوقُ طَعَامٍ.|Saya punya kotak makanan.
+🧀|جُبْنٌ|keju|m|13|آكُلُ جُبْنًا.|Saya makan keju.
+🧹|مِكْنَسَةٌ|sapu|f|13|أَسْتَعْمِلُ مِكْنَسَةً.|Saya menggunakan sapu.
+🗑️|سَلَّةُ مُهْمَلَاتٍ|tempat sampah|m|13|هُنَا سَلَّةُ مُهْمَلَاتٍ.|Di sini ada tempat sampah.
+👚|بُلُوزَةٌ|blus|f|14|أَلْبَسُ بُلُوزَةً.|Saya memakai blus.
+👗|فُسْتَانٌ|gaun|m|14|أَلْبَسُ فُسْتَانًا.|Saya memakai gaun.
+👘|كِيمُونُو|kimono|m|14|أَلْبَسُ كِيمُونُو.|Saya memakai kimono.
+🥻|سَارِي|sari|m|14|أَلْبَسُ سَارِي.|Saya memakai sari.
+🩳|سِرْوَالٌ قَصِيرٌ|celana pendek|m|14|أَلْبَسُ سِرْوَالًا قَصِيرًا.|Saya memakai celana pendek.
+👖|بَنْطَلُونٌ|celana panjang|m|14|أَلْبَسُ بَنْطَلُونًا.|Saya memakai celana panjang.
+🧥|مِعْطَفٌ|mantel|m|14|أَلْبَسُ مِعْطَفًا.|Saya memakai mantel.
+🥼|مِعْطَفٌ أَبْيَضُ|jas putih|m|14|أَلْبَسُ مِعْطَفًا أَبْيَضَ.|Saya memakai jas putih.
+🦺|سُتْرَةٌ|rompi|f|14|أَلْبَسُ سُتْرَةً.|Saya memakai rompi.
+👔|رَبْطَةُ عُنُقٍ|dasi|m|14|أَلْبَسُ رَبْطَةَ عُنُقٍ.|Saya memakai dasi.
+🧣|وِشَاحٌ|syal|m|14|أَلْبَسُ وِشَاحًا.|Saya memakai syal.
+🧤|قُفَّازٌ|sarung tangan|m|14|أَلْبَسُ قُفَّازًا.|Saya memakai sarung tangan.
+🧦|جَوْرَبٌ|kaus kaki|m|14|أَلْبَسُ جَوْرَبًا.|Saya memakai kaus kaki.
+👞|حِذَاءٌ جِلْدِيٌّ|sepatu kulit|m|14|أَلْبَسُ حِذَاءً جِلْدِيًّا.|Saya memakai sepatu kulit.
+🥾|حِذَاءٌ طَوِيلٌ|sepatu bot|m|14|أَلْبَسُ حِذَاءً طَوِيلًا.|Saya memakai sepatu bot.
+👠|حِذَاءٌ بِكَعْبٍ|sepatu hak tinggi|m|14|أَلْبَسُ حِذَاءً بِكَعْبٍ.|Saya memakai sepatu hak tinggi.
+👡|صَنْدَلٌ|sandal|m|14|أَلْبَسُ صَنْدَلًا.|Saya memakai sandal.
+🩴|شِبْشِبٌ|sandal jepit|m|14|أَلْبَسُ شِبْشِبًا.|Saya memakai sandal jepit.
+👒|قُبَّعَةٌ|topi|f|14|أَلْبَسُ قُبَّعَةً.|Saya memakai topi.
+🎓|قُبَّعَةُ تَخَرُّجٍ|topi wisuda|m|14|أَلْبَسُ قُبَّعَةَ تَخَرُّجٍ.|Saya memakai topi wisuda.
+🛁|حَوْضُ اسْتِحْمَامٍ|bak mandi|m|15|هُنَا حَوْضُ اسْتِحْمَامٍ.|Di sini ada bak mandi.
+🚽|مِرْحَاضٌ|toilet|m|15|الْمِرْحَاضُ نَظِيفٌ.|Toilet itu bersih.
+🧻|وَرَقُ مِرْحَاضٍ|tisu toilet|m|15|أَسْتَعْمِلُ وَرَقَ مِرْحَاضٍ.|Saya menggunakan tisu toilet.
+🧴|شَامْبُو|sampo|m|15|أَسْتَعْمِلُ شَامْبُو.|Saya menggunakan sampo.
+🧷|دَبُّوسُ أَمَانٍ|peniti|m|15|أَسْتَعْمِلُ دَبُّوسَ أَمَانٍ.|Saya menggunakan peniti.
+🪜|سُلَّمٌ|tangga|m|15|أَسْتَعْمِلُ سُلَّمًا.|Saya menggunakan tangga.
+🛗|مِصْعَدٌ|lift|m|15|أَسْتَعْمِلُ مِصْعَدًا.|Saya menggunakan lift.
+🪤|مِصْيَدَةٌ|perangkap tikus|f|15|هُنَا مِصْيَدَةٌ.|Di sini ada perangkap tikus.
+🔔|جَرَسٌ|bel|m|15|أَرَى جَرَسًا.|Saya melihat bel.
+🪴|نَبْتَةٌ مَنْزِلِيَّةٌ|tanaman hias pot|f|15|هُنَا نَبْتَةٌ مَنْزِلِيَّةٌ.|Di sini ada tanaman hias pot.
+🖼️|لَوْحَةٌ|lukisan|f|15|اللَّوْحَةُ جَمِيلَةٌ.|Lukisan itu indah.
+🧸|دُمْيَةُ دُبٍّ|boneka beruang|m|15|عِنْدِي دُمْيَةُ دُبٍّ.|Saya punya boneka beruang.
+🧶|خَيْطُ صُوفٍ|benang wol|m|15|أَسْتَعْمِلُ خَيْطَ صُوفٍ.|Saya menggunakan benang wol.
+🧵|خَيْطٌ|benang|m|15|أَسْتَعْمِلُ خَيْطًا.|Saya menggunakan benang.
+🪡|إِبْرَةٌ|jarum|f|15|أَسْتَعْمِلُ إِبْرَةً.|Saya menggunakan jarum.
+🪢|عُقْدَةٌ|simpul|f|15|أَرَى عُقْدَةً.|Saya melihat simpul.
+🧲|مِغْنَاطِيسٌ|magnet|m|15|أَسْتَعْمِلُ مِغْنَاطِيسًا.|Saya menggunakan magnet.
+🔦|مِصْبَاحٌ يَدَوِيٌّ|senter|m|15|أَسْتَعْمِلُ مِصْبَاحًا يَدَوِيًّا.|Saya menggunakan senter.
+🪔|مِصْبَاحُ زَيْتٍ|lampu minyak|m|15|هُنَا مِصْبَاحُ زَيْتٍ.|Di sini ada lampu minyak.
+🪆|دُمْيَةٌ رُوسِيَّةٌ|boneka matrioska|f|15|عِنْدِي دُمْيَةٌ رُوسِيَّةٌ.|Saya punya boneka matrioska.
+📐|مُثَلَّثُ رَسْمٍ|penggaris segitiga|m|16|أَسْتَعْمِلُ مُثَلَّثَ رَسْمٍ.|Saya menggunakan penggaris segitiga.
+🧮|عَدَّادٌ|sempoa|m|16|أَسْتَعْمِلُ عَدَّادًا.|Saya menggunakan sempoa.
+🔬|مِجْهَرٌ|mikroskop|m|16|أَسْتَعْمِلُ مِجْهَرًا.|Saya menggunakan mikroskop.
+🔭|مِقْرَابٌ|teleskop|m|16|أَسْتَعْمِلُ مِقْرَابًا.|Saya menggunakan teleskop.
+🧪|أُنْبُوبُ اخْتِبَارٍ|tabung reaksi|m|16|هُنَا أُنْبُوبُ اخْتِبَارٍ.|Di sini ada tabung reaksi.
+🧫|طَبَقُ بِتْرِي|cawan petri|m|16|هُنَا طَبَقُ بِتْرِي.|Di sini ada cawan petri.
+🧬|حَمْضٌ نَوَوِيٌّ|DNA|m|16|أَرَى حَمْضًا نَوَوِيًّا.|Saya melihat DNA.
+⚗️|إِنْبِيقٌ|alat penyuling|m|16|هُنَا إِنْبِيقٌ.|Di sini ada alat penyuling.
+🌡️|مِقْيَاسُ حَرَارَةٍ|termometer|f|16|أَسْتَعْمِلُ مِقْيَاسَ حَرَارَةٍ.|Saya menggunakan termometer.
+🔍|عَدَسَةٌ مُكَبِّرَةٌ|kaca pembesar|f|16|أَسْتَعْمِلُ عَدَسَةً مُكَبِّرَةً.|Saya menggunakan kaca pembesar.
+🖍️|قَلَمُ تَلْوِينٍ|krayon|m|16|أَسْتَعْمِلُ قَلَمَ تَلْوِينٍ.|Saya menggunakan krayon.
+🖌️|فُرْشَاةُ رَسْمٍ|kuas lukis|m|16|أَسْتَعْمِلُ فُرْشَاةَ رَسْمٍ.|Saya menggunakan kuas lukis.
+🎨|لَوْحَةُ أَلْوَانٍ|palet warna|m|16|أَسْتَعْمِلُ لَوْحَةَ أَلْوَانٍ.|Saya menggunakan palet warna.
+🖋️|قَلَمُ حِبْرٍ|pena tinta|m|16|أَسْتَعْمِلُ قَلَمَ حِبْرٍ.|Saya menggunakan pena tinta.
+📝|مُذَكِّرَةٌ|catatan|f|16|أَقْرَأُ مُذَكِّرَةً.|Saya membaca catatan.
+🔖|عَلَامَةُ كِتَابٍ|pembatas buku|m|16|أَسْتَعْمِلُ عَلَامَةَ كِتَابٍ.|Saya menggunakan pembatas buku.
+🏷️|بِطَاقَةٌ|label|f|16|أَرَى بِطَاقَةً.|Saya melihat label.
+📊|رَسْمٌ بَيَانِيٌّ|grafik|m|16|أَرَى رَسْمًا بَيَانِيًّا.|Saya melihat grafik.
+➕|عَلَامَةُ جَمْعٍ|tanda tambah|m|16|أَرَى عَلَامَةَ جَمْعٍ.|Saya melihat tanda tambah.
+♾️|مَا لَا نِهَايَةَ|tak hingga|m|16|هُنَا عَلَامَةُ مَا لَا نِهَايَةَ.|Di sini ada tanda tak hingga.
+📁|مِلَفٌّ|map berkas|m|17|أَسْتَعْمِلُ مِلَفًّا.|Saya menggunakan map berkas.
+📂|مِلَفٌّ مَفْتُوحٌ|map terbuka|m|17|هُنَا مِلَفٌّ مَفْتُوحٌ.|Di sini ada map terbuka.
+🗂️|فِهْرِسُ بِطَاقَاتٍ|indeks kartu|m|17|هُنَا فِهْرِسُ بِطَاقَاتٍ.|Di sini ada indeks kartu.
+🗃️|صُنْدُوقُ بِطَاقَاتٍ|kotak kartu|m|17|هُنَا صُنْدُوقُ بِطَاقَاتٍ.|Di sini ada kotak kartu.
+🗄️|خِزَانَةُ مِلَفَّاتٍ|lemari arsip|m|17|هُنَا خِزَانَةُ مِلَفَّاتٍ.|Di sini ada lemari arsip.
+📈|رَسْمٌ صَاعِدٌ|grafik naik|m|17|أَرَى رَسْمًا صَاعِدًا.|Saya melihat grafik naik.
+📉|رَسْمٌ هَابِطٌ|grafik turun|m|17|أَرَى رَسْمًا هَابِطًا.|Saya melihat grafik turun.
+🧾|إِيصَالٌ|kuitansi|m|17|عِنْدِي إِيصَالٌ.|Saya punya kuitansi.
+📌|دَبُّوسٌ|pin|m|17|أَسْتَعْمِلُ دَبُّوسًا.|Saya menggunakan pin.
+📎|مِشْبَكُ وَرَقٍ|klip kertas|m|17|أَسْتَعْمِلُ مِشْبَكَ وَرَقٍ.|Saya menggunakan klip kertas.
+🖇️|مِشْبَكَا وَرَقٍ|dua klip kertas|m|17|هُنَا مِشْبَكَا وَرَقٍ.|Di sini ada dua klip kertas.
+✉️|ظَرْفٌ|amplop|m|17|أَشْتَرِي ظَرْفًا.|Saya membeli amplop.
+📧|بَرِيدٌ إِلِكْتْرُونِيٌّ|surel|m|17|أَقْرَأُ بَرِيدًا إِلِكْتْرُونِيًّا.|Saya membaca surel.
+💌|رِسَالَةٌ|surat|f|17|أَقْرَأُ رِسَالَةً.|Saya membaca surat.
+📮|صُنْدُوقُ بَرِيدٍ|kotak pos|m|17|هُنَا صُنْدُوقُ بَرِيدٍ.|Di sini ada kotak pos.
+📤|صِينِيَّةٌ صَادِرَةٌ|kotak keluar|f|17|هُنَا صِينِيَّةٌ صَادِرَةٌ.|Di sini ada kotak keluar.
+📥|صِينِيَّةٌ وَارِدَةٌ|kotak masuk|f|17|هُنَا صِينِيَّةٌ وَارِدَةٌ.|Di sini ada kotak masuk.
+🗳️|صُنْدُوقُ اقْتِرَاعٍ|kotak suara|m|17|هُنَا صُنْدُوقُ اقْتِرَاعٍ.|Di sini ada kotak suara.
+📰|صَحِيفَةٌ|koran|f|17|أَقْرَأُ صَحِيفَةً.|Saya membaca koran.
+🗞️|صَحِيفَةٌ مَطْوِيَّةٌ|koran tergulung|f|17|أَقْرَأُ صَحِيفَةً مَطْوِيَّةً.|Saya membaca koran tergulung.
+⌨️|لَوْحَةُ مَفَاتِيحَ|papan ketik|m|18|أَسْتَعْمِلُ لَوْحَةَ مَفَاتِيحَ.|Saya menggunakan papan ketik.
+🖱️|فَأْرَةُ حَاسُوبٍ|tetikus komputer|m|18|أَسْتَعْمِلُ فَأْرَةَ حَاسُوبٍ.|Saya menggunakan tetikus komputer.
+🖨️|طَابِعَةٌ|pencetak|f|18|أَسْتَعْمِلُ طَابِعَةً.|Saya menggunakan pencetak.
+🖥️|شَاشَةُ حَاسُوبٍ|layar komputer|m|18|أَرَى شَاشَةَ حَاسُوبٍ.|Saya melihat layar komputer.
+📺|تِلْفَازٌ|televisi|m|18|أَرَى تِلْفَازًا.|Saya melihat televisi.
+📷|كَامِيرَا|kamera|m|18|أَسْتَعْمِلُ كَامِيرَا.|Saya menggunakan kamera.
+📹|كَامِيرَا فِيدْيُو|kamera video|m|18|أَسْتَعْمِلُ كَامِيرَا فِيدْيُو.|Saya menggunakan kamera video.
+🎥|كَامِيرَا سِينَمَا|kamera film|m|18|هُنَا كَامِيرَا سِينَمَا.|Di sini ada kamera film.
+📽️|جِهَازُ عَرْضٍ|proyektor|m|18|أَسْتَعْمِلُ جِهَازَ عَرْضٍ.|Saya menggunakan proyektor.
+🎞️|فِيلْمٌ|film|m|18|أَرَى فِيلْمًا.|Saya melihat film.
+💾|قُرْصٌ مَرِنٌ|disket|m|18|عِنْدِي قُرْصٌ مَرِنٌ.|Saya punya disket.
+💿|قُرْصٌ مُدْمَجٌ|CD|m|18|عِنْدِي قُرْصٌ مُدْمَجٌ.|Saya punya CD.
+📀|قُرْصُ دِي فِي دِي|DVD|m|18|عِنْدِي قُرْصُ دِي فِي دِي.|Saya punya DVD.
+🎧|سَمَّاعَاتٌ|headphone|m|18|أَسْتَعْمِلُ سَمَّاعَاتٍ.|Saya menggunakan headphone.
+📻|رَادْيُو|radio|m|18|أَسْتَعْمِلُ رَادْيُو.|Saya menggunakan radio.
+🎤|مِيكْرُوفُونٌ|mikrofon|m|18|أَسْتَعْمِلُ مِيكْرُوفُونًا.|Saya menggunakan mikrofon.
+🎮|يَدُ تَحَكُّمٍ|pengendali gim|m|18|أَسْتَعْمِلُ يَدَ تَحَكُّمٍ.|Saya menggunakan pengendali gim.
+☎️|هَاتِفٌ أَرْضِيٌّ|telepon rumah|m|18|أَسْتَعْمِلُ هَاتِفًا أَرْضِيًّا.|Saya menggunakan telepon rumah.
+📡|صَحْنٌ لَاقِطٌ|antena parabola|m|18|هُنَا صَحْنٌ لَاقِطٌ.|Di sini ada antena parabola.
+🛰️|قَمَرٌ صِنَاعِيٌّ|satelit|m|18|أَرَى قَمَرًا صِنَاعِيًّا.|Saya melihat satelit.
+🚕|سَيَّارَةُ أُجْرَةٍ|taksi|f|19|هُنَا سَيَّارَةُ أُجْرَةٍ.|Di sini ada taksi.
+🚙|سَيَّارَةُ دَفْعٍ رُبَاعِيٍّ|mobil SUV|m|19|هُنَا سَيَّارَةُ دَفْعٍ رُبَاعِيٍّ.|Di sini ada mobil SUV.
+🏎️|سَيَّارَةُ سِبَاقٍ|mobil balap|m|19|أَرَى سَيَّارَةَ سِبَاقٍ.|Saya melihat mobil balap.
+🚓|سَيَّارَةُ شُرْطَةٍ|mobil polisi|f|19|هُنَا سَيَّارَةُ شُرْطَةٍ.|Di sini ada mobil polisi.
+🚑|سَيَّارَةُ إِسْعَافٍ|ambulans|m|19|هُنَا سَيَّارَةُ إِسْعَافٍ.|Di sini ada ambulans.
+🚒|سَيَّارَةُ إِطْفَاءٍ|mobil pemadam|m|19|هُنَا سَيَّارَةُ إِطْفَاءٍ.|Di sini ada mobil pemadam.
+🚐|حَافِلَةٌ صَغِيرَةٌ|minibus|f|19|هُنَا حَافِلَةٌ صَغِيرَةٌ.|Di sini ada minibus.
+🚚|شَاحِنَةٌ|truk|f|19|الشَّاحِنَةُ كَبِيرَةٌ.|Truk itu besar.
+🚜|جَرَّارٌ|traktor|m|19|أَرَى جَرَّارًا.|Saya melihat traktor.
+🛵|دَرَّاجَةٌ نَارِيَّةٌ صَغِيرَةٌ|skuter motor|f|19|هُنَا دَرَّاجَةٌ نَارِيَّةٌ صَغِيرَةٌ.|Di sini ada skuter motor.
+🏍️|دَرَّاجَةٌ نَارِيَّةٌ|sepeda motor|f|19|هُنَا دَرَّاجَةٌ نَارِيَّةٌ.|Di sini ada sepeda motor.
+🛺|عَرَبَةٌ ثُلَاثِيَّةٌ|bajaj|f|19|هُنَا عَرَبَةٌ ثُلَاثِيَّةٌ.|Di sini ada bajaj.
+🛴|دَرَّاجَةُ دَفْعٍ|skuter dorong|m|19|أَشْتَرِي دَرَّاجَةَ دَفْعٍ.|Saya membeli skuter dorong.
+🛹|لَوْحُ تَزَلُّجٍ|papan luncur|m|19|أَشْتَرِي لَوْحَ تَزَلُّجٍ.|Saya membeli papan luncur.
+🚂|قَاطِرَةٌ|lokomotif|f|19|أَرَى قَاطِرَةً.|Saya melihat lokomotif.
+🚇|مِتْرُو|metro|m|19|أَسْتَعْمِلُ مِتْرُو.|Saya menggunakan metro.
+🚊|تْرَامٌ|trem|m|19|أَسْتَعْمِلُ تْرَامًا.|Saya menggunakan trem.
+⛵|قَارِبٌ شِرَاعِيٌّ|perahu layar|m|19|أَرَى قَارِبًا شِرَاعِيًّا.|Saya melihat perahu layar.
+🛶|قَارِبُ تَجْدِيفٍ|kano|m|19|أَرَى قَارِبَ تَجْدِيفٍ.|Saya melihat kano.
+🚁|مِرْوَحِيَّةٌ|helikopter|f|19|أَرَى مِرْوَحِيَّةً.|Saya melihat helikopter.
+🏥|مُسْتَشْفَى|rumah sakit|m|20|أَذْهَبُ إِلَى الْمُسْتَشْفَى.|Saya pergi ke rumah sakit.
+🏦|مَصْرِفٌ|bank|m|20|أَذْهَبُ إِلَى الْمَصْرِفِ.|Saya pergi ke bank.
+🏨|فُنْدُقٌ|hotel|m|20|أَذْهَبُ إِلَى الْفُنْدُقِ.|Saya pergi ke hotel.
+🏬|مَتْجَرٌ كَبِيرٌ|toko serba ada|m|20|هُنَا مَتْجَرٌ كَبِيرٌ.|Di sini ada toko serba ada.
+🏭|مَصْنَعٌ|pabrik|m|20|أَذْهَبُ إِلَى الْمَصْنَعِ.|Saya pergi ke pabrik.
+🏢|مَبْنَى مَكَاتِبَ|gedung kantor|m|20|هُنَا مَبْنَى مَكَاتِبَ.|Di sini ada gedung kantor.
+🏣|مَكْتَبُ بَرِيدٍ|kantor pos|m|20|هُنَا مَكْتَبُ بَرِيدٍ.|Di sini ada kantor pos.
+🏰|قَلْعَةٌ|benteng|f|20|أَذْهَبُ إِلَى الْقَلْعَةِ.|Saya pergi ke benteng.
+⛲|نَافُورَةٌ|air mancur|f|20|النَّافُورَةُ جَمِيلَةٌ.|Air mancur itu indah.
+⛺|خَيْمَةٌ|tenda|f|20|هُنَا خَيْمَةٌ.|Di sini ada tenda.
+🎡|عَجَلَةٌ دَوَّارَةٌ|bianglala|f|20|أَرَى عَجَلَةً دَوَّارَةً.|Saya melihat bianglala.
+🎢|قِطَارُ مَلَاهٍ|roller coaster|m|20|أَرَى قِطَارَ مَلَاهٍ.|Saya melihat roller coaster.
+🏟️|مَلْعَبٌ|stadion|m|20|أَذْهَبُ إِلَى الْمَلْعَبِ.|Saya pergi ke stadion.
+🏛️|مَبْنًى كِلَاسِيكِيٌّ|gedung klasik|m|20|هُنَا مَبْنًى كِلَاسِيكِيٌّ.|Di sini ada gedung klasik.
+🏗️|رَافِعَةُ بِنَاءٍ|derek bangunan|m|20|هُنَا رَافِعَةُ بِنَاءٍ.|Di sini ada derek bangunan.
+🏘️|بُيُوتٌ|rumah-rumah|m|20|أَرَى بُيُوتًا.|Saya melihat rumah-rumah.
+🛖|كُوخٌ|pondok|m|20|هُنَا كُوخٌ.|Di sini ada pondok.
+🚏|مَوْقِفُ حَافِلَاتٍ|halte bus|m|20|هُنَا مَوْقِفُ حَافِلَاتٍ.|Di sini ada halte bus.
+🛤️|سِكَّةُ حَدِيدٍ|rel kereta|m|20|هُنَا سِكَّةُ حَدِيدٍ.|Di sini ada rel kereta.
+⛽|مَحَطَّةُ وَقُودٍ|SPBU|m|20|هُنَا مَحَطَّةُ وَقُودٍ.|Di sini ada SPBU.
+🌦️|شَمْسٌ وَمَطَرٌ|matahari dan hujan|m|21|هُنَا شَمْسٌ وَمَطَرٌ.|Di sini ada matahari dan hujan.
+⛈️|عَاصِفَةٌ رَعْدِيَّةٌ|badai petir|f|21|هُنَا عَاصِفَةٌ رَعْدِيَّةٌ.|Di sini ada badai petir.
+🌩️|سَحَابَةُ بَرْقٍ|awan petir|m|21|هُنَا سَحَابَةُ بَرْقٍ.|Di sini ada awan petir.
+🌨️|سَحَابَةُ ثَلْجٍ|awan salju|m|21|هُنَا سَحَابَةُ ثَلْجٍ.|Di sini ada awan salju.
+❄️|نُدْفَةُ ثَلْجٍ|kepingan salju|m|21|أَرَى نُدْفَةَ ثَلْجٍ.|Saya melihat kepingan salju.
+🌪️|إِعْصَارٌ|tornado|m|21|أَرَى إِعْصَارًا.|Saya melihat tornado.
+🌫️|ضَبَابٌ|kabut|m|21|هُنَا ضَبَابٌ.|Di sini ada kabut.
+🌈|قَوْسُ قُزَحٍ|pelangi|m|21|أَرَى قَوْسَ قُزَحٍ.|Saya melihat pelangi.
+☔|مِظَلَّةُ مَطَرٍ|payung hujan|m|21|أَسْتَعْمِلُ مِظَلَّةَ مَطَرٍ.|Saya menggunakan payung hujan.
+⚡|بَرْقٌ|petir|m|21|أَرَى بَرْقًا.|Saya melihat petir.
+🔥|نَارٌ|api|m|21|أَرَى نَارًا.|Saya melihat api.
+🌐|كُرَةٌ أَرْضِيَّةٌ|bola dunia|f|21|أَرَى كُرَةً أَرْضِيَّةً.|Saya melihat bola dunia.
+🪐|كَوْكَبٌ|planet|m|21|أَرَى كَوْكَبًا.|Saya melihat planet.
+🌕|بَدْرٌ|bulan purnama|m|21|أَرَى بَدْرًا.|Saya melihat bulan purnama.
+🌑|مَحَاقٌ|bulan baru|m|21|أَرَى مَحَاقًا.|Saya melihat bulan baru.
+🌒|هِلَالٌ مُتَزَايِدٌ|bulan sabit muda|m|21|أَرَى هِلَالًا مُتَزَايِدًا.|Saya melihat bulan sabit muda.
+🌓|تَرْبِيعٌ أَوَّلُ|bulan separuh awal|m|21|أَرَى تَرْبِيعًا أَوَّلَ.|Saya melihat bulan separuh awal.
+🌟|نَجْمَةٌ لَامِعَةٌ|bintang terang|f|21|أَرَى نَجْمَةً لَامِعَةً.|Saya melihat bintang terang.
+☄️|مُذَنَّبٌ|komet|m|21|أَرَى مُذَنَّبًا.|Saya melihat komet.
+🌠|شِهَابٌ|bintang jatuh|m|21|أَرَى شِهَابًا.|Saya melihat bintang jatuh.
+🌱|بَادِرَةٌ|tunas|f|22|أَرَى بَادِرَةً.|Saya melihat tunas.
+🌲|شَجَرَةُ صَنَوْبَرٍ|pohon pinus|m|22|هُنَا شَجَرَةُ صَنَوْبَرٍ.|Di sini ada pohon pinus.
+🌴|نَخْلَةٌ|pohon kurma|f|22|أَرَى نَخْلَةً.|Saya melihat pohon kurma.
+🌵|صَبَّارٌ|kaktus|m|22|هُنَا صَبَّارٌ.|Di sini ada kaktus.
+🌿|عُشْبٌ|rumput herbal|m|22|أَرَى عُشْبًا.|Saya melihat rumput herbal.
+☘️|بَرْسِيمٌ|semanggi|m|22|أَرَى بَرْسِيمًا.|Saya melihat semanggi.
+🍀|بَرْسِيمٌ بِأَرْبَعِ وَرَقَاتٍ|semanggi daun empat|m|22|أَرَى بَرْسِيمًا بِأَرْبَعِ وَرَقَاتٍ.|Saya melihat semanggi daun empat.
+🍁|وَرَقَةُ قَيْقَبٍ|daun maple|m|22|أَرَى وَرَقَةَ قَيْقَبٍ.|Saya melihat daun maple.
+🍂|وَرَقَةُ خَرِيفٍ|daun gugur|m|22|أَرَى وَرَقَةَ خَرِيفٍ.|Saya melihat daun gugur.
+🪵|جِذْعُ خَشَبٍ|batang kayu|m|22|هُنَا جِذْعُ خَشَبٍ.|Di sini ada batang kayu.
+🪨|صَخْرَةٌ|batu besar|f|22|أَرَى صَخْرَةً.|Saya melihat batu besar.
+🌹|وَرْدَةٌ|mawar|f|22|أُحِبُّ وَرْدَةً.|Saya suka mawar.
+🥀|وَرْدَةٌ ذَابِلَةٌ|mawar layu|f|22|أَرَى وَرْدَةً ذَابِلَةً.|Saya melihat mawar layu.
+🌺|زَهْرَةُ كَرْكَدِيهٍ|bunga sepatu|m|22|هُنَا زَهْرَةُ كَرْكَدِيهٍ.|Di sini ada bunga sepatu.
+🌻|دَوَّارُ الشَّمْسِ|bunga matahari|m|22|أَرَى دَوَّارَ الشَّمْسِ.|Saya melihat bunga matahari.
+🌼|زَهْرَةٌ صَفْرَاءُ|bunga kuning|m|22|أَرَى زَهْرَةً صَفْرَاءَ.|Saya melihat bunga kuning.
+💐|بَاقَةُ زُهُورٍ|buket bunga|m|22|أَشْتَرِي بَاقَةَ زُهُورٍ.|Saya membeli buket bunga.
+🪷|لُوتُسٌ|teratai|m|22|أَرَى لُوتُسًا.|Saya melihat teratai.
+🪻|زَهْرَةٌ بَنَفْسَجِيَّةٌ|bunga ungu|f|22|أَرَى زَهْرَةً بَنَفْسَجِيَّةً.|Saya melihat bunga ungu.
+🌾|قَمْحٌ|gandum|m|22|أَرَى قَمْحًا.|Saya melihat gandum.
+⚽|كُرَةُ قَدَمٍ|bola sepak|m|23|أَشْتَرِي كُرَةَ قَدَمٍ.|Saya membeli bola sepak.
+🏀|كُرَةُ سَلَّةٍ|bola basket|f|23|أَشْتَرِي كُرَةَ سَلَّةٍ.|Saya membeli bola basket.
+🏈|كُرَةُ قَدَمٍ أَمْرِيكِيَّةٌ|bola football Amerika|f|23|هُنَا كُرَةُ قَدَمٍ أَمْرِيكِيَّةٌ.|Di sini ada bola football Amerika.
+⚾|كُرَةُ بَيْسْبُولٍ|bola bisbol|m|23|أَشْتَرِي كُرَةَ بَيْسْبُولٍ.|Saya membeli bola bisbol.
+🥎|كُرَةٌ لَيِّنَةٌ|bola sofbol|f|23|هُنَا كُرَةٌ لَيِّنَةٌ.|Di sini ada bola sofbol.
+🎾|كُرَةُ تِنِسٍ|bola tenis|m|23|أَشْتَرِي كُرَةَ تِنِسٍ.|Saya membeli bola tenis.
+🏐|كُرَةُ طَائِرَةٌ|bola voli|f|23|هُنَا كُرَةُ طَائِرَةٌ.|Di sini ada bola voli.
+🏉|كُرَةُ رَغْبِي|bola rugbi|m|23|هُنَا كُرَةُ رَغْبِي.|Di sini ada bola rugbi.
+🥏|قُرْصٌ طَائِرٌ|frisbi|m|23|أَشْتَرِي قُرْصًا طَائِرًا.|Saya membeli frisbi.
+🎱|كُرَةُ بِلْيَارْدُو|bola biliar|m|23|هُنَا كُرَةُ بِلْيَارْدُو.|Di sini ada bola biliar.
+🪀|يُويُو|yoyo|m|23|أَشْتَرِي يُويُو.|Saya membeli yoyo.
+🏓|تِنِسُ طَاوِلَةٍ|tenis meja|f|23|هُنَا تِنِسُ طَاوِلَةٍ.|Di sini ada tenis meja.
+🏸|رِيشَةٌ طَائِرَةٌ|bulu tangkis|f|23|هُنَا رِيشَةٌ طَائِرَةٌ.|Di sini ada bulu tangkis.
+🏒|هُوكِي جَلِيدٍ|hoki es|m|23|هُنَا هُوكِي جَلِيدٍ.|Di sini ada hoki es.
+🏑|هُوكِي مَيْدَانٍ|hoki lapangan|m|23|هُنَا هُوكِي مَيْدَانٍ.|Di sini ada hoki lapangan.
+🥍|لَاكْرُوسٌ|lakros|m|23|هُنَا لَاكْرُوسٌ.|Di sini ada lakros.
+🏏|كْرِيكِتٌ|kriket|m|23|هُنَا كْرِيكِتٌ.|Di sini ada kriket.
+🪃|بُومِيرَانْغٌ|bumerang|m|23|أَشْتَرِي بُومِيرَانْغًا.|Saya membeli bumerang.
+🥅|مَرْمًى|gawang|m|23|أَرَى مَرْمًى.|Saya melihat gawang.
+🪁|طَائِرَةٌ وَرَقِيَّةٌ|layang-layang|f|23|أَشْتَرِي طَائِرَةً وَرَقِيَّةً.|Saya membeli layang-layang.
+🦷|سِنٌّ|gigi|m|24|أَرَى سِنًّا.|Saya melihat gigi.
+🦴|عَظْمٌ|tulang|m|24|أَرَى عَظْمًا.|Saya melihat tulang.
+🧠|دِمَاغٌ|otak|m|24|هُنَا دِمَاغٌ.|Di sini ada otak.
+🫀|قَلْبٌ|jantung|m|24|هُنَا قَلْبٌ.|Di sini ada jantung.
+🫁|رِئَتَانِ|paru-paru|m|24|هُنَا رِئَتَانِ.|Di sini ada paru-paru.
+👁️|عَيْنٌ|mata|m|24|أَرَى عَيْنًا.|Saya melihat mata.
+👂|أُذُنٌ|telinga|m|24|أَرَى أُذُنًا.|Saya melihat telinga.
+👃|أَنْفٌ|hidung|m|24|أَرَى أَنْفًا.|Saya melihat hidung.
+👄|فَمٌ|mulut|m|24|أَرَى فَمًا.|Saya melihat mulut.
+👅|لِسَانٌ|lidah|m|24|أَرَى لِسَانًا.|Saya melihat lidah.
+🦶|قَدَمٌ|kaki|m|24|أَرَى قَدَمًا.|Saya melihat kaki.
+🦵|سَاقٌ|betis|m|24|أَرَى سَاقًا.|Saya melihat betis.
+🩸|دَمٌ|darah|m|24|أَرَى دَمًا.|Saya melihat darah.
+💉|حُقْنَةٌ|suntikan|f|24|هُنَا حُقْنَةٌ.|Di sini ada suntikan.
+💊|دَوَاءٌ|obat|m|24|أَشْتَرِي دَوَاءً.|Saya membeli obat.
+🩹|ضِمَادَةٌ|plester luka|f|24|أَسْتَعْمِلُ ضِمَادَةً.|Saya menggunakan plester luka.
+🩺|سَمَّاعَةُ طَبِيبٍ|stetoskop|m|24|أَسْتَعْمِلُ سَمَّاعَةَ طَبِيبٍ.|Saya menggunakan stetoskop.
+🩻|أَشِعَّةٌ سِينِيَّةٌ|sinar-X|f|24|أَرَى أَشِعَّةً سِينِيَّةً.|Saya melihat sinar-X.
+🦠|جُرْثُومَةٌ|kuman|f|24|أَرَى جُرْثُومَةً.|Saya melihat kuman.
+🩼|عُكَّازٌ|tongkat ketiak|m|24|أَسْتَعْمِلُ عُكَّازًا.|Saya menggunakan tongkat ketiak.
+💵|وَرَقَةٌ نَقْدِيَّةٌ|uang kertas|f|25|عِنْدِي وَرَقَةٌ نَقْدِيَّةٌ.|Saya punya uang kertas.
+💴|يَنٌّ يَابَانِيٌّ|yen Jepang|m|25|عِنْدِي يَنٌّ يَابَانِيٌّ.|Saya punya yen Jepang.
+💶|يُورُو|euro|m|25|عِنْدِي يُورُو.|Saya punya euro.
+💷|جُنَيْهٌ إِسْتِرْلِينِيٌّ|pound sterling|m|25|عِنْدِي جُنَيْهٌ إِسْتِرْلِينِيٌّ.|Saya punya pound sterling.
+🪙|عُمْلَةٌ مَعْدِنِيَّةٌ|koin|f|25|عِنْدِي عُمْلَةٌ مَعْدِنِيَّةٌ.|Saya punya koin.
+💳|بِطَاقَةُ ائْتِمَانٍ|kartu kredit|m|25|أَسْتَعْمِلُ بِطَاقَةَ ائْتِمَانٍ.|Saya menggunakan kartu kredit.
+💎|أَلْمَاسٌ|berlian|m|25|أَرَى أَلْمَاسًا.|Saya melihat berlian.
+💍|خَاتَمٌ|cincin|m|25|أَشْتَرِي خَاتَمًا.|Saya membeli cincin.
+👑|تَاجٌ|mahkota|m|25|أَرَى تَاجًا.|Saya melihat mahkota.
+🏆|كَأْسٌ|piala|m|25|أَرَى كَأْسًا.|Saya melihat piala.
+🏅|مِيدَالِيَّةٌ|medali|f|25|عِنْدِي مِيدَالِيَّةٌ.|Saya punya medali.
+🥇|مِيدَالِيَّةٌ ذَهَبِيَّةٌ|medali emas|f|25|عِنْدِي مِيدَالِيَّةٌ ذَهَبِيَّةٌ.|Saya punya medali emas.
+🥈|مِيدَالِيَّةٌ فِضِّيَّةٌ|medali perak|f|25|عِنْدِي مِيدَالِيَّةٌ فِضِّيَّةٌ.|Saya punya medali perak.
+🥉|مِيدَالِيَّةٌ بُرُونْزِيَّةٌ|medali perunggu|f|25|عِنْدِي مِيدَالِيَّةٌ بُرُونْزِيَّةٌ.|Saya punya medali perunggu.
+💱|صَرْفُ عُمْلَاتٍ|penukaran mata uang|m|25|هُنَا صَرْفُ عُمْلَاتٍ.|Di sini ada penukaran mata uang.
+💲|عَلَامَةُ دُولَارٍ|tanda dolar|m|25|أَرَى عَلَامَةَ دُولَارٍ.|Saya melihat tanda dolar.
+🔒|قُفْلٌ|gembok|m|25|أَسْتَعْمِلُ قُفْلًا.|Saya menggunakan gembok.
+🔓|قُفْلٌ مَفْتُوحٌ|gembok terbuka|m|25|هُنَا قُفْلٌ مَفْتُوحٌ.|Di sini ada gembok terbuka.
+🗝️|مِفْتَاحٌ قَدِيمٌ|kunci kuno|m|25|عِنْدِي مِفْتَاحٌ قَدِيمٌ.|Saya punya kunci kuno.
+🎁|هَدِيَّةٌ|hadiah|f|25|أَشْتَرِي هَدِيَّةً.|Saya membeli hadiah.
+🔨|مِطْرَقَةٌ|palu|f|26|أَسْتَعْمِلُ مِطْرَقَةً.|Saya menggunakan palu.
+⚒️|مِطْرَقَةٌ وَمِعْوَلٌ|palu dan beliung|m|26|هُنَا مِطْرَقَةٌ وَمِعْوَلٌ.|Di sini ada palu dan beliung.
+🛠️|أَدَوَاتٌ|peralatan|m|26|أَسْتَعْمِلُ أَدَوَاتٍ.|Saya menggunakan peralatan.
+⛏️|مِعْوَلٌ|beliung|m|26|أَسْتَعْمِلُ مِعْوَلًا.|Saya menggunakan beliung.
+🪓|فَأْسٌ|kapak|m|26|أَسْتَعْمِلُ فَأْسًا.|Saya menggunakan kapak.
+🪚|مِنْشَارٌ|gergaji|m|26|أَسْتَعْمِلُ مِنْشَارًا.|Saya menggunakan gergaji.
+🔩|صَامُولَةٌ وَمِسْمَارٌ|mur dan baut|m|26|هُنَا صَامُولَةٌ وَمِسْمَارٌ.|Di sini ada mur dan baut.
+⚙️|تِرْسٌ|roda gigi|m|26|أَرَى تِرْسًا.|Saya melihat roda gigi.
+🧰|صُنْدُوقُ أَدَوَاتٍ|kotak peralatan|m|26|عِنْدِي صُنْدُوقُ أَدَوَاتٍ.|Saya punya kotak peralatan.
+🪝|خُطَّافٌ|kait|m|26|أَسْتَعْمِلُ خُطَّافًا.|Saya menggunakan kait.
+🔧|مِفْتَاحُ رَبْطٍ|kunci inggris|m|26|أَسْتَعْمِلُ مِفْتَاحَ رَبْطٍ.|Saya menggunakan kunci inggris.
+🪛|مِفَكُّ بَرَاغِيَ|obeng|m|26|أَسْتَعْمِلُ مِفَكَّ بَرَاغِيَ.|Saya menggunakan obeng.
+🔗|سِلْسِلَةٌ|rantai|f|26|أَرَى سِلْسِلَةً.|Saya melihat rantai.
+⛓️|سَلَاسِلُ|rantai-rantai|m|26|أَرَى سَلَاسِلَ.|Saya melihat rantai-rantai.
+🔋|بَطَّارِيَّةٌ|baterai|f|26|أَشْتَرِي بَطَّارِيَّةً.|Saya membeli baterai.
+🔌|قَابِسٌ|steker|m|26|أَسْتَعْمِلُ قَابِسًا.|Saya menggunakan steker.
+🪫|بَطَّارِيَّةٌ ضَعِيفَةٌ|baterai lemah|f|26|هُنَا بَطَّارِيَّةٌ ضَعِيفَةٌ.|Di sini ada baterai lemah.
+🪠|مِكْبَسٌ|penyedot saluran|m|26|أَسْتَعْمِلُ مِكْبَسًا.|Saya menggunakan penyedot saluran.
+🧯|مِطْفَأَةُ حَرِيقٍ|pemadam api|m|26|هُنَا مِطْفَأَةُ حَرِيقٍ.|Di sini ada pemadam api.
+🛡️|دِرْعٌ|perisai|m|26|أَرَى دِرْعًا.|Saya melihat perisai.
+🕐|السَّاعَةُ الْوَاحِدَةُ|pukul satu|m|27|الْآنَ السَّاعَةُ الْوَاحِدَةُ.|Sekarang pukul satu.
+🕑|السَّاعَةُ الثَّانِيَةُ|pukul dua|m|27|الْآنَ السَّاعَةُ الثَّانِيَةُ.|Sekarang pukul dua.
+🕒|السَّاعَةُ الثَّالِثَةُ|pukul tiga|m|27|الْآنَ السَّاعَةُ الثَّالِثَةُ.|Sekarang pukul tiga.
+🕓|السَّاعَةُ الرَّابِعَةُ|pukul empat|m|27|الْآنَ السَّاعَةُ الرَّابِعَةُ.|Sekarang pukul empat.
+🕔|السَّاعَةُ الْخَامِسَةُ|pukul lima|m|27|الْآنَ السَّاعَةُ الْخَامِسَةُ.|Sekarang pukul lima.
+🕕|السَّاعَةُ السَّادِسَةُ|pukul enam|m|27|الْآنَ السَّاعَةُ السَّادِسَةُ.|Sekarang pukul enam.
+🕖|السَّاعَةُ السَّابِعَةُ|pukul tujuh|m|27|الْآنَ السَّاعَةُ السَّابِعَةُ.|Sekarang pukul tujuh.
+🕗|السَّاعَةُ الثَّامِنَةُ|pukul delapan|m|27|الْآنَ السَّاعَةُ الثَّامِنَةُ.|Sekarang pukul delapan.
+🕘|السَّاعَةُ التَّاسِعَةُ|pukul sembilan|m|27|الْآنَ السَّاعَةُ التَّاسِعَةُ.|Sekarang pukul sembilan.
+🕙|السَّاعَةُ الْعَاشِرَةُ|pukul sepuluh|m|27|الْآنَ السَّاعَةُ الْعَاشِرَةُ.|Sekarang pukul sepuluh.
+🕚|السَّاعَةُ الْحَادِيَةَ عَشْرَةَ|pukul sebelas|m|27|الْآنَ السَّاعَةُ الْحَادِيَةَ عَشْرَةَ.|Sekarang pukul sebelas.
+🕜|السَّاعَةُ الْوَاحِدَةُ وَالنِّصْفُ|pukul satu tiga puluh|m|27|الْآنَ السَّاعَةُ الْوَاحِدَةُ وَالنِّصْفُ.|Sekarang pukul satu tiga puluh.
+🕝|السَّاعَةُ الثَّانِيَةُ وَالنِّصْفُ|pukul dua tiga puluh|m|27|الْآنَ السَّاعَةُ الثَّانِيَةُ وَالنِّصْفُ.|Sekarang pukul dua tiga puluh.
+🕞|السَّاعَةُ الثَّالِثَةُ وَالنِّصْفُ|pukul tiga tiga puluh|m|27|الْآنَ السَّاعَةُ الثَّالِثَةُ وَالنِّصْفُ.|Sekarang pukul tiga tiga puluh.
+🕟|السَّاعَةُ الرَّابِعَةُ وَالنِّصْفُ|pukul empat tiga puluh|m|27|الْآنَ السَّاعَةُ الرَّابِعَةُ وَالنِّصْفُ.|Sekarang pukul empat tiga puluh.
+🕠|السَّاعَةُ الْخَامِسَةُ وَالنِّصْفُ|pukul lima tiga puluh|m|27|الْآنَ السَّاعَةُ الْخَامِسَةُ وَالنِّصْفُ.|Sekarang pukul lima tiga puluh.
+🕡|السَّاعَةُ السَّادِسَةُ وَالنِّصْفُ|pukul enam tiga puluh|m|27|الْآنَ السَّاعَةُ السَّادِسَةُ وَالنِّصْفُ.|Sekarang pukul enam tiga puluh.
+🕢|السَّاعَةُ السَّابِعَةُ وَالنِّصْفُ|pukul tujuh tiga puluh|m|27|الْآنَ السَّاعَةُ السَّابِعَةُ وَالنِّصْفُ.|Sekarang pukul tujuh tiga puluh.
+🕣|السَّاعَةُ الثَّامِنَةُ وَالنِّصْفُ|pukul delapan tiga puluh|m|27|الْآنَ السَّاعَةُ الثَّامِنَةُ وَالنِّصْفُ.|Sekarang pukul delapan tiga puluh.
+🕤|السَّاعَةُ التَّاسِعَةُ وَالنِّصْفُ|pukul sembilan tiga puluh|m|27|الْآنَ السَّاعَةُ التَّاسِعَةُ وَالنِّصْفُ.|Sekarang pukul sembilan tiga puluh.
+🇸🇦|السُّعُودِيَّةُ|Arab Saudi|m|28|هٰذِهِ السُّعُودِيَّةُ.|Ini Arab Saudi.
+🇮🇩|إِنْدُونِيسِيَا|Indonesia|m|28|هٰذِهِ إِنْدُونِيسِيَا.|Ini Indonesia.
+🇲🇾|مَالِيزِيَا|Malaysia|m|28|هٰذِهِ مَالِيزِيَا.|Ini Malaysia.
+🇪🇬|مِصْرُ|Mesir|m|28|هٰذِهِ مِصْرُ.|Ini Mesir.
+🇯🇴|الْأُرْدُنُّ|Yordania|m|28|هٰذَا الْأُرْدُنُّ.|Ini Yordania.
+🇵🇸|فِلَسْطِينُ|Palestina|m|28|هٰذِهِ فِلَسْطِينُ.|Ini Palestina.
+🇸🇾|سُورِيَا|Suriah|m|28|هٰذِهِ سُورِيَا.|Ini Suriah.
+🇮🇶|الْعِرَاقُ|Irak|m|28|هٰذَا الْعِرَاقُ.|Ini Irak.
+🇾🇪|الْيَمَنُ|Yaman|m|28|هٰذَا الْيَمَنُ.|Ini Yaman.
+🇰🇼|الْكُوَيْتُ|Kuwait|m|28|هٰذِهِ الْكُوَيْتُ.|Ini Kuwait.
+🇶🇦|قَطَرُ|Qatar|m|28|هٰذِهِ قَطَرُ.|Ini Qatar.
+🇦🇪|الْإِمَارَاتُ|Uni Emirat Arab|m|28|هٰذِهِ الْإِمَارَاتُ.|Ini Uni Emirat Arab.
+🇧🇭|الْبَحْرَيْنُ|Bahrain|m|28|هٰذِهِ الْبَحْرَيْنُ.|Ini Bahrain.
+🇴🇲|عُمَانُ|Oman|m|28|هٰذِهِ عُمَانُ.|Ini Oman.
+🇱🇧|لُبْنَانُ|Lebanon|m|28|هٰذَا لُبْنَانُ.|Ini Lebanon.
+🇲🇦|الْمَغْرِبُ|Maroko|m|28|هٰذَا الْمَغْرِبُ.|Ini Maroko.
+🇩🇿|الْجَزَائِرُ|Aljazair|m|28|هٰذِهِ الْجَزَائِرُ.|Ini Aljazair.
+🇹🇳|تُونِسُ|Tunisia|m|28|هٰذِهِ تُونِسُ.|Ini Tunisia.
+🇱🇾|لِيبِيَا|Libya|m|28|هٰذِهِ لِيبِيَا.|Ini Libya.
+🇸🇩|السُّودَانُ|Sudan|m|28|هٰذَا السُّودَانُ.|Ini Sudan.
+🐱|قِطٌّ|kucing|m|29
+🐶|كَلْبٌ|anjing|m|29
+🐄|بَقَرَةٌ|sapi|f|29
+🐐|عَنْزَةٌ|kambing betina|f|29
+🐑|خَرُوفٌ|domba jantan|m|29
+🐴|حِصَانٌ|kuda|m|29
+🐪|جَمَلٌ|unta|m|29
+🐔|دَجَاجَةٌ|ayam betina|f|29
+🦆|بَطَّةٌ|bebek|f|29
+🐦|طَائِرٌ|burung|m|29
+🐟|سَمَكَةٌ|ikan|f|29
+🐝|نَحْلَةٌ|lebah|f|29
+🐜|نَمْلَةٌ|semut|f|29
+🦋|فَرَاشَةٌ|kupu-kupu|f|29
+🐰|أَرْنَبٌ|kelinci|m|29
+🐘|فِيلٌ|gajah|m|29
+🦁|أَسَدٌ|singa|m|29
+🐯|نَمِرٌ|harimau|m|29
+🐍|حَيَّةٌ|ular|f|29
+🐵|قِرْدٌ|monyet|m|29
+👨‍🏫|مُعَلِّمٌ|guru|m|30
+👨‍⚕️|طَبِيبٌ|dokter|m|30
+👩‍⚕️|مُمَرِّضَةٌ|perawat|f|30
+👨‍🌾|فَلَّاحٌ|petani|m|30
+🎣|صَيَّادُ سَمَكٍ|nelayan|m|30
+🛒|تَاجِرٌ|pedagang|m|30
+🚕|سَائِقٌ|sopir|m|30
+👮|شُرْطِيٌّ|polisi|m|30
+🪖|جُنْدِيٌّ|tentara|m|30
+👨‍🍳|طَبَّاخٌ|koki|m|30
+🪡|خَيَّاطٌ|penjahit|m|30
+💈|حَلَّاقٌ|tukang cukur|m|30
+🪵|نَجَّارٌ|tukang kayu|m|30
+🔧|مِيكَانِيكِيٌّ|montir|m|30
+🏗️|مُهَنْدِسٌ|insinyur|m|30
+⚖️|قَاضٍ|hakim|m|30
+✍️|كَاتِبٌ|penulis|m|30
+📰|صَحَفِيٌّ|wartawan|m|30
+🥖|خَبَّازٌ|tukang roti|m|30
+📢|مُؤَذِّنٌ|muazin|m|30
+👨|أَبٌ|ayah|m|31
+👩|أُمٌّ|ibu|f|31
+👦|أَخٌ كَبِيرٌ|kakak laki-laki|m|31
+👧|أُخْتٌ كَبِيرَةٌ|kakak perempuan|f|31
+🧒|أَخٌ صَغِيرٌ|adik laki-laki|m|31
+👶|أُخْتٌ صَغِيرَةٌ|adik perempuan|f|31
+👴|جَدٌّ|kakek|m|31
+👵|جَدَّةٌ|nenek|f|31
+🤵|زَوْجٌ|suami|m|31
+👰|زَوْجَةٌ|istri|f|31
+🧑|اِبْنٌ|anak laki-laki|m|31
+👩‍🦰|اِبْنَةٌ|anak perempuan|f|31
+🍼|رَضِيعٌ|bayi|m|31
+🧔|عَمٌّ|paman dari ayah|m|31
+👩‍🦳|عَمَّةٌ|bibi dari ayah|f|31
+👨‍🦱|خَالٌ|paman dari ibu|m|31
+👩‍🦱|خَالَةٌ|bibi dari ibu|f|31
+👦🏻|حَفِيدٌ|cucu laki-laki|m|31
+👧🏻|حَفِيدَةٌ|cucu perempuan|f|31
+👨‍👩‍👧‍👦|أُسْرَةٌ|keluarga|f|31
