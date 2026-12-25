@@ -2,7 +2,7 @@
  "aplikasi": "muqarrar",
  "sumber": "markazinayah.com/muqarrar-data-terjemahan-N/",
  "total_berkas": 47,
- "total_byte": 38932894,
+ "total_byte": 38968828,
  "total_kunci": 982,
  "berkas": [
   {
@@ -13,15 +13,15 @@
   },
   {
    "berkas": "data-terjemahan-10.json",
-   "byte": 2530347,
+   "byte": 2538029,
    "kunci": 1,
-   "sha256": "928eb5f958efb195d829c4761f426247bf64f15cb989ac505c467ec549abd557"
+   "sha256": "2926bf07bcdcf6958c46e852a3408ef112f68c90c2ce8a658f78e21d554b5af5"
   },
   {
    "berkas": "data-terjemahan-11.json",
-   "byte": 2616794,
+   "byte": 2625250,
    "kunci": 1,
-   "sha256": "1ed69fca257f2ba469a26d8fce54b36183b4db6356dffa3c46470b19aa8be889"
+   "sha256": "d18083865f172721af5041827d0dc792edee6e8d0592f6a806e1f5e93b0bc691"
   },
   {
    "berkas": "data-terjemahan-12.json",
@@ -55,15 +55,15 @@
   },
   {
    "berkas": "data-terjemahan-17.json",
-   "byte": 262293,
+   "byte": 262413,
    "kunci": 10,
-   "sha256": "91eb5d5b058c8cb32b5921425f1dc46b48b751fe18f420cc9c9efeb81abc4bed"
+   "sha256": "6c8e4cb653155d7a0cb48901bc9920bf8213bc587af8b2923e54cfc3478e2dca"
   },
   {
    "berkas": "data-terjemahan-18.json",
-   "byte": 241476,
+   "byte": 231383,
    "kunci": 10,
-   "sha256": "946beaad24eef94192aad9ab81c33f3bd14e0231f21dad1cedbd1c7351aec387"
+   "sha256": "7eb84f47fb6482543bdad16ab98d905a4360e57fb10d412c8da8cc59d930a940"
   },
   {
    "berkas": "data-terjemahan-19.json",
@@ -85,9 +85,9 @@
   },
   {
    "berkas": "data-terjemahan-21.json",
-   "byte": 236707,
+   "byte": 237030,
    "kunci": 10,
-   "sha256": "5a74ea7310881a0d2c57c2b6fc4874691693e6c8e6b5473cc3addb7dd49930e5"
+   "sha256": "294343ccb03fae1ea2b2e0bcb188e5012b1bd8ae68582b9247abe4c55c4f4d03"
   },
   {
    "berkas": "data-terjemahan-22.json",
@@ -97,15 +97,15 @@
   },
   {
    "berkas": "data-terjemahan-23.json",
-   "byte": 202925,
+   "byte": 203006,
    "kunci": 10,
-   "sha256": "2dcc079ae7801f4522aff6cb3b80c46411ebcfe6c62ba09040b4bcd4a037ce10"
+   "sha256": "8cf2442cf20c7e7adfc52d43a2c46ddd838f7983abb7b41fa317c1cb7f5c32cc"
   },
   {
    "berkas": "data-terjemahan-24.json",
-   "byte": 253205,
+   "byte": 253261,
    "kunci": 10,
-   "sha256": "59d8f9a3bdce620ab316bc42fee5555e9006daeef5aae12291fbfc9dc5bc1da0"
+   "sha256": "a8fd3ff0ae09bf7e4458d72fb5f0f8404356165ff8b5c616913d400a5086ef4a"
   },
   {
    "berkas": "data-terjemahan-25.json",
@@ -139,15 +139,15 @@
   },
   {
    "berkas": "data-terjemahan-3-bagian1.json",
-   "byte": 3344427,
+   "byte": 3344567,
    "kunci": 18,
-   "sha256": "9e206238d225ea093138665c573e0173fcbb768dc0f1ec09b6317036c415a225"
+   "sha256": "57574693a95478b645bda8741793a6f54cb3c1d097fcbd2b4bbfeb70979871ab"
   },
   {
    "berkas": "data-terjemahan-3-bagian2.json",
-   "byte": 3126757,
+   "byte": 3126847,
    "kunci": 5,
-   "sha256": "5c363789cf47601d551ff6322250c26503ad0a5c9425e83a72c4b7c11c90513c"
+   "sha256": "3453cd668b151fded2d9aa31d1dfc48e00861e17e3daa80545d50298a2d205fa"
   },
   {
    "berkas": "data-terjemahan-3-bagian3.json",
@@ -253,39 +253,39 @@
   },
   {
    "berkas": "data-terjemahan-5.json",
-   "byte": 2869967,
+   "byte": 2870155,
    "kunci": 2,
-   "sha256": "4ba4bc0082e6ae4b05af456f08fa2370681f0277a84686dcb36035e90061ff43"
+   "sha256": "9fa2a9aab4e9690b319f61239403fa08912cd76d77f6480d73e54d3bdb819d69"
   },
   {
    "berkas": "data-terjemahan-6.json",
-   "byte": 3084648,
+   "byte": 3093833,
    "kunci": 2,
-   "sha256": "9838222fa2a7bb2869eb8ea9c6319375c1aae32e265cfdaa3f2a8620121da1bd"
+   "sha256": "fa57203b55324074bc00c3bade975551c8dda1fbf527ce927aa8a2fa97cd9b03"
   },
   {
    "berkas": "data-terjemahan-7-bagian1.json",
-   "byte": 2053962,
+   "byte": 2057070,
    "kunci": 1,
-   "sha256": "d82809e41036922cf10a378d36ebd06ca853edb5604193e10504d2bf51fbd65e"
+   "sha256": "df3f8e3af2500eac50834f13361c708880762349463620c3529fd1c4dcbe12bc"
   },
   {
    "berkas": "data-terjemahan-7-bagian2.json",
-   "byte": 1633805,
+   "byte": 1638418,
    "kunci": 1,
-   "sha256": "9cd211bf1a2aeebd23a330f126769893ad6e92865ca01a46d181dd54fe740f71"
+   "sha256": "a7251c2c332998cd4bd59515dc456e5b595f389ca29b73ce4bbd179249569eca"
   },
   {
    "berkas": "data-terjemahan-8.json",
-   "byte": 2714445,
+   "byte": 2716072,
    "kunci": 1,
-   "sha256": "87631736accd5619f74a352dbd09caab91e6afa24ca5baea59b40382cba0e5a0"
+   "sha256": "be9193dc97457d599eae5af661dd3f0b668b480aa1c5f323c0580942aa0dee10"
   },
   {
    "berkas": "data-terjemahan-9.json",
-   "byte": 2738978,
+   "byte": 2749336,
    "kunci": 1,
-   "sha256": "b451bddb8b558d39f154da302517fa0dbf913cb5e74698d1ac6024e31478da40"
+   "sha256": "4039a20e0c95a58ef747dfcba63757579eee8ebc4878f6c481264fa5f089989d"
   }
  ]
 }
