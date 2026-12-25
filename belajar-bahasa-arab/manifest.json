@@ -1,0 +1,128 @@
+{
+ "aplikasi": "belajar-bahasa-arab",
+ "sumber": "markazinayah.com/belajar-data-*/ (blok pre bba-*; kursus fragmen HTML mi-bba-kursus-data-N)",
+ "total_berkas": 20,
+ "total_byte": 7420961,
+ "berkas": [
+  {
+   "berkas": "bacaan.json",
+   "byte": 242279,
+   "kunci": 2,
+   "sha256": "e331a87f84dd4576665af917bbc9d5262fdcc9321395a7438371744a92cedba9"
+  },
+  {
+   "berkas": "bergambar--bba-cerita-data.json",
+   "byte": 169260,
+   "kunci": 114,
+   "sha256": "c78fee31bb8820f168e8e58ceedf37e3815cdd71899d4b591d18cd4d86cd8778"
+  },
+  {
+   "berkas": "bergambar--bba-gambar-data.txt",
+   "byte": 50166,
+   "kunci": null,
+   "sha256": "35a79dec1a9721432ab6393301bc348f7b18d9ae65b36e2f0899582fbb79da1a"
+  },
+  {
+   "berkas": "bergambar--bba-kode-malas.json",
+   "byte": 346560,
+   "kunci": 17,
+   "sha256": "2abd2effd2a983c353f4e2af2883e8d4389f0990382b282d6a606ab4375ff527"
+  },
+  {
+   "berkas": "indeks-bagian1.json",
+   "byte": 1458936,
+   "kunci": 7,
+   "sha256": "da7baaf7c29b156f87524b73762b1a7b711e8c5fe119ee5a726ac68f6156f8d9"
+  },
+  {
+   "berkas": "indeks-bagian2.json",
+   "byte": 3154905,
+   "kunci": 2,
+   "sha256": "bd861e7ee3e4cc07182b51d38dda1066e3bf27c38dd8634f3ff9b192bbd64e42"
+  },
+  {
+   "berkas": "kursus-1.html",
+   "byte": 92883,
+   "kunci": null,
+   "sha256": "aa32e3ce32e0c15778e3042f114da6575192ba3d409613f07dc6fa7fe860afe1"
+  },
+  {
+   "berkas": "kursus-10.html",
+   "byte": 125767,
+   "kunci": null,
+   "sha256": "6bbc8636a79bf1327e49542a50cb31507a84b4d52d18e138f139a619d8337869"
+  },
+  {
+   "berkas": "kursus-2.html",
+   "byte": 97225,
+   "kunci": null,
+   "sha256": "3d65bbfcef8285846431129b508a3b4b2a09a6bbd9451789bc617d469cf08bfd"
+  },
+  {
+   "berkas": "kursus-3.html",
+   "byte": 114380,
+   "kunci": null,
+   "sha256": "2fd4f59b803389247bf4b037d3e9bf54222192398e840c926fa737790b3fd49e"
+  },
+  {
+   "berkas": "kursus-4.html",
+   "byte": 124816,
+   "kunci": null,
+   "sha256": "e34f4b1f62d24f86b9f04db394202dfbf3e82c089b7a68e577830476b7bcaea8"
+  },
+  {
+   "berkas": "kursus-5.html",
+   "byte": 138338,
+   "kunci": null,
+   "sha256": "f1abf11d248146a05d9994a9e4b5ab9a629d67271a72f1bf29dd28fe96565b4e"
+  },
+  {
+   "berkas": "kursus-6.html",
+   "byte": 120071,
+   "kunci": null,
+   "sha256": "75e63f2ae866fc0fd00d473af91a022045a8ad9125fb89dc70ee2b29c9cf999d"
+  },
+  {
+   "berkas": "kursus-7.html",
+   "byte": 95685,
+   "kunci": null,
+   "sha256": "cdd347d2d15f7b94ebdcb633a25d1924230036852e96c8cbc640db0d47db971e"
+  },
+  {
+   "berkas": "kursus-8.html",
+   "byte": 108648,
+   "kunci": null,
+   "sha256": "6e7a76e7e9f68027aa8b2c90f5b33d157f934fa0ff870a23a21e058bdbba4c21"
+  },
+  {
+   "berkas": "kursus-9.html",
+   "byte": 122330,
+   "kunci": null,
+   "sha256": "0bb93dbaee112cc5d27711f3db4b39cb6c41cefcec553a32d7e49bb392ac10ff"
+  },
+  {
+   "berkas": "nasehat.json",
+   "byte": 72216,
+   "kunci": 126,
+   "sha256": "6a18bd6f8a18410596d66119ea60e4c1d7993042b7ddae3d5c9154a1c20f9689"
+  },
+  {
+   "berkas": "percakapan.json",
+   "byte": 250283,
+   "kunci": 64,
+   "sha256": "0b6946cf1f0b9026f6de36e23a8d128699af6f272ff9bf77593f6b07ff9aead0"
+  },
+  {
+   "berkas": "usia.json",
+   "byte": 118651,
+   "kunci": 2,
+   "sha256": "a7da2b751d2117a3daf32389af95c0cfec4fa7c6e89501f2c643877f019efbc1"
+  },
+  {
+   "berkas": "uslub.json",
+   "byte": 417562,
+   "kunci": 1025,
+   "sha256": "49e17fac7e8d111ff1deb30f54d7c5423c9d268822b1712f36e8535ac9ada1f8"
+  }
+ ]
+}
