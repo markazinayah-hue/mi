@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mukhtashar Minhajil Qashidin</title>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;700&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--hijau:#264a3a;--aksen:#264a3a;--emas:#d9b977;--kertas:#f5ede3;--kartu:#fffdf8;--garis:#e6dcc0;--teks:#23302a;--redup:#6b7268;--matan:#8a3b12;--ayat:#1d6b4a;--sa:1;--si:1;--fa:Amiri;--dasar:25px}
+@media (max-width:600px){:root{--dasar:20px}}
+html.l-putih{--kertas:#fff;--kartu:#fff;--garis:#e3e3e3}
+html.l-malam{--kertas:#121814;--kartu:#1b231e;--garis:#2e3a32;--teks:#e8e4d8;--redup:#a3aa9f;--matan:#f0b183;--ayat:#8fd3ae;--aksen:#d9b977;--hijau:#1f3d30}
+html.w-tembaga{--hijau:#7a4a2a;--aksen:#7a4a2a}
+html.w-tembaga.l-malam{--hijau:#5a371f;--aksen:#e0a978}
+*{box-sizing:border-box}
+html{scroll-padding-top:70px}
+body{margin:0;background:var(--kertas);color:var(--teks);font:16px/1.75 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+button,.tb{font:inherit;cursor:pointer;color:var(--aksen);background:var(--kartu);border:1px solid var(--garis);border-radius:10px;min-height:40px;padding:4px 12px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:6px}
+select{font:inherit;width:100%;padding:8px 10px;border:1px solid var(--garis);border-radius:10px;background:var(--kartu);color:var(--teks)}
+input{font:inherit;width:100%;padding:10px 12px;border:1px solid var(--garis);border-radius:10px;background:var(--kartu);color:var(--teks)}
+svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+[hidden]{display:none!important}
+.atas{position:sticky;top:0;z-index:5;background:var(--kertas);border-bottom:1px solid var(--garis)}
+.baris{display:flex;gap:2px;align-items:center;max-width:820px;margin:0 auto;padding:4px 6px}
+.ikon{width:40px;height:40px;padding:0;border:0;background:none;flex:none}
+.jd{flex:1;min-width:0;padding:0 6px;font-weight:700;font-size:.92rem;line-height:1.25;color:var(--aksen);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.jd small{display:block;font-weight:400;font-size:.76rem;color:var(--redup);overflow:hidden;text-overflow:ellipsis}
+#maju{height:3px;background:var(--emas);width:0}
+main{max-width:820px;margin:0 auto;padding:12px 12px 80px}
+.draf{background:#fff4d6;color:#3a321c;border:1px solid var(--emas);border-radius:10px;padding:8px 12px;font-size:13px;margin-bottom:12px}
+.sampul{background:var(--hijau);color:#fff;border-radius:18px;padding:22px 16px;text-align:center;border-bottom:4px solid var(--emas)}
+.sampul .ar{font-size:30px;line-height:1.8;font-weight:700;color:#f6e5bd;text-align:center;text-align-last:center}
+.sampul h1{font-size:1.25rem;margin:4px 0}
+.sampul p{margin:2px 0;font-size:.9rem}
+.aksi{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:12px 0}
+.tb{border-radius:999px;font-weight:600;font-size:.92rem}
+.tb.utama{background:var(--hijau);color:#fff;border-color:var(--hijau)}
+.ar{font-family:var(--fa),'Noto Naskh Arabic',serif;direction:rtl;font-size:calc(var(--dasar)*var(--sa));line-height:2.15;text-align:justify;text-align-last:right;margin:0}
+.id{font-size:calc(16px*var(--si));text-align:justify;margin:4px 0 0;white-space:pre-line}
+h2.rubu{margin:22px 0 8px;font-size:1.05rem;color:var(--aksen);text-align:center}
+h2.rubu .ar{text-align:center;text-align-last:center}
+details.kitab{background:var(--kartu);border:1px solid var(--garis);border-left:5px solid var(--garis);border-radius:12px;margin:8px 0;overflow:hidden}
+details.kitab.demo{border-left-color:var(--aksen)}
+details.kitab summary{cursor:pointer;padding:10px 12px;font-weight:700;color:var(--aksen);list-style:none}
+.j{display:block;width:100%}
+.j .ar{font-size:calc(21px*var(--sa));line-height:1.8;text-align:right;text-align-last:right}
+.j span{display:block}
+.j .kecil{font-size:13px;font-weight:400;color:var(--redup);line-height:1.45}
+.item{display:block;width:100%;text-align:left;border:0;border-top:1px solid var(--garis);border-radius:0;background:none;padding:8px 12px 8px 20px;color:var(--teks)}
+.item[disabled]{cursor:default;opacity:.45}
+.tanda{font-size:12px;color:var(--redup)}
+.judulbab{background:var(--hijau);color:#fff;border-radius:16px;padding:14px;text-align:center;border-bottom:4px solid var(--emas);margin-bottom:8px}
+.judulbab .ar{color:#f6e5bd;text-align:center;text-align-last:center}
+.judulbab .kecil{color:#fff;font-size:14px}
+.judulbab .induk{font-size:12px;opacity:.75}
+.lembaran{background:var(--kartu);border:1px solid var(--garis);border-radius:14px;padding:16px 18px 20px}
+.p{margin:0;padding:6px 0 10px;border-radius:8px}
+.p sup{font:700 11px/1 system-ui,sans-serif;color:var(--aksen)}
+h3.fasl{margin:20px 0 6px;text-align:center;color:var(--aksen);font-size:1rem;line-height:1.5;border-bottom:2px solid var(--emas);padding-bottom:6px}
+h3.fasl .ar{display:block;text-align:center;text-align-last:center;font-size:calc(21px*var(--sa));line-height:1.9}
+.derajat{margin:6px 0 0;padding:4px 10px;border-left:3px solid var(--emas);background:rgba(217,185,119,.12);border-radius:6px;font-size:12.5px;line-height:1.6}
+.derajat b{color:var(--aksen)}
+.derajat a{color:var(--aksen)}
+.catkaki{border-top:1px solid var(--emas);margin-top:12px;padding-top:8px}
+.catkaki b{font-size:13px;color:var(--redup)}
+.tb.on{color:#c8921a}.tb.on svg{fill:currentColor}
+body.m-a h3.fasl .kecil,body.m-i h3.fasl .ar{display:none}
+.cat{margin:4px 0;font-size:13px}
+.cat .ar{display:block;font-size:calc(17px*var(--sa));line-height:1.9}
+.p.sorot,h3.sorot{background:rgba(217,185,119,.32)}
+.matan{color:var(--matan)}
+.ayat{color:var(--ayat)}
+mark{background:#ffe38a;color:#222;border-radius:3px}
+.lain{display:flex;gap:6px;flex-wrap:wrap;align-items:flex-start;margin-top:8px;font-size:12.5px;color:var(--redup)}
+.lain details{background:rgba(217,185,119,.18);border-radius:8px;padding:2px 10px}
+.lain summary{cursor:pointer}
+.alat{display:flex;gap:2px;align-items:center;margin-top:6px;border-top:1px solid var(--garis);padding-top:4px}
+.alat button,.alat a{width:40px;height:36px;min-height:36px;padding:0;border:0;background:none;color:var(--redup);display:inline-flex;align-items:center;justify-content:center}
+.alat svg{width:19px;height:19px}
+.alat .on{color:#c8921a}
+.alat .on svg{fill:currentColor}
+.alat .hal{margin-left:auto;font-size:12px;color:var(--redup)}
+.navbab{display:flex;gap:10px;justify-content:space-between;margin-top:18px}
+.navbab button{flex:1;min-width:0;display:block;text-align:left;line-height:1.35;padding:8px 12px}
+.navbab button.lanjut{text-align:right}
+.navbab small{display:block;color:var(--redup);font-size:.76rem}
+.navbab span{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600}
+.hasil{display:block;width:100%;text-align:left;margin:8px 0;padding:10px 14px;line-height:1.6;color:var(--teks)}
+.hasil small{display:block;color:var(--redup)}
+.hasil .potong{display:block}
+.tirai{position:fixed;inset:0;background:#0007;z-index:8}
+.lembar{position:fixed;top:0;bottom:0;right:0;width:min(420px,92vw);background:var(--kertas);z-index:9;display:flex;flex-direction:column;box-shadow:-6px 0 24px #0003}
+.lembar .kp{display:flex;align-items:center;gap:6px;padding:6px 10px;border-bottom:1px solid var(--garis)}
+.lembar .kp b{flex:1;color:var(--aksen)}
+.lembar .gulir{overflow:auto;padding:10px 12px 40px;flex:1}
+.pil{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 8px;margin:0;padding:6px 0;border-bottom:1px solid var(--garis)}
+.pil>b{font-size:13px;font-weight:600;color:var(--redup)}
+.pil div{display:flex;margin-left:auto;border:1px solid var(--garis);border-radius:8px;overflow:hidden;background:var(--kartu)}
+.pil button{min-height:30px;padding:2px 10px;font-size:12.5px;border:0;border-radius:0}
+.pil button+button{border-left:1px solid var(--garis)}
+.pil select{width:auto;max-width:68%;margin-left:auto;padding:3px 6px;font-size:13px;border-radius:8px}
+.pil>.tanda{flex:1 1 100%}
+.cetak label{display:flex;align-items:center;gap:8px;flex:1 1 100%}
+.cetak label select{flex:1;min-width:0;max-width:none}
+.pil.cetak .tombol{flex:1 1 100%;gap:6px;border:0;background:none;margin:2px 0 0}
+.cetak .tombol button{flex:1;border:1px solid var(--garis);border-radius:8px}
+.cetak .tombol button.utama{background:var(--hijau);color:#fff;border-color:var(--hijau)}
+.cetak button svg,.lembar .aksi svg{width:15px;height:15px}
+.lembar{width:min(340px,86vw)}
+.lembar .gulir{padding:4px 12px 24px}
+.lembar .kp{padding:2px 10px}
+.lembar .aksi{margin:6px 0;gap:6px}
+.lembar .aksi .tb{min-height:32px;padding:2px 12px;font-size:13px}
+button[aria-pressed=true]{background:var(--hijau);color:#fff;border-color:var(--hijau)}
+.salinan{position:fixed;left:5%;right:5%;top:15%;z-index:10;background:var(--kartu);border:1px solid var(--emas);border-radius:14px;padding:12px}
+.salinan textarea{width:100%;height:220px;font:inherit}
+.roti{position:fixed;left:50%;bottom:74px;transform:translateX(-50%);background:var(--hijau);color:#fff;border-radius:999px;padding:6px 16px;font-size:14px;z-index:11;white-space:nowrap}
+.apung{position:fixed;right:12px;bottom:14px;z-index:6;border-radius:999px;width:46px;height:46px;padding:0;box-shadow:0 3px 12px #0003}
+.apung.kiri{left:12px;right:auto}
+.penuh .atas{display:none}
+body.m-a .id,body.m-a .j .kecil,body.m-a .judulbab .kecil,body.m-i .ar{display:none}
+body.m-i .j .kecil{display:block;font-size:15px;color:inherit}
+body.m-i .judulbab .kecil{font-size:18px;font-weight:700}
+body.m-i .sampul .ar{display:block}
+body.m-a .item,body.m-a details.kitab{direction:rtl}
+body.m-a .item{padding:8px 20px 8px 12px;text-align:right}
+body.m-a details.kitab{border-left-width:1px;border-right:5px solid var(--garis)}
+body.m-a details.kitab.demo{border-right-color:var(--aksen)}
+.catkaki .cat,.derajat{text-align:justify}
+.catkaki .cat .ar{text-align:justify;text-align-last:right}
+body.tanpa-kaki .derajat,body.tanpa-kaki .lain,body.tanpa-kaki .catkaki,body.tanpa-kaki .p sup{display:none}
+html:not(.bisa-unduh) .pdf{display:none}
+/* daftar isi samping: huruf kecil tanpa kotak, warna tetap */
+.lembar h2.rubu{margin:10px 0 2px;font-size:11.5px;text-align:left}
+.lembar details.kitab{background:none;border:0;border-bottom:1px solid var(--garis);border-radius:0;margin:0}
+.lembar details.kitab summary{padding:5px 2px}
+.lembar .j .kecil{font-size:12.5px;line-height:1.35}
+.lembar summary .kecil{font-weight:700;color:var(--aksen)}
+.lembar .j .ar{font-size:calc(15px*var(--sa));line-height:1.6}
+body:not(.m-a) .lembar .j .ar{display:none}
+.lembar .item{border:0;padding:4px 2px 4px 14px;min-height:0}
+.lembar .item .kecil{color:var(--teks)}
+body.m-i .lembar .j .kecil{font-size:12.5px}
+body.m-a .lembar h2.rubu{text-align:right}
+body.m-a .lembar .item{padding:4px 14px 4px 2px}
+body.m-a .lembar details.kitab{border-right:0}
+.mp3{display:flex;flex-direction:column;align-items:center;gap:6px;margin:0 0 12px}
+.mp3 audio{width:100%;max-width:420px;height:36px}
+</style>
+</head>
+<body class="m-d">
+<header class="atas"><div class="baris">
+<button class="ikon" data-x="awal" aria-label="Halaman awal" title="Halaman awal"></button>
+<div class="jd"><span id="jd">Mukhtashar Minhajil Qashidin</span><small id="sj">Maktabah · Adab &amp; Tazkiyatun Nafs</small></div>
+<button class="ikon" data-x="cari" aria-label="Cari" title="Cari"></button>
+<button class="ikon" data-x="atur" aria-label="Pengaturan" title="Pengaturan"></button>
+<button class="ikon" data-x="isi" aria-label="Daftar isi" title="Daftar isi"></button>
+</div><div id="maju"></div></header>
+<main id="m"></main>
+<div class="tirai" id="tirai" hidden></div>
+<aside class="lembar" id="lembar" hidden><div class="kp"><b id="lj"></b><button class="ikon" data-x="tutup" aria-label="Tutup"></button></div><div class="gulir" id="lg"></div></aside>
+<button class="apung" id="naik" data-x="naik" aria-label="Kembali ke atas" hidden></button>
+<button class="apung kiri" id="keluar" data-x="keluar" aria-label="Keluar dari baca penuh" hidden></button>
+<div class="roti" id="roti" hidden></div>
+<div class="salinan" id="salinan" hidden><b>Teks untuk disalin manual</b><textarea id="teks" readonly></textarea><div class="aksi"><button data-x="tutupsalin">Tutup</button></div></div>
+<script>
+let D=null;
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+const I={awal:'M3 11 12 4l9 7M6 10v10h12V10',cari:'M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM20 20l-4-4',atur:'M4 7h10M18 7h2M4 17h4M12 17h8M16 5v4M10 15v4',isi:'M4 6h16M4 12h16M4 18h10',tutup:'M6 6l12 12M18 6 6 18',naik:'m6 14 6-6 6 6',stop:'M7 7h10v10H7z',
+bintang:'m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z',salin:'M9 9h11v11H9zM5 15H4V4h11v1',bagi:'M21 12a9 9 0 0 1-13.2 8L3 21l1.2-4.6A9 9 0 1 1 21 12z',suara:'M4 9h4l5-4v14l-5-4H4zM17 9a4 4 0 0 1 0 6',cetak:'M7 8V3h10v5M7 17H4V9h16v8h-3M7 14h10v7H7z',penuh:'M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5'};
+const ik=n=>`<svg viewBox="0 0 24 24"><path d="${I[n]}"/></svg>`;
+const ST={cocok:'✓ cocok (cek otomatis)',mirip:'lafaz mirip, perlu dicek',beda:'⚠ berbeda, perlu dicek',klaim:'⚠ belum ketemu di Bukhari/Muslim',belum:'belum bisa dipastikan',lanjutan:'baris uraian, perlu dicek'};
+const KUNCI='mi-mq-v1';
+/* dua alamat diisi oleh halaman WordPress; kosong berarti folder yang sama (uji lokal) */
+const alamat=a=>a.startsWith('__')?'':a, TEKS=alamat('__TEKS__'), MEDIA=alamat('__MEDIA__'), PDFNYA=alamat('__PDF__')||MEDIA;
+const ambil=u=>fetch(u).then(r=>{if(!r.ok)throw 0;return r});
+const DL={save:({filename,data})=>new Promise(ya=>{const a=document.createElement('a'),u=URL.createObjectURL(data instanceof Blob?data:new Blob([data],{type:'application/pdf'}));
+ a.href=u;a.download=filename;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),60000);ya()})};
+/* teks per bab diambil saat bab dibuka; teks pencarian saat panel Cari dibuka */
+let CARI=null,janjiCari=null,urutan=0,tuju=null;
+function muatBab(c){if(c.b)return Promise.resolve();return c.janji||(c.janji=ambil(TEKS+'bab/'+c.n+'.json').then(r=>r.json()).then(x=>{c.b=x.b},e=>{c.janji=null;throw e}))}
+function muatCari(){return janjiCari||(janjiCari=ambil(TEKS+'cari.json').then(r=>r.json()).then(x=>{CARI=x},e=>{janjiCari=null;throw e}))}
+/* alamat halaman situs ikut bab yang dibuka, supaya tautan bab bisa dibagikan */
+const INDUK=(()=>{try{return window.parent!==window&&parent.location.href?parent:null}catch(e){return null}})();
+function ikutAlamat(){if(!INDUK)return;try{const h=/^#bab-/.test(location.hash)?location.hash:'';INDUK.history.replaceState(INDUK.history.state,'',INDUK.location.pathname+INDUK.location.search+h)}catch(e){}}
+function unduh(nama,judul){if(!DL)return;kabar('Menyiapkan PDF…');
+ ambil(PDFNYA+'pdf/'+nama+'.pdf').then(r=>r.blob()).then(d=>DL.save({filename:judul+'.pdf',data:d}))
+ .then(()=>kabar('PDF disimpan'),e=>kabar(e&&e.code==='declined'?'Unduhan dibatalkan':'PDF belum bisa diunduh di sini'))}
+let S={sm:'d',va:'',vi:'',r:1,n:1,pd:'',ps:'',m:'d',sa:1,si:1,fa:'Amiri',l:'krem',w:'hijau',h:1,k:1,b:[],t:null};
+try{Object.assign(S,JSON.parse(localStorage.getItem(KUNCI))||{})}catch(e){}
+/* ukuran dasar berubah: kembalikan pembesaran huruf Arab ke awal, sekali saja */
+if(S.v!==2){S.sa=1;S.v=2}
+const simpan=()=>{try{localStorage.setItem(KUNCI,JSON.stringify(S))}catch(e){}};
+const HRK=/[\u0610-\u061A\u064B-\u065F\u0670\u06D6-\u06DC\u06DF-\u06E8\u06EA-\u06ED\u0640]/g;
+const arab=s=>S.h?s:s.replace(HRK,'');
+/* samakan ejaan agar pencarian Arab tidak peduli harakat, hamzah, ya, ta marbutah */
+const norm=s=>s.replace(HRK,'').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/ؤ/g,'و').replace(/ئ/g,'ي').replace(/[’‘ʿʾ'`]/g,'').toLowerCase();
+const CH=n=>D.ch.findIndex(c=>c.i==n);
+function terap(){
+ document.body.className='m-'+S.m+(S.k?'':' tanpa-kaki')+(document.body.classList.contains('penuh')?' penuh':'');
+ const r=document.documentElement;r.className='l-'+S.l+' w-'+S.w+(DL?' bisa-unduh':'');
+ r.style.setProperty('--sa',S.sa);r.style.setProperty('--si',S.si);r.style.setProperty('--fa',"'"+S.fa+"'")}
+const judul=x=>`<span class="j"><span class="ar">${esc(arab(x.ar))}</span><span class="kecil">${esc(x.id||x.ar)}</span></span>`;
+/* terjemah ayat (﴿…﴾ atau {…}) ditampilkan dengan tanda petik biasa */
+const AYAT_ID=/[﴿{]\s*((?=[^﴾}]*[A-Za-z])[^﴾}]*?)\s*[﴾}]/g;
+const dalamPetik=t=>t.replace(/"([^"]*)"/g,'‘$1’').replace(/[“]/g,'‘').replace(/[”]/g,'’');
+const petik=t=>t.replace(AYAT_ID,(m,x)=>'“'+dalamPetik(x)+'”');
+const hias=(s,hadis)=>{let h=esc(s);
+ if(hadis)h=h.replace(/"([^"<>]*)"/g,(m,q)=>q.trim().split(/\s+/).length>2?`<span class=matan>${m}</span>`:m);
+ h=h.replace(AYAT_ID,(m,x)=>`<span class="ayat">“${dalamPetik(x)}”</span>`);
+ return h.replace(/﴿[^﴾]*﴾/g,m=>`<span class="ayat">${m}</span>`)};
+const butir=x=>`<button class="item" data-cari="${esc(norm(x.ar+' '+x.id))}" ${x.demo?`data-b="${x.i}"`:'disabled'}>${judul(x)}</button>`;
+function pohon(){let h='';
+ for(const t of D.toc){
+  if(t.rubu){h+=`<h2 class="rubu">${judul(t)}</h2>`;continue}
+  const buka='';
+  const isi=(t.pemb?butir({i:t.i,demo:true,ar:'المقدمة',id:'Pembuka'}):'')+t.sub.map(butir).join('');
+  h+=`<details class="kitab${t.demo?' demo':''}" data-cari="${esc(norm(t.ar+' '+t.id))}"${buka}><summary>${judul(t)}</summary>${isi}</details>`}
+ return h}
+function awal(){
+ const t=S.t&&CH(S.t[0])>=0?D.ch[CH(S.t[0])]:null;
+ return `<div class="draf"><b>Terjemahan draf.</b> Diterjemahkan AI (Muse), belum dimurajaah. Derajat hadis: dari Maktabah Hadis dan muhaqqiq (Syu'aib dan 'Abd al-Qadir al-Arnauth); dicocokkan dengan skrip. Harakat hasil pembacaan konteks, <b>bukan salinan cetakan</b>, belum dimurajaah.</div>
+ <div class="sampul"><p class="ar">${arab('مختصر منهاج القاصدين')}</p><h1>Mukhtashar Minhajil Qashidin</h1><p>Imam Ahmad bin Qudamah al-Maqdisi (w. 689 H)</p><p>Rak: Adab &amp; Tazkiyatun Nafs</p></div>
+ <div class="aksi">${t?`<button class="tb utama" data-x="lanjut">Lanjutkan: ${esc(t.id.slice(0,28))}</button>`:`<button class="tb utama" data-b="${D.ch[0].i}">Mulai membaca</button>`}<button class="tb" data-x="bintang">${ik('bintang')} Berbintang (${S.b.length})</button></div>
+ 
+ ${pohon()}`}
+const angka=t=>+t.toString().replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d));
+/* kelompok bab: semua fasl dalam satu bab/kitab menjadi satu halaman */
+let H=[];
+let K=[];
+function kelompok(){H=D.ch.map(c=>({i:c.i,n:c.n,pdf:c.pdf,ar:c.ar,id:c.id,kid:c.kid,ch:[c]}));K=[];for(const c of D.ch)if(!K.length||K[K.length-1].pdf!==c.pdf)K.push({pdf:c.pdf,id:c.kid})}
+const HL=i=>H.findIndex(g=>g.ch.some(c=>c.i==i));
+function rapikanBintang(){S.b=[...new Set(S.b.map(v=>{const g=H[HL(String(v).split(':')[0])];return g?String(g.i):null}).filter(Boolean))];simpan()}
+function tandaCatatan(h,peta){return h.replace(/\s*\(\s*([٠-٩0-9]{1,2})\s*\)/g,(m,n)=>peta[angka(n)]?`<sup>${peta[angka(n)]}</sup>`:m)}
+const WEB='https://markazinayah.com/maktabah-hadis/#';
+const tautHadis=r=>`<a href="${WEB}${esc(r[1])}" target="_blank" rel="noopener">${esc(r[0])}</a>`;
+/* Derajat ringkas: dari Maktabah Hadis (bertautan) dan dari muhaqqiq */
+function kotakDerajat(b,nomor){let h='';
+ for(const x of b.hk||[]){const kata=b.hk.length>1?`«${esc(x.q)}» `:'';
+  const isi=x.j==='sahih'?`Sahih · ${x.r.map(tautHadis).join(', ')}`:x.j==='sunan'?x.r.map(r=>`${tautHadis(r)}: ${esc(r[2])}`).join(' · '):`lafaz serupa di ${tautHadis(x.r[0])} (derajat tidak diambil)`;
+  h+=`<div>${kata}<b>Maktabah:</b> ${isi}</div>`}
+ for(const [n,g] of b.mq||[])h+=`<div><b>Muhaqqiq:</b> ${esc(g)} <span class="tanda">(cat. ${nomor[n]})</span></div>`;
+ return h?`<div class="derajat">${h}</div>`:''}
+function paragrafHtml(c,b,kaki){const j=b.j,hadis=/صلى الله عليه|﵌|ﷺ|يقول سبحانه/.test(b.a.replace(HRK,''))||b.hk||b.hd;
+ const peta={},nomor=[];
+ for(const f of b.fn||[]){const no=kaki.length+1;kaki.push(f);if(f[0])peta[angka(f[0])]=no;nomor.push(no)}
+ let ar=tandaCatatan(hias(arab(b.a),hadis),peta),tr=tandaCatatan(hias(b.t,hadis),peta);
+ for(const no of nomor)if(!ar.includes(`<sup>${no}</sup>`)&&!tr.includes(`<sup>${no}</sup>`))tr+=`<sup>${no}</sup>`;
+ let h=`<div class="p" id="p${c.i}-${j}" data-p="${c.i}:${j}"><p class="ar" lang="ar">${ar}</p><p class="id">${tr}</p>`;
+ h+=kotakDerajat(b,nomor);
+ return h+'</div>'}
+function lembaran(g){const kaki=[];
+ const isi=g.ch.map(c=>(c.ar===g.ar?`<div id="f${c.i}"></div>`:`<h3 class="fasl" id="f${c.i}"><span class="ar" lang="ar">${esc(arab(c.ar))}</span><span class="kecil">${esc(c.id)}</span></h3>`)+c.b.map(b=>paragrafHtml(c,b,kaki)).join('')).join('');
+ return `<div class="lembaran">${isi}${kaki.length?`<div class="catkaki"><b>Catatan kaki</b>${kaki.map((f,i)=>`<div class="cat"><sup>${i+1}</sup> ${esc(petik(f[2]))}${f[1]?`<span class="ar" lang="ar">${esc(arab(f[1]))}</span>`:''}</div>`).join('')}</div>`:''}</div>`}
+function ringkas(g){const bag=[];for(const c of g.ch){for(const b of c.b){if(S.m!='i'&&b.a)bag.push(b.a);if(S.m!='a'&&b.t)bag.push(petik(b.t));if(bag.join(' ').length>700)break}if(bag.join(' ').length>700)break}
+ return `Mukhtashar Minhajil Qashidin, ${g.id} (terjemah draf, belum dimurajaah)\n\n${bag.join('\n\n').slice(0,900)}…\n\nMarkaz Inayah`}
+/* MP3 per bab: terjemah Indonesia, semua bab */
+const mp3Bab=g=>!MEDIA&&TEKS?'':`<div class="mp3"><span class="tanda">MP3 bab ini (terjemah Indonesia)</span><audio controls preload="none" src="${MEDIA}mp3/${g.n}.mp3"></audio><button class="tb pdf" data-x="mp3">Unduh MP3</button></div>`;
+function unduhMp3(){const g=H[halaman];if(!DL||!g)return;kabar('Menyiapkan MP3…');
+ ambil(MEDIA+'mp3/'+g.n+'.mp3').then(r=>r.blob()).then(d=>DL.save({filename:'Mukhtashar Minhaj - '+g.id.replace(/[\\/:*?"<>|]/g,'').slice(0,80)+'.mp3',data:d}))
+ .then(()=>kabar('MP3 disimpan'),e=>kabar(e&&e.code==='declined'?'Unduhan dibatalkan':'MP3 belum bisa diunduh di sini'))}
+function baca(n){const g=H[n],ada=S.b.includes(String(g.i));
+ const nav=(k,cls,lbl)=>{const x=H[k];return x?`<button class="${cls}" data-b="${x.i}"><small>${lbl}</small><span>${esc(S.m=='a'?x.ar:x.id)}</span></button>`:'<button style="visibility:hidden"></button>'};
+ return `<div class="judulbab">${g.kid!==g.id?`<div class="induk">${esc(g.kid)}</div>`:''}<p class="ar">${esc(arab(g.ar))}</p><div class="kecil">${esc(g.id)}</div></div>
+ <div class="aksi"><button class="tb${ada?' on':''}" data-x="star" aria-pressed="false">${ik('bintang')} Bintang</button><a class="tb" data-x="wa" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(ringkas(g))}">${ik('bagi')} WhatsApp</a><button class="tb" data-x="penuh">${ik('penuh')} Baca penuh</button></div>
+ ${mp3Bab(g)}${lembaran(g)}<div class="navbab">${nav(n-1,'','‹ Sebelumnya')}${nav(n+1,'lanjut','Selanjutnya ›')}</div>`}
+/* ayat ditulis dengan ejaan mushaf (alif kecil); samakan agar bisa dicari dengan ejaan biasa */
+const ejaMushaf=t=>norm(t.replace(/([وى])\u0670(?=\S)/g,'ا').replace(/\u0670/g,'ا'));
+function cariHasil(q){const k=norm(q.trim());if(k.length<2)return'<p class="tanda">Ketik minimal dua huruf, Arab atau Indonesia.</p>';
+ if(!CARI)return'<p class="tanda">Memuat teks untuk pencarian…</p>';
+ let n=0,h='';
+ D.ch.forEach((c,urut)=>CARI[urut].forEach(([j,a_,t_])=>{const b={a:a_,t:t_},ar=norm(b.a),id=norm(b.t);const x=id.includes(k)?b.t:(ar.includes(k)||ejaMushaf(b.a).includes(k))?b.a:null;if(x===null)return;n++;if(n>60)return;
+  const pos=Math.max(0,norm(x).indexOf(k)-60);const y=x===b.t?petik(x):x;const pot=(pos?'…':'')+y.slice(pos,pos+170)+(y.length>pos+170?'…':'');
+  h+=`<button class="hasil" data-b="${c.i}" data-j="${j}"><small>${esc(c.id)}</small><span class="potong"${x===b.a?' dir="rtl"':''}>${tandai(pot,k)}</span></button>`}));
+ return `<p class="tanda">${n} hasil di seluruh kitab${n>60?', 60 pertama ditampilkan':''}</p>`+h}
+function tandai(s,k){let flat='',peta=[];for(let i=0;i<s.length;i++){const c=norm(s[i]);for(const x of c){flat+=x;peta.push(i)}}
+ const a=flat.indexOf(k);if(a<0)return esc(s);const m=peta[a],z=peta[a+k.length-1]+1;return esc(s.slice(0,m))+'<mark>'+esc(s.slice(m,z))+'</mark>'+esc(s.slice(z))}
+function daftarBintang(){if(S.b.length)return S.b.map(v=>{const g=H[HL(v)];return g?`<button class="hasil" data-b="${g.i}"><small>${esc(g.ar)}</small><span class="potong">${esc(g.id)}</span></button>`:''}).join('');return'<p class="tanda">Belum ada. Tekan Bintang di atas halaman bab untuk menyimpannya.</p>'}
+
+const pil=(j,k,ops)=>`<div class="pil"><b>${j}</b><div>${ops.map(([v,l])=>`<button data-s="${k}" data-v="${v}" aria-pressed="${String(S[k])==String(v)}">${l}</button>`).join('')}</div></div>`;
+/* cetak PDF: rentang bab disimpan bersama pengaturan lain */
+const nomorBab=f=>K.findIndex(g=>g.pdf===f);
+function rentang(){const kini=halaman<0?0:nomorBab(H[halaman].pdf);let a=nomorBab(S.pd),z=nomorBab(S.ps);if(a<0)a=kini;if(z<0)z=a;return[a,z]}
+function panelCetak(){const [a,z]=rentang(),pilih=(k,n,lbl)=>`<label class="tanda">${lbl}<select data-v="${k}">${K.map((g,i)=>`<option value="${g.pdf}"${i===n?' selected':''}>${i+1}. ${esc(g.id.slice(0,60))}</option>`).join('')}</select></label>`;
+ return `<div class="pil cetak pdf"><b>Cetak PDF</b>${pilih('pd',a,'Dari')}${pilih('ps',z,'Sampai')}
+ <div class="tombol"><button class="utama" data-x="pdfrentang">${ik('cetak')} Unduh pilihan</button><button data-x="pdfutuh">Seluruh kitab</button></div>
+ <span class="tanda">Tiap bab bersampul, halamannya mulai dari 1.</span></div>`}
+function muatPustaka(){return window.PDFLib?Promise.resolve():new Promise((ya,tidak)=>{const t=document.createElement('script');t.src='https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js';t.onload=()=>window.PDFLib?ya():tidak();t.onerror=tidak;document.head.appendChild(t)})}
+let menggabung=false;
+async function unduhRentang(){if(!DL||menggabung)return;let [a,z]=rentang();if(a>z)[a,z]=[z,a];
+ if(a===0&&z===K.length-1)return unduh('kitab-lengkap','Mukhtashar Minhajil Qashidin - Lengkap');
+ if(a===z)return unduh(K[a].pdf,`Mukhtashar Minhaj - Bab ${a+1}`);
+ menggabung=true;let data;
+ try{await muatPustaka();const hasil=await PDFLib.PDFDocument.create();
+  for(let i=a;i<=z;i++){kabar(`Menggabungkan bab ${i-a+1} dari ${z-a+1}…`);
+   const r=await ambil(PDFNYA+'pdf/'+K[i].pdf+'.pdf');
+   const sumber=await PDFLib.PDFDocument.load(await r.arrayBuffer());
+   const N=PDFLib.PDFName.of,awalHal=hasil.getPageCount();
+   const tautan=hal=>{const an=hal.node.Annots(),d=[];if(an)for(let k=0;k<an.size();k++){const x=an.lookup(k);if(x&&x.get&&x.get(N('MIp')))d.push(x)}return d};
+   sumber.getPages().forEach(p=>tautan(p).forEach(x=>x.delete(N('Dest'))));
+   (await hasil.copyPages(sumber,sumber.getPageIndices())).forEach(p=>hasil.addPage(p));
+   hasil.getPages().slice(awalHal).forEach(p=>tautan(p).forEach(x=>{
+    const t=hasil.getPage(awalHal+x.get(N('MIp')).asNumber()),y=x.get(N('MIy'));
+    x.set(N('Dest'),hasil.context.obj([t.ref,N('XYZ'),null,y&&y.asNumber?y.asNumber():null,null]))}))}
+  data=await hasil.save()}
+ catch(e){menggabung=false;kabar('PDF belum bisa digabung. Coba lagi.');return}
+ try{await DL.save({filename:`Mukhtashar Minhaj - Bab ${a+1} sampai ${z+1}.pdf`,data});kabar('PDF disimpan')}
+ catch(e){kabar(e&&e.code==='declined'?'Unduhan dibatalkan':'PDF belum bisa diunduh di sini')}
+ menggabung=false}
+function panel(){return panelCetak()+pil('Teks','m',[['a','Arab'],['i','Indonesia'],['d','Keduanya']])
++pil('Huruf Arab','sa',[['-','A−'],['+','A+']])+pil('Huruf terjemah','si',[['-','A−'],['+','A+']])
++pil('Jenis huruf','fa',[['Amiri','Amiri'],['Noto Naskh Arabic','Naskh'],['Scheherazade New','Syahrazad']])
++pil('Latar','l',[['krem','Krem'],['putih','Putih'],['malam','Malam']])+pil('Warna','w',[['hijau','Hijau'],['tembaga','Tembaga']])
++pil('Harakat','h',[[1,'Tampil'],[0,'Sembunyi']])+pil('Catatan & derajat','k',[[1,'Tampil'],[0,'Sembunyi']])+'<p class="tanda">Harakat hasil bacaan konteks, belum dimurajaah.</p>'}
+function lembar(j,isi){$('#lj').textContent=j;$('#lg').innerHTML=isi;$('#lembar').hidden=$('#tirai').hidden=false}
+function tutup(){$('#lembar').hidden=$('#tirai').hidden=true}
+let halaman=-1;
+function tampil(){
+ const m=location.hash.match(/^#bab-(\d+)$/),nomor=++urutan;halaman=m?HL(m[1]):-1;
+ tutup();if(halaman<0)penuh(false);
+ const g=H[halaman];$('#jd').textContent=g?g.id:'Mukhtashar Minhajil Qashidin';$('#sj').textContent=g?(g.kid!==g.id?g.kid:'Mukhtashar Minhajil Qashidin'):'Maktabah · Adab & Tazkiyatun Nafs';
+ ikutAlamat();
+ const isi=()=>{if(nomor!==urutan)return;$('#m').innerHTML=halaman<0?awal():baca(halaman);scrollTo(0,0);if(g&&String(g.i)!==m[1])lompat(m[1]);
+  if(tuju&&m&&String(tuju[0])===m[1])sorot(tuju[0],tuju[1]);tuju=null;gulir()};
+ if(!g||g.ch[0].b)return isi();
+ $('#m').innerHTML='<p class="tanda">Memuat bab…</p>';scrollTo(0,0);
+ muatBab(g.ch[0]).then(isi,()=>{if(nomor===urutan)$('#m').innerHTML='<p class="tanda">Bab belum bisa dimuat. Periksa sambungan internet.</p><div class="aksi"><button class="tb" data-x="ulang">Coba lagi</button></div>'})}
+function lompat(i){const e=document.getElementById('f'+i);if(e)e.scrollIntoView({block:'start'})}
+function ke(i,j){if(location.hash!=='#bab-'+i){tuju=j===undefined?null:[i,j];location.hash='bab-'+i}else{tutup();if(j!==undefined)sorot(i,j);else lompat(i)}}
+function sorot(i,j){const c=D.ch[CH(i)],b=c&&c.b&&cariPar(c,j);const e=b&&document.getElementById('p'+c.i+'-'+b.j);if(!e)return;e.scrollIntoView({block:'start'});e.classList.add('sorot');setTimeout(()=>e.classList.remove('sorot'),2500)}
+function penuh(on){document.body.classList.toggle('penuh',on);$('#keluar').hidden=!on}
+let roti;function kabar(t){const e=$('#roti');e.textContent=t;e.hidden=false;clearTimeout(roti);roti=setTimeout(()=>e.hidden=true,1600)}
+function manual(t){$('#teks').value=t;$('#salinan').hidden=false;$('#teks').select()}
+function salin(t){try{navigator.clipboard.writeText(t).then(()=>kabar('Tersalin'),()=>manual(t))}catch(e){manual(t)}}
+/* nomor paragraf tetap: paragraf yang sudah disambung tetap dikenali lewat nomor lamanya */
+function cariPar(c,j){return c.b.find(b=>b.j===j||(b.o||[]).includes(j))}
+function klik(e){
+ if(!D)return;
+ if(e.target.id==='tirai')return tutup();
+ const b=e.target.closest('button');if(!b)return;const x=b.dataset.x;
+ if(b.dataset.b!==undefined)return ke(b.dataset.b,b.dataset.j===undefined?undefined:+b.dataset.j);
+ if(b.dataset.s){const k=b.dataset.s,v=b.dataset.v,y=scrollY;
+  if(k==='sa'||k==='si')S[k]=Math.min(1.6,Math.max(.8,Math.round((S[k]+(v==='+'?.1:-.1))*10)/10));else S[k]=(k==='h'||k==='k'||k==='r'||k==='n')?+v:v;
+  simpan();terap();if(halaman<0||H[halaman].ch[0].b){$('#m').innerHTML=halaman<0?awal():baca(halaman);scrollTo(0,y)}$('#lg').innerHTML=panel();return}
+ if(x==='awal'){if(location.hash&&location.hash!=='#isi')location.hash='isi';else{tutup();scrollTo(0,0)}}
+ else if(x==='isi'){lembar('Daftar isi','<input type="search" id="saring" placeholder="Saring daftar isi…" aria-label="Saring daftar isi">'+pohon())}
+ else if(x==='cari'){lembar('Cari','<input type="search" id="kata" placeholder="Cari kata Arab atau Indonesia…" aria-label="Cari"><div id="hasil">'+cariHasil('')+'</div>');$('#kata').focus();
+  muatCari().then(()=>{const k=$('#kata');if(k)$('#hasil').innerHTML=cariHasil(k.value)},()=>{const e=$('#hasil');if(e)e.innerHTML='<p class="tanda">Teks pencarian belum bisa dimuat. Tutup lalu buka Cari lagi.</p>'})}
+ else if(x==='atur')lembar('Pengaturan',panel());
+ else if(x==='bintang')lembar('Berbintang',daftarBintang());
+ else if(x==='tutup')tutup();
+ else if(x==='tutupsalin')$('#salinan').hidden=true;
+ else if(x==='naik')scrollTo({top:0,behavior:'smooth'});
+ else if(x==='penuh')penuh(true);
+ else if(x==='keluar')penuh(false);
+ else if(x==='ulang')tampil();
+ else if(x==='lanjut')ke(S.t[0],S.t[1]);
+ else if(x==='pdfrentang')unduhRentang();
+ else if(x==='mp3')unduhMp3();
+ else if(x==='pdfutuh')unduh('kitab-lengkap','Mukhtashar Minhajil Qashidin - Lengkap');
+ else if(x==='star'){const id=String(H[halaman].i),ada=S.b.includes(id);S.b=ada?S.b.filter(v=>v!==id):[...S.b,id];b.classList.toggle('on',!ada);simpan();kabar(ada?'Bintang dihapus':'Bab disimpan di Berbintang')}}
+function ketik(e){
+ if(e.target.id==='kata')$('#hasil').innerHTML=cariHasil(e.target.value);
+ if(e.target.id==='saring'){const q=norm(e.target.value.trim());
+  $$('#lg details').forEach(d=>{const induk=!q||d.dataset.cari.includes(q);let ada=induk;d.querySelectorAll('.item').forEach(i=>{const ok=induk||i.dataset.cari.includes(q);i.hidden=!ok;ada=ada||ok});d.hidden=!ada;if(q)d.open=ada});
+  $$('#lg h2.rubu').forEach(h=>h.hidden=!!q)}}
+let tunda;
+function gulir(){const t=document.documentElement.scrollHeight-innerHeight;
+ $('#maju').style.width=(halaman<0||t<=0?0:Math.min(100,scrollY/t*100))+'%';$('#naik').hidden=scrollY<600;
+ clearTimeout(tunda);tunda=setTimeout(()=>{if(halaman<0)return;const e=$$('#m .p').find(p=>p.getBoundingClientRect().bottom>90);if(e){S.t=e.dataset.p.split(':').map(Number);simpan()}},400)}
+$$('[data-x]').forEach(b=>{if(I[b.dataset.x])b.innerHTML=ik(b.dataset.x)});$('#keluar').innerHTML=ik('tutup');
+document.addEventListener('click',klik);document.addEventListener('change',e=>{const k=e.target.dataset&&e.target.dataset.v;if(e.target.tagName==='SELECT'&&k){S[k]=e.target.value;simpan()}});
+document.addEventListener('input',ketik);
+addEventListener('keydown',e=>{if(e.key==='Escape'){tutup();penuh(false)}});
+addEventListener('scroll',gulir,{passive:true});addEventListener('hashchange',()=>{if(D)tampil()});
+terap();
+$('#m').innerHTML='<p class="tanda">Memuat kitab…</p>';
+if(!location.hash&&INDUK&&/^#bab-\d+$/.test(INDUK.location.hash))location.hash=INDUK.location.hash;
+ambil(TEKS+'index.json').then(r=>r.json()).then(d=>{D=d;kelompok();rapikanBintang();tampil()}).catch(()=>{$('#m').innerHTML='<p class="tanda">Kitab belum bisa dimuat. Coba buka ulang.</p>'});
+</script>
+</body>
+</html>
