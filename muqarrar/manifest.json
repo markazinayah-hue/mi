@@ -1,0 +1,291 @@
+{
+ "aplikasi": "muqarrar",
+ "sumber": "markazinayah.com/muqarrar-data-terjemahan-N/",
+ "total_berkas": 47,
+ "total_byte": 37662713,
+ "total_kunci": 982,
+ "berkas": [
+  {
+   "berkas": "data-terjemahan-1.json",
+   "byte": 353444,
+   "kunci": 411,
+   "sha256": "85e81b53ee40b945e1172fcd229dee8939317c32144ffbe4649571c640f5f240"
+  },
+  {
+   "berkas": "data-terjemahan-10.json",
+   "byte": 2530347,
+   "kunci": 1,
+   "sha256": "928eb5f958efb195d829c4761f426247bf64f15cb989ac505c467ec549abd557"
+  },
+  {
+   "berkas": "data-terjemahan-11.json",
+   "byte": 2616794,
+   "kunci": 1,
+   "sha256": "1ed69fca257f2ba469a26d8fce54b36183b4db6356dffa3c46470b19aa8be889"
+  },
+  {
+   "berkas": "data-terjemahan-12.json",
+   "byte": 958448,
+   "kunci": 81,
+   "sha256": "176763214536f9c882c67c5eb7ae8d64f416ce372a849be303ca9432eb39f42a"
+  },
+  {
+   "berkas": "data-terjemahan-13.json",
+   "byte": 185698,
+   "kunci": 10,
+   "sha256": "88575e1afd49c71c29710e757dec8a8f8a8b43bcb9ef74bf6361af7467e25cc4"
+  },
+  {
+   "berkas": "data-terjemahan-14.json",
+   "byte": 222264,
+   "kunci": 10,
+   "sha256": "79a3e23839d244b8cb246a0f0dfbbd54ec6ac2d21392cc167b809907acee1fd5"
+  },
+  {
+   "berkas": "data-terjemahan-15.json",
+   "byte": 229977,
+   "kunci": 10,
+   "sha256": "f79f53d54beb3214617ddfec42d45f901347aa59de6a729b1c8654a58f0b193b"
+  },
+  {
+   "berkas": "data-terjemahan-16.json",
+   "byte": 215055,
+   "kunci": 10,
+   "sha256": "78201a5a50ad40a8e38a65bf16d3ea34b92c899f3053c25fdae73976a68d7fa6"
+  },
+  {
+   "berkas": "data-terjemahan-17.json",
+   "byte": 262293,
+   "kunci": 10,
+   "sha256": "91eb5d5b058c8cb32b5921425f1dc46b48b751fe18f420cc9c9efeb81abc4bed"
+  },
+  {
+   "berkas": "data-terjemahan-18.json",
+   "byte": 241476,
+   "kunci": 10,
+   "sha256": "946beaad24eef94192aad9ab81c33f3bd14e0231f21dad1cedbd1c7351aec387"
+  },
+  {
+   "berkas": "data-terjemahan-19.json",
+   "byte": 209969,
+   "kunci": 10,
+   "sha256": "30a71a41fb8791aacff4921edd832643a705911506321d509550ea80528aed4f"
+  },
+  {
+   "berkas": "data-terjemahan-2.json",
+   "byte": 258622,
+   "kunci": 140,
+   "sha256": "9a25b6539b9e657fa81254fe716967faa69ed017479e30073b778a7a54596734"
+  },
+  {
+   "berkas": "data-terjemahan-20.json",
+   "byte": 226491,
+   "kunci": 10,
+   "sha256": "269c175182eb35ee928b5307a5f3dda926f42f60783b710179a9a1e5190155ac"
+  },
+  {
+   "berkas": "data-terjemahan-21.json",
+   "byte": 236707,
+   "kunci": 10,
+   "sha256": "5a74ea7310881a0d2c57c2b6fc4874691693e6c8e6b5473cc3addb7dd49930e5"
+  },
+  {
+   "berkas": "data-terjemahan-22.json",
+   "byte": 234850,
+   "kunci": 10,
+   "sha256": "8d2cef8a2d0e39db942e187415832c0636a4771fda9d6e48d377e1d8de83053c"
+  },
+  {
+   "berkas": "data-terjemahan-23.json",
+   "byte": 202925,
+   "kunci": 10,
+   "sha256": "2dcc079ae7801f4522aff6cb3b80c46411ebcfe6c62ba09040b4bcd4a037ce10"
+  },
+  {
+   "berkas": "data-terjemahan-24.json",
+   "byte": 253205,
+   "kunci": 10,
+   "sha256": "59d8f9a3bdce620ab316bc42fee5555e9006daeef5aae12291fbfc9dc5bc1da0"
+  },
+  {
+   "berkas": "data-terjemahan-25.json",
+   "byte": 241991,
+   "kunci": 10,
+   "sha256": "30cb9f075dd735911c3c108b8c0cb49f76238b9eee130cbf7aadf9999aeea863"
+  },
+  {
+   "berkas": "data-terjemahan-26.json",
+   "byte": 204099,
+   "kunci": 10,
+   "sha256": "91043c6dfbcda1394957b0e4ee371cab4758e3ad1eb7a9d1d1656f2b66ee858a"
+  },
+  {
+   "berkas": "data-terjemahan-27.json",
+   "byte": 199413,
+   "kunci": 10,
+   "sha256": "17ab1565273a7e5921d655f9f48a10b750e7a0b8c05cd23806182ed0f5e1e844"
+  },
+  {
+   "berkas": "data-terjemahan-28.json",
+   "byte": 191234,
+   "kunci": 10,
+   "sha256": "ca760f12e82e4ba47b24246f6bda704a6d77deb5a83889e24cc2652fe4a5212d"
+  },
+  {
+   "berkas": "data-terjemahan-29.json",
+   "byte": 206731,
+   "kunci": 10,
+   "sha256": "c024e63d4562010f7065f8959b78e1c01410e0cf2eedd86d4c8d61fb2636fd8d"
+  },
+  {
+   "berkas": "data-terjemahan-3-bagian1.json",
+   "byte": 3344427,
+   "kunci": 18,
+   "sha256": "9e206238d225ea093138665c573e0173fcbb768dc0f1ec09b6317036c415a225"
+  },
+  {
+   "berkas": "data-terjemahan-3-bagian2.json",
+   "byte": 2759647,
+   "kunci": 5,
+   "sha256": "2be144dbdb544141bc64356e9c2c6c53b126a5a4cdfcdecf47dba4a0227cf871"
+  },
+  {
+   "berkas": "data-terjemahan-3-bagian3.json",
+   "byte": 1194162,
+   "kunci": 1,
+   "sha256": "ed04000ec1b3dc0d74fffa619744210e45f28f897cc766cd3b8768096f774576"
+  },
+  {
+   "berkas": "data-terjemahan-30.json",
+   "byte": 199455,
+   "kunci": 10,
+   "sha256": "a1a0ce2b2ed406538af58bfacd3e813946ea23ced93b07de4e1213623d556557"
+  },
+  {
+   "berkas": "data-terjemahan-31.json",
+   "byte": 172541,
+   "kunci": 10,
+   "sha256": "237b11aec5f4cb5f7e242a09fff1c48411d064aaacae067b14f5aeeb92b218e2"
+  },
+  {
+   "berkas": "data-terjemahan-32.json",
+   "byte": 162707,
+   "kunci": 10,
+   "sha256": "ba8d861e91bce209fb8cddfafbc5173147a29f47957741d2269cd205d7e8d2c4"
+  },
+  {
+   "berkas": "data-terjemahan-33.json",
+   "byte": 187479,
+   "kunci": 10,
+   "sha256": "29cab40af6dfdf4a84951b54529d270a65421062aa4ca81f0ad3995caa3fab1c"
+  },
+  {
+   "berkas": "data-terjemahan-34.json",
+   "byte": 160667,
+   "kunci": 10,
+   "sha256": "8e088789d675c9206d53a63d284fe9be463b6d92677d13f41b5f9647a90d74cf"
+  },
+  {
+   "berkas": "data-terjemahan-35.json",
+   "byte": 199126,
+   "kunci": 10,
+   "sha256": "bee0678a1380722a21c187903e22c2bc53ed41e3ff5cbaba428fc1f0f482b3bb"
+  },
+  {
+   "berkas": "data-terjemahan-36.json",
+   "byte": 201266,
+   "kunci": 10,
+   "sha256": "a1804e19d9485587cb615d120f441d719b6d9acc9d2290e0c0c6639203f69f98"
+  },
+  {
+   "berkas": "data-terjemahan-37.json",
+   "byte": 191789,
+   "kunci": 10,
+   "sha256": "bf02526931a349a85966bc55880aa6660e6d6575c9be67ccd795b8014b37dce1"
+  },
+  {
+   "berkas": "data-terjemahan-38.json",
+   "byte": 149280,
+   "kunci": 10,
+   "sha256": "c0291f224f3ecc1b93d937b1af2f191fc1d766f112ac262fc94d7ea4393d51b6"
+  },
+  {
+   "berkas": "data-terjemahan-39.json",
+   "byte": 174511,
+   "kunci": 10,
+   "sha256": "f76532ce2343eaffce5381ea96df4d99fe6a005628ddb4f6a56c1a09c0f09407"
+  },
+  {
+   "berkas": "data-terjemahan-4.json",
+   "byte": 2561181,
+   "kunci": 2,
+   "sha256": "8462605ee482d3d77d82f38058447183c7d3874ca3adb09e55eeffd00085e518"
+  },
+  {
+   "berkas": "data-terjemahan-40.json",
+   "byte": 163484,
+   "kunci": 10,
+   "sha256": "aa675a756d831f7de8003aa2a4dbd1af3d32ab8977ec5d884682d9e3e9c4be40"
+  },
+  {
+   "berkas": "data-terjemahan-41.json",
+   "byte": 184103,
+   "kunci": 10,
+   "sha256": "1fc5c32d360a8753152240bcde3d7287ce25f526d8f3f5a447aa173903f1c6ec"
+  },
+  {
+   "berkas": "data-terjemahan-42.json",
+   "byte": 182319,
+   "kunci": 10,
+   "sha256": "3b359f7c5525f924a1265149dfce52b03c511431867159f777868463199a179c"
+  },
+  {
+   "berkas": "data-terjemahan-43.json",
+   "byte": 162280,
+   "kunci": 10,
+   "sha256": "d810d697f77fee3f4b8f3457621eafd3d23724319b9791d4ff48c6a85fdf9561"
+  },
+  {
+   "berkas": "data-terjemahan-44.json",
+   "byte": 87888,
+   "kunci": 4,
+   "sha256": "5870479750bfa6ced1dce6b98baea227d839a5fead4b74f7779610f22520cc1d"
+  },
+  {
+   "berkas": "data-terjemahan-5.json",
+   "byte": 2516530,
+   "kunci": 2,
+   "sha256": "734a2085085d25141a47d8e7f5b2d9ec3650ae39d4abf2a9dd5c85d7da28d51f"
+  },
+  {
+   "berkas": "data-terjemahan-6.json",
+   "byte": 3084648,
+   "kunci": 2,
+   "sha256": "9838222fa2a7bb2869eb8ea9c6319375c1aae32e265cfdaa3f2a8620121da1bd"
+  },
+  {
+   "berkas": "data-terjemahan-7-bagian1.json",
+   "byte": 2053962,
+   "kunci": 1,
+   "sha256": "d82809e41036922cf10a378d36ebd06ca853edb5604193e10504d2bf51fbd65e"
+  },
+  {
+   "berkas": "data-terjemahan-7-bagian2.json",
+   "byte": 1633805,
+   "kunci": 1,
+   "sha256": "9cd211bf1a2aeebd23a330f126769893ad6e92865ca01a46d181dd54fe740f71"
+  },
+  {
+   "berkas": "data-terjemahan-8.json",
+   "byte": 2714445,
+   "kunci": 1,
+   "sha256": "87631736accd5619f74a352dbd09caab91e6afa24ca5baea59b40382cba0e5a0"
+  },
+  {
+   "berkas": "data-terjemahan-9.json",
+   "byte": 2738978,
+   "kunci": 1,
+   "sha256": "b451bddb8b558d39f154da302517fa0dbf913cb5e74698d1ac6024e31478da40"
+  }
+ ]
+}
