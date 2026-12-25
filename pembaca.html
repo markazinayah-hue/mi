@@ -7,7 +7,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;700&family=Scheherazade+New:wght@400;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
 <style>
 :root{--hijau:#264a3a;--aksen:#264a3a;--emas:#d9b977;--kertas:#f5ede3;--kartu:#fffdf8;--garis:#e6dcc0;--teks:#23302a;--redup:#6b7268;--matan:#8a3b12;--ayat:#1d6b4a;--sa:1;--si:1;--fa:Amiri;--dasar:25px}
-@media (max-width:600px){:root{--dasar:20px}}
+@media (max-width:600px) and (pointer:coarse){:root{--dasar:20px}}
 html.l-putih{--kertas:#fff;--kartu:#fff;--garis:#e3e3e3}
 html.l-malam{--kertas:#121814;--kartu:#1b231e;--garis:#2e3a32;--teks:#e8e4d8;--redup:#a3aa9f;--matan:#f0b183;--ayat:#8fd3ae;--aksen:#d9b977;--hijau:#1f3d30}
 html.w-tembaga{--hijau:#7a4a2a;--aksen:#7a4a2a}
@@ -268,7 +268,7 @@ function unduh(nama,judul){if(!DL)return;kabar('Menyiapkan PDF…');
 let S={sm:'d',va:'',vi:'',r:1,n:1,pd:'',ps:'',m:'d',sa:1,si:1,fa:'Amiri',l:'krem',w:'hijau',h:1,k:1,b:[],t:null};
 try{Object.assign(S,JSON.parse(localStorage.getItem(KUNCI))||{})}catch(e){}
 /* ukuran dasar berubah: kembalikan pembesaran huruf Arab ke awal, sekali saja */
-if(S.v!==2){S.sa=1;S.v=2}
+if(S.v!==3){S.sa=1;S.v=3}
 const simpan=()=>{try{localStorage.setItem(KUNCI,JSON.stringify(S))}catch(e){}};
 const HRK=/[\u0610-\u061A\u064B-\u065F\u0670\u06D6-\u06DC\u06DF-\u06E8\u06EA-\u06ED\u0640]/g;
 const arab=s=>S.h?s:s.replace(HRK,'');
