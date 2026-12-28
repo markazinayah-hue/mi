@@ -19,3 +19,12 @@ Syarah Nazham Al-Ajurrumiyyah 172 hlm (lihat
 muqarrar/catatan-perbaikan-alkhulasa.md); catatan ragu perlu Tim Ilmiah
 sebelum tayang. Halaman data WordPress lama jangan dihapus sebelum
 pembaca dari alamat ini terbukti stabil di HP pengunjung.
+
+Pembaruan 28 Des 2026 (Muse): Manhajiah `manhajiah/alaql-data-majelis.json`
+kunci `tadabur-06` (Tadabur Surah Yusuf berlanjut) ditambah Majelis 54
+«حتى إذا استيأس الرسل وظنوا أنهم قد كذبوا» — judul Arab berharakat, judul
+Indonesia, YouTube E6iGeFm61S0, audio mp3 resmi situs beliau; total seri 54.
+Pengguna menyetujui penambahan ini. Bila pembaca live belum membaca berkas
+ini dari GitHub Pages, tolong sambungkan/tampilkan majelis 54 di
+/manhajiah-indonesia/ tanpa menimpa rombak halaman 917454; Muse tidak
+menulis WordPress sesuai rem gelombang. Belum ada transkrip/terjemahan isi.

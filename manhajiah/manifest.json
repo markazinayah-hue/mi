@@ -2,7 +2,7 @@
  "aplikasi": "manhajiah",
  "sumber": "markazinayah.com/alaql-data-*/",
  "total_berkas": 24,
- "total_byte": 10590566,
+ "total_byte": 10591005,
  "total_kunci": 239,
  "berkas": [
   {
@@ -91,9 +91,9 @@
   },
   {
    "berkas": "alaql-data-majelis.json",
-   "byte": 248611,
+   "byte": 249050,
    "kunci": 37,
-   "sha256": "386575c85151c6ae330fbf88adcd18d0bebf86e3b43b1389be78994f72e23df8"
+   "sha256": "a465b56393a70ec2162aef38a783416f3d86ebcf087a8b05fc419d22642f0f89"
   },
   {
    "berkas": "alaql-data-terjemahan-1.json",
