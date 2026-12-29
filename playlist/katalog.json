@@ -1,0 +1,1681 @@
+{
+ "kanal": "Markaz Inayah",
+ "url_kanal": "https://www.youtube.com/@MarkazInayah",
+ "diperbarui": "2026-12-29",
+ "playlist": [
+  {
+   "id": "PL06pKp9jodIgDkIfaCU4jaB75lHXEGaS0",
+   "judul": "Serial Fikih Islami",
+   "jumlah": 3,
+   "kelompok": "serial",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIiWWzP7f8NnIUQKZu-Re8ht",
+   "judul": "Serial Aqidah dan Firaq",
+   "jumlah": 0,
+   "kelompok": "serial",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIhv5ba4_GnvCVTF4UVEJd_z",
+   "judul": "Serial Suatu Hari Bersama Rasulullah ﷺ | Dr. Eko Misbahuddin, Lc., M.A.",
+   "jumlah": 12,
+   "kelompok": "serial",
+   "ustadz": "Dr. Eko Misbahuddin, Lc., M.A.",
+   "sampul": null,
+   "ustadz_slug": "abu-zulfa"
+  },
+  {
+   "id": "PL06pKp9jodIjaF7sq_hvJLvw8c6B1noow",
+   "judul": "Serial Masjidilaqsa",
+   "jumlah": 0,
+   "kelompok": "serial",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIjxfZUwkbelxjWd6RPo9y3d",
+   "judul": "Serial Tazkiyatunnafs",
+   "jumlah": 1,
+   "kelompok": "serial",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIhX5v0PNjYx9w8c6ucGIpmg",
+   "judul": "Tafsir Ayat-ayat Pilihan | Ustaz Imran Bukhari Ibrahim, Lc., M.H.",
+   "jumlah": 10,
+   "kelompok": "serial",
+   "ustadz": "Imran Bukhari Ibrahim, Lc., M.H.",
+   "ustadz_slug": "imran-bukhari-ibrahim",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIjcQQP6MS3rLi3ZYuTkFDIT",
+   "judul": "Detoks Hati (Konsep Tazkiah) | Ustaz Yusta Rizaldi, S.Pd.",
+   "jumlah": 6,
+   "kelompok": "serial",
+   "ustadz": "Yusta Rizaldi, S.Pd.",
+   "ustadz_slug": "yusta-rizaldi",
+   "sampul": null
+  },
+  {
+   "id": "PLYyt1fh5TWJ4",
+   "judul": "Tahsin dan Tilawah Al Qur'an | Ustaz Muhammad Hud Wima, Lc.",
+   "jumlah": 2,
+   "kelompok": "serial",
+   "ustadz": "Muhammad Hud Wima, Lc.",
+   "ustadz_slug": "muh-huud-i-wima",
+   "sampul": null
+  },
+  {
+   "id": "PLP2hsSY1PWbQ",
+   "judul": "Bahasa Al-Quran | Ustaz Abdurrabbani Usman Nur, Lc., M.A.",
+   "jumlah": 2,
+   "kelompok": "serial",
+   "ustadz": "Abdurrabbani Usman Nur, Lc., M.A.",
+   "sampul": null,
+   "ustadz_slug": "rabbani"
+  },
+  {
+   "id": "PL06pKp9jodIjsDaAryxZ3BRG6DmOZ_9sf",
+   "judul": "Serial Fikih Keluarga",
+   "jumlah": 1,
+   "kelompok": "serial",
+   "sampul": null
+  },
+  {
+   "id": "PLY1geVnpVC8k",
+   "judul": "Kajian Keislaman",
+   "jumlah": 0,
+   "kelompok": "serial",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIhI85l2DXDRnnTv8nrXpEIC",
+   "judul": "Serial Akhlaq Nabawi",
+   "jumlah": 14,
+   "kelompok": "serial",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIgQbXjlYVYsp4WByb7rb1tc",
+   "judul": "Serial Ummul Mukminin | Ustaz Mubarak Umar, Lc., M.A.",
+   "jumlah": 10,
+   "kelompok": "serial",
+   "ustadz": "Mubarak Umar, Lc., M.A.",
+   "ustadz_slug": "mubarak-umar",
+   "sampul": null
+  },
+  {
+   "id": "PLWFYptNsXAzY",
+   "judul": "Kajian Putri Rasulullah | Ustaz Mubarak Umar, Lc., M.A.",
+   "jumlah": 2,
+   "kelompok": "serial",
+   "ustadz": "Mubarak Umar, Lc., M.A.",
+   "ustadz_slug": "mubarak-umar",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIjquzELA636fNrj-lFLs4Nz",
+   "judul": "Menyelami Faedah-Faedah 100 Hadis Populer | Ustaz Syahrul Bardin, S.H., Lc.",
+   "jumlah": 12,
+   "kelompok": "serial",
+   "ustadz": "Syahrul Bardin, S.H., Lc.",
+   "ustadz_slug": "syahrul-bardin",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIhUZ0frr4KSGeJRy17Dyt2l",
+   "judul": "Tadabbur Surat Yusuf | Ustaz Faisal Reza Saputra, B.A.",
+   "jumlah": 8,
+   "kelompok": "serial",
+   "ustadz": "Faisal Reza Saputra, B.A.",
+   "ustadz_slug": "faisal-reza-saputra",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIi-6V7bSQXt4l-1xnQWeo9Z",
+   "judul": "Serial Fikih Muamalat | Ustaz Usamah Maming, Lc., M.A.",
+   "jumlah": 11,
+   "kelompok": "serial",
+   "ustadz": "Usamah Maming, Lc., M.A.",
+   "ustadz_slug": "usamah-maming",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIgaCT8Rzdd9Sa00oLONlCn5",
+   "judul": "Zadul Ibad | Dr. Lukmanul Hakim Sudahnan, Lc., M.A.",
+   "jumlah": 18,
+   "kelompok": "serial",
+   "ustadz": "Dr. Lukmanul Hakim Sudahnan, Lc., M.A.",
+   "ustadz_slug": "lukmanul-hakim",
+   "sampul": null
+  },
+  {
+   "id": "PLFIey1Y-mgi4",
+   "judul": "Serial Kajian: Menyusuri Jejak Tarbiyah Nabi ﷺ | Ustaz Syahrul Bardin, S.H., Lc.",
+   "jumlah": 4,
+   "kelompok": "serial",
+   "ustadz": "Syahrul Bardin, S.H., Lc.",
+   "ustadz_slug": "syahrul-bardin",
+   "sampul": null
+  },
+  {
+   "id": "PLUIBfLuSzOts",
+   "judul": "Kunci-Kunci Khusyuk Dalam Salat | Ustaz Darul Idam, Lc., M.A.",
+   "jumlah": 3,
+   "kelompok": "serial",
+   "ustadz": "Darul Idam, Lc., M.A.",
+   "ustadz_slug": "darul-idam",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIiosnwTyl5fL6cJtlfr4e0V",
+   "judul": "Manhajul Qashid | Ustaz Fahmi Alfian, Lc., M.A.",
+   "jumlah": 32,
+   "kelompok": "serial",
+   "ustadz": "Fahmi Alfian, Lc., M.A.",
+   "ustadz_slug": "fahmi-alfian",
+   "sampul": null
+  },
+  {
+   "id": "PLGbw5Xp-oFCo",
+   "judul": "Kaidah-Kaidah Fikih | Ustaz Najib Rafi Mushaffa, Lc., M.A.",
+   "jumlah": 3,
+   "kelompok": "serial",
+   "ustadz": "Najib Rafi Mushaffa, Lc., M.A.",
+   "sampul": null
+  },
+  {
+   "id": "PLV7K0xFocZNw",
+   "judul": "Syarah Qawaidul Arba' | Ustaz Berian Muntaqo Fatkhuri, Lc., M.A.",
+   "jumlah": 4,
+   "kelompok": "serial",
+   "ustadz": "Berian Muntaqo Fatkhuri, Lc., M.A.",
+   "ustadz_slug": "berian-muntaqo-fatkhuri",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIjnzTw8JhAaZgEf6NNOIgsU",
+   "judul": "Serial Adab-Adab Islam | Ustaz Sayyid Syadly, Lc.",
+   "jumlah": 13,
+   "kelompok": "serial",
+   "ustadz": "Sayyid Syadly, Lc.",
+   "ustadz_slug": "sayyid-syadly",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIiYqEe47zj6ch1iL7AY7j6H",
+   "judul": "Serial 10 Sahabat yang Dijamin Masuk Surga | Ustaz Mubarak Umar, Lc., M.A.",
+   "jumlah": 8,
+   "kelompok": "serial",
+   "ustadz": "Mubarak Umar, Lc., M.A.",
+   "ustadz_slug": "mubarak-umar",
+   "sampul": null
+  },
+  {
+   "id": "PLYsjUr8KGNdY",
+   "judul": "Kajian Ilmiah: \"Sunnah dan Zikir Harian Nabi ﷺ\" | Ustaz Abdullah Azzam Bisri, Lc.",
+   "jumlah": 4,
+   "kelompok": "serial",
+   "ustadz": "Abdullah Azzam Bisri, Lc.",
+   "ustadz_slug": "abdullah-azzam-bisri",
+   "sampul": null
+  },
+  {
+   "id": "PLEvVQ9yBhh_c",
+   "judul": "Daurah Akidah Imam Asy-Syafi'i | Ustaz Sadnanto, B.A., M.A.",
+   "jumlah": 2,
+   "kelompok": "serial",
+   "ustadz": "Sadnanto, B.A., M.A.",
+   "ustadz_slug": "sadnanto",
+   "sampul": null
+  },
+  {
+   "id": "PLb4K6N21DT-g",
+   "judul": "Umdatul Ahkam | Ustaz Agus Rinaldi Afrizal, Lc., M.A., Ph.D.",
+   "jumlah": 6,
+   "kelompok": "serial",
+   "ustadz": "Agus Rinaldi Afrizal, Lc., M.A., Ph.D.",
+   "ustadz_slug": "agus-rinaldi",
+   "sampul": null
+  },
+  {
+   "id": "PLAcBxuSIw23Y",
+   "judul": "Tafsir dan Tadabbur | Ustaz Agus Rinaldi Afrizal, Lc., M.A., Ph.D.",
+   "jumlah": 9,
+   "kelompok": "serial",
+   "ustadz": "Agus Rinaldi Afrizal, Lc., M.A., Ph.D.",
+   "ustadz_slug": "agus-rinaldi",
+   "sampul": null
+  },
+  {
+   "id": "PLZg94w9aKL0Q",
+   "judul": "Serial Kajian: Manhaj (Metode) Tarbiah wal-bina | Ustaz Ridwan Nursalam, Lc., M.A., Ph.D.",
+   "jumlah": 4,
+   "kelompok": "serial",
+   "ustadz": "Ridwan Nursalam, Lc., M.A., Ph.D.",
+   "ustadz_slug": "ridwan-nursalam",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIjjWsvlL0BWUZBoMm8t7LZl",
+   "judul": "Sifat Salat Karya Syekh Ibn al-Utsaimin | Ustaz Sadnanto, B.A., M.A.",
+   "jumlah": 11,
+   "kelompok": "serial",
+   "ustadz": "Sadnanto, B.A., M.A.",
+   "ustadz_slug": "sadnanto",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIhAH1KYpzahUMT_y8jLqVhD",
+   "judul": "Fikih Syafi'i (Kitab Safinah An-Najah) | Ustaz Abdullah Azzam Bisri, Lc.",
+   "jumlah": 5,
+   "kelompok": "serial",
+   "ustadz": "Abdullah Azzam Bisri, Lc.",
+   "ustadz_slug": "abdullah-azzam-bisri",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIhiVqO7GKftagjbw7vzmGRi",
+   "judul": "Nubdzah Fie Al Aqidah Al Islamiyah | Ustaz Berian Muntaqo Fatkhuri, Lc., M.A.",
+   "jumlah": 17,
+   "kelompok": "serial",
+   "ustadz": "Berian Muntaqo Fatkhuri, Lc., M.A.",
+   "ustadz_slug": "berian-muntaqo-fatkhuri",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIiEvpUwz4gwFHG_eD0NSMf3",
+   "judul": "Serial Tahsin dan Tilawah | Ustaz Mu'tashim Billah, Lc., M.A.",
+   "jumlah": 57,
+   "kelompok": "serial",
+   "ustadz": "Mu'tashim Billah, Lc., M.A.",
+   "ustadz_slug": "mutashim-billah",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIgMHNiXKD_FpTU8YTryjsk0",
+   "judul": "Serial Pendidikan Anak | Ustaz Muhammad Rasdil Amirullah, Lc.",
+   "jumlah": 11,
+   "kelompok": "serial",
+   "ustadz": "Muhammad Rasdil Amirullah, Lc.",
+   "ustadz_slug": "muhammad-rasdil-amirullah",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIhWHgJFX9_OhY8eu3b_CtAB",
+   "judul": "Serial Hadis-Hadis Pilihan | Ustaz Darul Idam, Lc., M.A.",
+   "jumlah": 3,
+   "kelompok": "serial",
+   "ustadz": "Darul Idam, Lc., M.A.",
+   "ustadz_slug": "darul-idam",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIjCV9e6ZtiMOVFy0MQRLIhI",
+   "judul": "Metode Talaqi Para Sahabat Kepada Nabi ﷺ | Ustaz Ridwan Nursalam, Lc., M.A., Ph.D.",
+   "jumlah": 7,
+   "kelompok": "serial",
+   "ustadz": "Ridwan Nursalam, Lc., M.A., Ph.D.",
+   "ustadz_slug": "ridwan-nursalam",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIiKU7h2km2rF15JNlrOzAkl",
+   "judul": "Belajar Nahwu Mudah | Ustaz Abdurrabbani Usman Nur, Lc., M.A.",
+   "jumlah": 6,
+   "kelompok": "serial",
+   "ustadz": "Abdurrabbani Usman Nur, Lc., M.A.",
+   "sampul": null,
+   "ustadz_slug": "rabbani"
+  },
+  {
+   "id": "PL06pKp9jodIj_pQrUj54-A95JLaKN6hzN",
+   "judul": "Serial Syarah Matan Abi Syuja' | Ustaz Nur Muhammad Iskandar, B.A., M.A.",
+   "jumlah": 38,
+   "kelompok": "serial",
+   "ustadz": "Nur Muhammad Iskandar, B.A., M.A.",
+   "sampul": null,
+   "ustadz_slug": "nur-muhammad-iskandar"
+  },
+  {
+   "id": "PL06pKp9jodIictH8oX5Kj5Jjzh4574s5a",
+   "judul": "Serial Syarah Arbain Nawawiyah | Ustaz Sadnanto, B.A., M.A.",
+   "jumlah": 13,
+   "kelompok": "serial",
+   "ustadz": "Sadnanto, B.A., M.A.",
+   "ustadz_slug": "sadnanto",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIjIXz0QUOYtbl3khJVma6mb",
+   "judul": "Serial Syarah Kitabul Jami' | Dr. Lukmanul Hakim Sudahnan, Lc., M.A.",
+   "jumlah": 20,
+   "kelompok": "serial",
+   "ustadz": "Dr. Lukmanul Hakim Sudahnan, Lc., M.A.",
+   "ustadz_slug": "lukmanul-hakim",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIgb5uazf-Mshz9U5VT62Eaj",
+   "judul": "Serial Sirah Nabawiyah | Ustaz Maulana Laeda, Lc., M.A., Ph.D.",
+   "jumlah": 7,
+   "kelompok": "serial",
+   "ustadz": "Maulana Laeda, Lc., M.A., Ph.D.",
+   "ustadz_slug": "maulana-laeda",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIgGvDg7bC7y10l82-a_p7zm",
+   "judul": "Serial Syarah Ushul Iman Karya Syaikh Al-'Utsaimin | Ustaz Ridwan Nursalam, Lc., M.A., Ph.D.",
+   "jumlah": 12,
+   "kelompok": "serial",
+   "ustadz": "Ridwan Nursalam, Lc., M.A., Ph.D.",
+   "ustadz_slug": "ridwan-nursalam",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIhaW6wOtpbTRK6u5ytrPUr8",
+   "judul": "Serial Lantunan Al-Quran",
+   "jumlah": 15,
+   "kelompok": "serial",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIjmbYSpc9V568fI4HKJAoO8",
+   "judul": "Serial Fikih Muamalat | Ustaz Muhammad Shiddiq Abdillah, B.A., M.A.",
+   "jumlah": 7,
+   "kelompok": "serial",
+   "ustadz": "Muhammad Shiddiq Abdillah, B.A., M.A.",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIihP9fmBqlzFDvtvQi1bz3V",
+   "judul": "Serial Syarah Ushul As Sunnah Lil Humaidy | Ustaz Salahuddin Guntung, Lc., M.A., Ph.D.",
+   "jumlah": 11,
+   "kelompok": "serial",
+   "ustadz": "Salahuddin Guntung, Lc., M.A., Ph.D.",
+   "ustadz_slug": "salahuddin-guntung",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIjoMbj3tjcbqnJrWq4USOUM",
+   "judul": "Fikih Thaharah | Ustaz Imran Bukhari Ibrahim, Lc., M.H.",
+   "jumlah": 2,
+   "kelompok": "serial",
+   "ustadz": "Imran Bukhari Ibrahim, Lc., M.H.",
+   "ustadz_slug": "imran-bukhari-ibrahim",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIgp1Mc24vScQkqaN_T579m7",
+   "judul": "Nazhm Al-Maqadir As-Syariyyah Penyusun Dr. Amir Bahjat | Syarah Ustaz Nur Muhammad Iskandar, B.A., M.A.",
+   "jumlah": 1,
+   "kelompok": "serial",
+   "ustadz": "Nur Muhammad Iskandar, B.A., M.A.",
+   "sampul": null,
+   "ustadz_slug": "nur-muhammad-iskandar"
+  },
+  {
+   "id": "PL06pKp9jodIg9QH9tqHN0hHxkTXsllbHy",
+   "judul": "Serial Tadabbur Al-Quran | Ustaz Ridwan Nursalam, Lc., M.A., Ph.D.",
+   "jumlah": 5,
+   "kelompok": "serial",
+   "ustadz": "Ridwan Nursalam, Lc., M.A., Ph.D.",
+   "ustadz_slug": "ridwan-nursalam",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIh2gSzTHxL_DYiN_TWr_AUV",
+   "judul": "Serial Tadabbur Al-Quran | Ustaz Hasbi Halid, Lc.",
+   "jumlah": 5,
+   "kelompok": "serial",
+   "ustadz": "Hasbi Halid, Lc.",
+   "ustadz_slug": "hasbi-halid",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIgGoYL8NKvFYlJRIA4e6D7O",
+   "judul": "Serial Hadis-hadis yang Sering Disalahpahami | Ustaz Maulana Laeda, Lc., M.A., Ph.D.",
+   "jumlah": 7,
+   "kelompok": "serial",
+   "ustadz": "Maulana Laeda, Lc., M.A., Ph.D.",
+   "ustadz_slug": "maulana-laeda",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIhK9p5q3CatwQEj8u7gUzs_",
+   "judul": "Serial Belajar Ilmu Sharf | Ustaz Nur Muhammad Iskandar, B.A., M.A.",
+   "jumlah": 3,
+   "kelompok": "serial",
+   "ustadz": "Nur Muhammad Iskandar, B.A., M.A.",
+   "sampul": null,
+   "ustadz_slug": "nur-muhammad-iskandar"
+  },
+  {
+   "id": "PL06pKp9jodIjwyg0OoyFLm6QQTdM10EZW",
+   "judul": "Serial Syarah Hadis Permisalan | Ustaz Rahmat Badani, Lc., M.A.",
+   "jumlah": 2,
+   "kelompok": "serial",
+   "ustadz": "Rahmat Badani, Lc., M.A.",
+   "ustadz_slug": "rahmat-badani",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIjbf7lqdt2iHAeU578sEgXG",
+   "judul": "Serial Nushuhs Adabiyah | Ustaz Nur Muhammad Iskandar, B.A., M.A.",
+   "jumlah": 1,
+   "kelompok": "serial",
+   "ustadz": "Nur Muhammad Iskandar, B.A., M.A.",
+   "sampul": null,
+   "ustadz_slug": "nur-muhammad-iskandar"
+  },
+  {
+   "id": "PL06pKp9jodIgRl_oKP1JHiqyPLbPy4iLK",
+   "judul": "Serial Kajian Fisik dan Akhlak Rasul - Tuhfah Lathifah | Ustaz Nur Muhammad Iskandar, B.A., M.A.",
+   "jumlah": 4,
+   "kelompok": "serial",
+   "ustadz": "Nur Muhammad Iskandar, B.A., M.A.",
+   "sampul": null,
+   "ustadz_slug": "nur-muhammad-iskandar"
+  },
+  {
+   "id": "PL06pKp9jodIhybK0C0QPSvWUkEt9vYojs",
+   "judul": "Serial Fikih Syafi'i - Risalah Jami'ah Wa Tadzkirah Nafi'ah | Ustaz Nur Muhammad Iskandar, B.A., M.A.",
+   "jumlah": 19,
+   "kelompok": "serial",
+   "ustadz": "Nur Muhammad Iskandar, B.A., M.A.",
+   "sampul": null,
+   "ustadz_slug": "nur-muhammad-iskandar"
+  },
+  {
+   "id": "PL06pKp9jodIhl3TknbXc1g1ydqWSoajzz",
+   "judul": "Serial Biografi 7 Fuqaha Madinah | Ustaz Fahmi Alfian, Lc., M.A.",
+   "jumlah": 7,
+   "kelompok": "serial",
+   "ustadz": "Fahmi Alfian, Lc., M.A.",
+   "ustadz_slug": "fahmi-alfian",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIhflMsz6nPXrid862ynMSsd",
+   "judul": "Serial Tafsir Al-Quran | Ustaz Muhammad Basran, Lc., M.A., Ph.D.",
+   "jumlah": 18,
+   "kelompok": "serial",
+   "ustadz": "Muhammad Basran, Lc., M.A., Ph.D.",
+   "ustadz_slug": "muhammad-basran",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIj8VY441hkx4LvcJuugTsMO",
+   "judul": "Tafsir dan Tadabbur | Ustaz Hasbi Halid, Lc.",
+   "jumlah": 2,
+   "kelompok": "serial",
+   "ustadz": "Hasbi Halid, Lc.",
+   "ustadz_slug": "hasbi-halid",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIiBGqy-UmZ77qs3v9SXZ5g_",
+   "judul": "Daurah Manasik | Ustaz Nur Muhammad Iskandar, B.A., M.A.",
+   "jumlah": 4,
+   "kelompok": "serial",
+   "ustadz": "Nur Muhammad Iskandar, B.A., M.A.",
+   "sampul": null,
+   "ustadz_slug": "nur-muhammad-iskandar"
+  },
+  {
+   "id": "PL06pKp9jodIgidSPJ3Q5y43hE2ro4qFoG",
+   "judul": "Serial Fikih Zakat | Dr. Eko Misbahuddin, Lc., M.A.",
+   "jumlah": 2,
+   "kelompok": "serial",
+   "ustadz": "Dr. Eko Misbahuddin, Lc., M.A.",
+   "sampul": null,
+   "ustadz_slug": "abu-zulfa"
+  },
+  {
+   "id": "PL06pKp9jodIhOxFNnNkpz9BY375miRQRr",
+   "judul": "Serial Biografi Ashab Kutub Sittah | Ustaz Mubarak Umar, Lc., M.A.",
+   "jumlah": 6,
+   "kelompok": "serial",
+   "ustadz": "Mubarak Umar, Lc., M.A.",
+   "ustadz_slug": "mubarak-umar",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIgQZXXNwCSXUU56oBJgf9h4",
+   "judul": "Serial Adab dan Akhlak | Ustaz Darul Idam, Lc., M.A.",
+   "jumlah": 2,
+   "kelompok": "serial",
+   "ustadz": "Darul Idam, Lc., M.A.",
+   "ustadz_slug": "darul-idam",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIi3T3P4ShVxWlzkxp_UfMku",
+   "judul": "Serial Motivasi Perjuangan | Ustaz Rustam Koly, Lc., M.A., Ph.D.",
+   "jumlah": 1,
+   "kelompok": "serial",
+   "ustadz": "Rustam Koly, Lc., M.A., Ph.D.",
+   "ustadz_slug": "rustam-koly",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIj5YshVtUL2KnUjTFsUDmuG",
+   "judul": "Serial Sejarah Islam Singkat | Ustaz Nur Muhammad Iskandar, B.A., M.A.",
+   "jumlah": 3,
+   "kelompok": "serial",
+   "ustadz": "Nur Muhammad Iskandar, B.A., M.A.",
+   "sampul": null,
+   "ustadz_slug": "nur-muhammad-iskandar"
+  },
+  {
+   "id": "PL06pKp9jodIgucayM04H8_OuqCJGOe-bh",
+   "judul": "Serial Kisah Para Nabi | Ustaz Sayyid Syadly, Lc.",
+   "jumlah": 5,
+   "kelompok": "serial",
+   "ustadz": "Sayyid Syadly, Lc.",
+   "ustadz_slug": "sayyid-syadly",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIhQiUbH9ZAus9PhB4L62J_n",
+   "judul": "Serial Syarah Kitabul Jami' | Ustaz Maulana Laeda, Lc., M.A., Ph.D.",
+   "jumlah": 1,
+   "kelompok": "serial",
+   "ustadz": "Maulana Laeda, Lc., M.A., Ph.D.",
+   "ustadz_slug": "maulana-laeda",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIho3SK3jx0UicHVHndbNzxJ",
+   "judul": "Serial Keseharian Nabi | Ustaz Sudarisman Ahmad, Lc., M.A.",
+   "jumlah": 10,
+   "kelompok": "serial",
+   "ustadz": "Sudarisman Ahmad, Lc., M.A.",
+   "ustadz_slug": "sudarisman-ahmad",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIh-obZmg7sw7kFmyN6OWSuC",
+   "judul": "Serial Tarbiyah Islamiyah | Ustaz Muhammad Rasdil Amirullah, Lc.",
+   "jumlah": 1,
+   "kelompok": "serial",
+   "ustadz": "Muhammad Rasdil Amirullah, Lc.",
+   "ustadz_slug": "muhammad-rasdil-amirullah",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIiW6LY5v41p9LpffU7uKrEJ",
+   "judul": "Ad Durrah Al Fakhirah | Ustaz Nur Muhammad Iskandar, B.A., M.A.",
+   "jumlah": 3,
+   "kelompok": "serial",
+   "ustadz": "Nur Muhammad Iskandar, B.A., M.A.",
+   "sampul": null,
+   "ustadz_slug": "nur-muhammad-iskandar"
+  },
+  {
+   "id": "PL06pKp9jodIgIwsQKM3ItC3iq6xFUgW_t",
+   "judul": "Daurah Penulisan Artikel Ilmiah | Ustaz Maulana Laeda, Lc., M.A., Ph.D.",
+   "jumlah": 2,
+   "kelompok": "serial",
+   "ustadz": "Maulana Laeda, Lc., M.A., Ph.D.",
+   "ustadz_slug": "maulana-laeda",
+   "sampul": null
+  },
+  {
+   "id": "PLLSSxg3F7J44",
+   "judul": "Kajian Tematik | Ustaz Ardian Kamal, S.Pd., M.Sc.",
+   "jumlah": 2,
+   "kelompok": "tematik",
+   "ustadz": "Ardian Kamal, S.Pd., M.Sc.",
+   "ustadz_slug": "ardian-kamal",
+   "sampul": null
+  },
+  {
+   "id": "PLJUjSmDuXG-s",
+   "judul": "Kajian Tematik | Ustaz Sadnanto, B.A., M.A.",
+   "jumlah": 8,
+   "kelompok": "tematik",
+   "ustadz": "Sadnanto, B.A., M.A.",
+   "ustadz_slug": "sadnanto",
+   "sampul": null
+  },
+  {
+   "id": "PLGjo9PVOEOvQ",
+   "judul": "Kajian Tematik | Ustaz Ahmad Hanafi, Lc., M.A., Ph.D.",
+   "jumlah": 8,
+   "kelompok": "tematik",
+   "ustadz": "Ahmad Hanafi, Lc., M.A., Ph.D.",
+   "ustadz_slug": "ahmad-hanafi",
+   "sampul": null
+  },
+  {
+   "id": "PLd9xWQnCU1x0",
+   "judul": "Kajian Tematik | Ustaz Rustam Koly, Lc., M.A., Ph.D.",
+   "jumlah": 6,
+   "kelompok": "tematik",
+   "ustadz": "Rustam Koly, Lc., M.A., Ph.D.",
+   "ustadz_slug": "rustam-koly",
+   "sampul": null
+  },
+  {
+   "id": "PLJIL4KTsxpCc",
+   "judul": "Kajian Tematik | Ustaz Kholid Saifulloh, Lc., M.A.",
+   "jumlah": 1,
+   "kelompok": "tematik",
+   "ustadz": "Kholid Saifulloh, Lc., M.A.",
+   "ustadz_slug": "kholid-saifulloh",
+   "sampul": null
+  },
+  {
+   "id": "PLcXX1R8O_eJ8",
+   "judul": "Kajian Tematik | Ustaz Dadang Setiana, Lc., M.A.",
+   "jumlah": 2,
+   "kelompok": "tematik",
+   "ustadz": "Dadang Setiana, Lc., M.A.",
+   "ustadz_slug": "dadangsetiana",
+   "sampul": null
+  },
+  {
+   "id": "PLHcDqBBES6cM",
+   "judul": "Kajian Tematik | Ustaz Salahuddin Guntung, Lc., M.A., Ph.D.",
+   "jumlah": 11,
+   "kelompok": "tematik",
+   "ustadz": "Salahuddin Guntung, Lc., M.A., Ph.D.",
+   "ustadz_slug": "salahuddin-guntung",
+   "sampul": null
+  },
+  {
+   "id": "PLZar862wxAIE",
+   "judul": "Kajian Tematik | Ustaz Ridwan Nursalam, Lc., M.A., Ph.D.",
+   "jumlah": 14,
+   "kelompok": "tematik",
+   "ustadz": "Ridwan Nursalam, Lc., M.A., Ph.D.",
+   "ustadz_slug": "ridwan-nursalam",
+   "sampul": null
+  },
+  {
+   "id": "PLUMHR6PTXxgo",
+   "judul": "Kajian Tematik | Ustaz Usamah Maming, Lc., M.A.",
+   "jumlah": 9,
+   "kelompok": "tematik",
+   "ustadz": "Usamah Maming, Lc., M.A.",
+   "ustadz_slug": "usamah-maming",
+   "sampul": null
+  },
+  {
+   "id": "PLF6VoFtweACw",
+   "judul": "Kajian Tematik | Ustaz Abdullah Azzam Bisri, Lc.",
+   "jumlah": 2,
+   "kelompok": "tematik",
+   "ustadz": "Abdullah Azzam Bisri, Lc.",
+   "ustadz_slug": "abdullah-azzam-bisri",
+   "sampul": null
+  },
+  {
+   "id": "PLEZ8y8xkMXEQ",
+   "judul": "Kajian Tematik | Ustaz Fahmi Alfian, Lc., M.A.",
+   "jumlah": 9,
+   "kelompok": "tematik",
+   "ustadz": "Fahmi Alfian, Lc., M.A.",
+   "ustadz_slug": "fahmi-alfian",
+   "sampul": null
+  },
+  {
+   "id": "PLflCJ_fktl9I",
+   "judul": "Kajian Tematik | Ustaz Faisal Reza Saputra, B.A.",
+   "jumlah": 4,
+   "kelompok": "tematik",
+   "ustadz": "Faisal Reza Saputra, B.A.",
+   "ustadz_slug": "faisal-reza-saputra",
+   "sampul": null
+  },
+  {
+   "id": "PLFS4_QUW1vrE",
+   "judul": "Kajian Tematik | Ustaz Syahrul Bardin, S.H., Lc.",
+   "jumlah": 3,
+   "kelompok": "tematik",
+   "ustadz": "Syahrul Bardin, S.H., Lc.",
+   "ustadz_slug": "syahrul-bardin",
+   "sampul": null
+  },
+  {
+   "id": "PLBX00kO17QYI",
+   "judul": "Kajian Tematik | Ustaz Mubarak Umar, Lc., M.A.",
+   "jumlah": 6,
+   "kelompok": "tematik",
+   "ustadz": "Mubarak Umar, Lc., M.A.",
+   "ustadz_slug": "mubarak-umar",
+   "sampul": null
+  },
+  {
+   "id": "PLNLTydytPkCk",
+   "judul": "Kajian Tematik | Ustaz Abdurrabbani Usman Nur, Lc., M.A.",
+   "jumlah": 3,
+   "kelompok": "tematik",
+   "ustadz": "Abdurrabbani Usman Nur, Lc., M.A.",
+   "sampul": null,
+   "ustadz_slug": "rabbani"
+  },
+  {
+   "id": "PLS08MdIywuIo",
+   "judul": "Kajian Tematik | Dr. Eko Misbahuddin, Lc., M.A.",
+   "jumlah": 8,
+   "kelompok": "tematik",
+   "ustadz": "Dr. Eko Misbahuddin, Lc., M.A.",
+   "sampul": null,
+   "ustadz_slug": "abu-zulfa"
+  },
+  {
+   "id": "PLTF4QgdDhArE",
+   "judul": "Kajian Tematik | Ustaz Muhammad Rasdil Amirullah, Lc.",
+   "jumlah": 3,
+   "kelompok": "tematik",
+   "ustadz": "Muhammad Rasdil Amirullah, Lc.",
+   "ustadz_slug": "muhammad-rasdil-amirullah",
+   "sampul": null
+  },
+  {
+   "id": "PLfMjI5RFXRdc",
+   "judul": "Kajian Tematik | Ustaz Imran Bukhari Ibrahim, Lc., M.H.",
+   "jumlah": 3,
+   "kelompok": "tematik",
+   "ustadz": "Imran Bukhari Ibrahim, Lc., M.H.",
+   "ustadz_slug": "imran-bukhari-ibrahim",
+   "sampul": null
+  },
+  {
+   "id": "PLWwnxi1Joac4",
+   "judul": "Kajian Tematik | Dr. Lukmanul Hakim Sudahnan, Lc., M.A.",
+   "jumlah": 12,
+   "kelompok": "tematik",
+   "ustadz": "Dr. Lukmanul Hakim Sudahnan, Lc., M.A.",
+   "ustadz_slug": "lukmanul-hakim",
+   "sampul": null
+  },
+  {
+   "id": "PLGKcdKngz23o",
+   "judul": "Kajian Tematik | Ustaz Rusmin Nuryadin, Lc.",
+   "jumlah": 6,
+   "kelompok": "tematik",
+   "ustadz": "Rusmin Nuryadin, Lc.",
+   "ustadz_slug": "rusmin-nuryadin",
+   "sampul": null
+  },
+  {
+   "id": "PLZUtvcHAOgrs",
+   "judul": "Kajian Tematik | Ustaz Berian Muntaqo Fatkhuri, Lc., M.A.",
+   "jumlah": 9,
+   "kelompok": "tematik",
+   "ustadz": "Berian Muntaqo Fatkhuri, Lc., M.A.",
+   "ustadz_slug": "berian-muntaqo-fatkhuri",
+   "sampul": null
+  },
+  {
+   "id": "PLEmwo9STgnPs",
+   "judul": "Kajian Tematik | Ustaz Darul Idam, Lc., M.A.",
+   "jumlah": 6,
+   "kelompok": "tematik",
+   "ustadz": "Darul Idam, Lc., M.A.",
+   "ustadz_slug": "darul-idam",
+   "sampul": null
+  },
+  {
+   "id": "PLZLgw0aYhpyE",
+   "judul": "Kajian Tematik | Ustaz Sayyid Syadly, Lc.",
+   "jumlah": 8,
+   "kelompok": "tematik",
+   "ustadz": "Sayyid Syadly, Lc.",
+   "ustadz_slug": "sayyid-syadly",
+   "sampul": null
+  },
+  {
+   "id": "PLQ_hQNfS3Stk",
+   "judul": "Kajian Tematik | Ustaz Arif Ahmadi Yusuf, Lc.",
+   "jumlah": 1,
+   "kelompok": "tematik",
+   "ustadz": "Arif Ahmadi Yusuf, Lc.",
+   "sampul": null
+  },
+  {
+   "id": "PLMujv8_9Pt9w",
+   "judul": "Kajian Tematik | Ustaz Maulana Laeda, Lc., M.A., Ph.D.",
+   "jumlah": 7,
+   "kelompok": "tematik",
+   "ustadz": "Maulana Laeda, Lc., M.A., Ph.D.",
+   "ustadz_slug": "maulana-laeda",
+   "sampul": null
+  },
+  {
+   "id": "PLKcegq0e9EEA",
+   "judul": "Kajian Tematik | Ustaz Muhammad Fakhrurrazi Anshar, B.SH., M.A.",
+   "jumlah": 1,
+   "kelompok": "tematik",
+   "ustadz": "Muhammad Fakhrurrazi Anshar, B.SH., M.A.",
+   "sampul": null
+  },
+  {
+   "id": "PLLslVUE1wJX8",
+   "judul": "Kajian Tematik | Ustaz Hasbi Halid, Lc.",
+   "jumlah": 2,
+   "kelompok": "tematik",
+   "ustadz": "Hasbi Halid, Lc.",
+   "ustadz_slug": "hasbi-halid",
+   "sampul": null
+  },
+  {
+   "id": "PLd7gGk3bBHK8",
+   "judul": "Kajian Tematik | Ustaz Farih Muzaky, S.H.",
+   "jumlah": 2,
+   "kelompok": "tematik",
+   "ustadz": "Farih Muzaky, S.H.",
+   "ustadz_slug": "farih-muzaky",
+   "sampul": null
+  },
+  {
+   "id": "PLKT81NJw7luo",
+   "judul": "Kajian Tematik | Ustaz Aswanto Muhammad, Lc., M.A.",
+   "jumlah": 10,
+   "kelompok": "tematik",
+   "ustadz": "Aswanto Muhammad, Lc., M.A.",
+   "ustadz_slug": "aswanto-muhammad",
+   "sampul": null
+  },
+  {
+   "id": "PLCvmZMs7P8U0",
+   "judul": "Kajian Tematik | Ustaz Saiful Yusuf, Lc., M.A.",
+   "jumlah": 6,
+   "kelompok": "tematik",
+   "ustadz": "Saiful Yusuf, Lc., M.A.",
+   "ustadz_slug": "saiful-yusuf",
+   "sampul": null
+  },
+  {
+   "id": "PLGOk_RWTHe04",
+   "judul": "Kajian Tematik | Ustaz Najib Rafi Mushaffa, Lc., M.A.",
+   "jumlah": 1,
+   "kelompok": "tematik",
+   "ustadz": "Najib Rafi Mushaffa, Lc., M.A.",
+   "sampul": null
+  },
+  {
+   "id": "PLG4fvE5v54fs",
+   "judul": "Kajian Tematik | Ustaz Mu'tashim Billah, Lc., M.A.",
+   "jumlah": 1,
+   "kelompok": "tematik",
+   "ustadz": "Mu'tashim Billah, Lc., M.A.",
+   "ustadz_slug": "mutashim-billah",
+   "sampul": null
+  },
+  {
+   "id": "PLRrKGGvYr4l0",
+   "judul": "Kajian Tematik | Ustaz Yusta Rizaldi, S.Pd.",
+   "jumlah": 1,
+   "kelompok": "tematik",
+   "ustadz": "Yusta Rizaldi, S.Pd.",
+   "ustadz_slug": "yusta-rizaldi",
+   "sampul": null
+  },
+  {
+   "id": "PLBcByMBY_4kM",
+   "judul": "Kajian Tematik | Dr. Harman Tajang, Lc., M.H.I.",
+   "jumlah": 3,
+   "kelompok": "tematik",
+   "ustadz": "Dr. Harman Tajang, Lc., M.H.I.",
+   "ustadz_slug": "harman-tajang",
+   "sampul": null
+  },
+  {
+   "id": "PLR7rkdrCBH8U",
+   "judul": "Kajian Tematik | Ustaz Muhammad Basran, Lc., M.A., Ph.D.",
+   "jumlah": 2,
+   "kelompok": "tematik",
+   "ustadz": "Muhammad Basran, Lc., M.A., Ph.D.",
+   "ustadz_slug": "muhammad-basran",
+   "sampul": null
+  },
+  {
+   "id": "PLOov9Tr3Afsc",
+   "judul": "Kajian Tematik | Dr. Akrama Hatta, Lc., M.A.",
+   "jumlah": 1,
+   "kelompok": "tematik",
+   "ustadz": "Dr. Akrama Hatta, Lc., M.A.",
+   "sampul": null
+  },
+  {
+   "id": "PLMu3FYw9EjZw",
+   "judul": "Kajian Tematik | Ustaz Asri Amir, Lc.",
+   "jumlah": 2,
+   "kelompok": "tematik",
+   "ustadz": "Asri Amir, Lc.",
+   "ustadz_slug": "asri-amir",
+   "sampul": null
+  },
+  {
+   "id": "PLH2pf7MLVof4",
+   "judul": "Semua Kajian | Ustaz Yusta Rizaldi, S.Pd.",
+   "jumlah": 7,
+   "kelompok": "induk",
+   "ustadz": "Yusta Rizaldi, S.Pd.",
+   "ustadz_slug": "yusta-rizaldi",
+   "utama": true,
+   "sampul": null
+  },
+  {
+   "id": "PLE_a0GjSCWng",
+   "judul": "Semua Kajian | Ustaz Sadnanto, B.A., M.A.",
+   "jumlah": 32,
+   "kelompok": "induk",
+   "ustadz": "Sadnanto, B.A., M.A.",
+   "ustadz_slug": "sadnanto",
+   "utama": true,
+   "sampul": null
+  },
+  {
+   "id": "PLUGVAogZb2Z0",
+   "judul": "Semua Kajian | Ustaz Ahmad Hanafi, Lc., M.A., Ph.D.",
+   "jumlah": 8,
+   "kelompok": "induk",
+   "ustadz": "Ahmad Hanafi, Lc., M.A., Ph.D.",
+   "ustadz_slug": "ahmad-hanafi",
+   "utama": true,
+   "sampul": null
+  },
+  {
+   "id": "PLZa5BttyDqRQ",
+   "judul": "Semua Kajian | Ustaz Rustam Koly, Lc., M.A., Ph.D.",
+   "jumlah": 7,
+   "kelompok": "induk",
+   "ustadz": "Rustam Koly, Lc., M.A., Ph.D.",
+   "ustadz_slug": "rustam-koly",
+   "utama": true,
+   "sampul": null
+  },
+  {
+   "id": "PLQZI2II-rbLA",
+   "judul": "Semua Kajian | Ustaz Kholid Saifulloh, Lc., M.A.",
+   "jumlah": 1,
+   "kelompok": "induk",
+   "ustadz": "Kholid Saifulloh, Lc., M.A.",
+   "ustadz_slug": "kholid-saifulloh",
+   "utama": true,
+   "sampul": null
+  },
+  {
+   "id": "PLbw4z7PbmN1Y",
+   "judul": "Semua Kajian | Ustaz Dadang Setiana, Lc., M.A.",
+   "jumlah": 3,
+   "kelompok": "induk",
+   "ustadz": "Dadang Setiana, Lc., M.A.",
+   "ustadz_slug": "dadangsetiana",
+   "utama": true,
+   "sampul": null
+  },
+  {
+   "id": "PLH6_ZW409v3M",
+   "judul": "Semua Kajian | Ustaz Salahuddin Guntung, Lc., M.A., Ph.D.",
+   "jumlah": 17,
+   "kelompok": "induk",
+   "ustadz": "Salahuddin Guntung, Lc., M.A., Ph.D.",
+   "ustadz_slug": "salahuddin-guntung",
+   "utama": true,
+   "sampul": null
+  },
+  {
+   "id": "PLU_DIt5_-1xc",
+   "judul": "Semua Kajian | Dr. Lukmanul Hakim Sudahnan, Lc., M.A.",
+   "jumlah": 50,
+   "kelompok": "induk",
+   "ustadz": "Dr. Lukmanul Hakim Sudahnan, Lc., M.A.",
+   "ustadz_slug": "lukmanul-hakim",
+   "utama": true,
+   "sampul": null
+  },
+  {
+   "id": "PLRmJIwnmAXoI",
+   "judul": "Semua Kajian | Dr. Harman Tajang, Lc., M.H.I.",
+   "jumlah": 4,
+   "kelompok": "induk",
+   "ustadz": "Dr. Harman Tajang, Lc., M.H.I.",
+   "ustadz_slug": "harman-tajang",
+   "utama": true,
+   "sampul": null
+  },
+  {
+   "id": "PLaN07MrEf6fc",
+   "judul": "Semua Kajian | Ustaz Agung Izzul Haq, S.H.",
+   "jumlah": 1,
+   "kelompok": "induk",
+   "ustadz": "Agung Izzul Haq, S.H.",
+   "ustadz_slug": "agung-izzul-haq",
+   "utama": true,
+   "sampul": null
+  },
+  {
+   "id": "PLBVZ85fB9fgk",
+   "judul": "Semua Kajian | Ustaz Saifullah bin Anshor, Lc., M.H.I.",
+   "jumlah": 1,
+   "kelompok": "induk",
+   "ustadz": "Saifullah bin Anshor, Lc., M.H.I.",
+   "utama": true,
+   "sampul": null
+  },
+  {
+   "id": "PLU2YGqatHym8",
+   "judul": "Semua Kajian | Ustaz Herianto Fernandes",
+   "jumlah": 1,
+   "kelompok": "induk",
+   "ustadz": "Herianto Fernandes",
+   "utama": true,
+   "sampul": null
+  },
+  {
+   "id": "PLOktvn7ArFAU",
+   "judul": "Semua Kajian | Ustaz Budi Marta Saudin, Lc.",
+   "jumlah": 1,
+   "kelompok": "induk",
+   "ustadz": "Budi Marta Saudin, Lc.",
+   "ustadz_slug": "budi-marta-saudin",
+   "utama": true,
+   "sampul": null
+  },
+  {
+   "id": "PLHSFx45LWjxM",
+   "judul": "Semua Kajian | Ustaz Ardian Kamal, S.Pd., M.Sc.",
+   "jumlah": 2,
+   "kelompok": "induk",
+   "ustadz": "Ardian Kamal, S.Pd., M.Sc.",
+   "ustadz_slug": "ardian-kamal",
+   "utama": true,
+   "sampul": null
+  },
+  {
+   "id": "PLXKlFrJwEjKU",
+   "judul": "Semua Kajian | Ustaz Muhammad Hud Wima, Lc.",
+   "jumlah": 2,
+   "kelompok": "induk",
+   "ustadz": "Muhammad Hud Wima, Lc.",
+   "ustadz_slug": "muh-huud-i-wima",
+   "utama": true,
+   "sampul": null
+  },
+  {
+   "id": "PLI31M6oAf-ns",
+   "judul": "Semua Kajian | Ustaz Rahmat Badani, Lc., M.A.",
+   "jumlah": 2,
+   "kelompok": "induk",
+   "ustadz": "Rahmat Badani, Lc., M.A.",
+   "ustadz_slug": "rahmat-badani",
+   "utama": true,
+   "sampul": null
+  },
+  {
+   "id": "PLEvL7QnA_png",
+   "judul": "Semua Kajian | Ustaz Sudarisman Ahmad, Lc., M.A.",
+   "jumlah": 10,
+   "kelompok": "induk",
+   "ustadz": "Sudarisman Ahmad, Lc., M.A.",
+   "ustadz_slug": "sudarisman-ahmad",
+   "utama": true,
+   "sampul": null
+  },
+  {
+   "id": "PLMKXTAEzoa2g",
+   "judul": "Semua Kajian | Ustaz Nur Muhammad Iskandar, B.A., M.A.",
+   "jumlah": 80,
+   "kelompok": "induk",
+   "ustadz": "Nur Muhammad Iskandar, B.A., M.A.",
+   "utama": true,
+   "sampul": null,
+   "ustadz_slug": "nur-muhammad-iskandar"
+  },
+  {
+   "id": "PLHcvBYhkKTtI",
+   "judul": "Semua Kajian | Ustaz Muhammad Shiddiq Abdillah, B.A., M.A.",
+   "jumlah": 8,
+   "kelompok": "induk",
+   "ustadz": "Muhammad Shiddiq Abdillah, B.A., M.A.",
+   "utama": true,
+   "sampul": null
+  },
+  {
+   "id": "PLNTeaewMS0SQ",
+   "judul": "Semua Kajian | Ustaz Agus Rinaldi Afrizal, Lc., M.A., Ph.D.",
+   "jumlah": 15,
+   "kelompok": "induk",
+   "ustadz": "Agus Rinaldi Afrizal, Lc., M.A., Ph.D.",
+   "ustadz_slug": "agus-rinaldi",
+   "utama": true,
+   "sampul": null
+  },
+  {
+   "id": "PLDTRxh0ESiBo",
+   "judul": "Semua Kajian | Ustaz Asri Amir, Lc.",
+   "jumlah": 2,
+   "kelompok": "induk",
+   "ustadz": "Asri Amir, Lc.",
+   "ustadz_slug": "asri-amir",
+   "utama": true,
+   "sampul": null
+  },
+  {
+   "id": "PLBAOlzFYFQDA",
+   "judul": "Semua Kajian | Ustaz Muhammad Basran, Lc., M.A., Ph.D.",
+   "jumlah": 21,
+   "kelompok": "induk",
+   "ustadz": "Muhammad Basran, Lc., M.A., Ph.D.",
+   "ustadz_slug": "muhammad-basran",
+   "utama": true,
+   "sampul": null
+  },
+  {
+   "id": "PLPhdL70D1MEY",
+   "judul": "Semua Kajian | Ustaz Mu'tashim Billah, Lc., M.A.",
+   "jumlah": 59,
+   "kelompok": "induk",
+   "ustadz": "Mu'tashim Billah, Lc., M.A.",
+   "ustadz_slug": "mutashim-billah",
+   "utama": true,
+   "sampul": null
+  },
+  {
+   "id": "PLZVB5VPW6W8U",
+   "judul": "Semua Kajian | Ustaz Najib Rafi Mushaffa, Lc., M.A.",
+   "jumlah": 4,
+   "kelompok": "induk",
+   "ustadz": "Najib Rafi Mushaffa, Lc., M.A.",
+   "utama": true,
+   "sampul": null
+  },
+  {
+   "id": "PLBzGkRBBWs7o",
+   "judul": "Semua Kajian | Ustaz Saiful Yusuf, Lc., M.A.",
+   "jumlah": 7,
+   "kelompok": "induk",
+   "ustadz": "Saiful Yusuf, Lc., M.A.",
+   "ustadz_slug": "saiful-yusuf",
+   "utama": true,
+   "sampul": null
+  },
+  {
+   "id": "PLNBnZOZRVlrU",
+   "judul": "Semua Kajian | Ustaz Aswanto Muhammad, Lc., M.A.",
+   "jumlah": 11,
+   "kelompok": "induk",
+   "ustadz": "Aswanto Muhammad, Lc., M.A.",
+   "ustadz_slug": "aswanto-muhammad",
+   "utama": true,
+   "sampul": null
+  },
+  {
+   "id": "PLLZbFj-z2C_Q",
+   "judul": "Semua Kajian | Ustaz Farih Muzaky, S.H.",
+   "jumlah": 2,
+   "kelompok": "induk",
+   "ustadz": "Farih Muzaky, S.H.",
+   "ustadz_slug": "farih-muzaky",
+   "utama": true,
+   "sampul": null
+  },
+  {
+   "id": "PLIHIzlUM_nZQ",
+   "judul": "Semua Kajian | Ustaz Hasbi Halid, Lc.",
+   "jumlah": 10,
+   "kelompok": "induk",
+   "ustadz": "Hasbi Halid, Lc.",
+   "ustadz_slug": "hasbi-halid",
+   "utama": true,
+   "sampul": null
+  },
+  {
+   "id": "PLHdUuXD290GA",
+   "judul": "Semua Kajian | Ustaz Maulana Laeda, Lc., M.A., Ph.D.",
+   "jumlah": 28,
+   "kelompok": "induk",
+   "ustadz": "Maulana Laeda, Lc., M.A., Ph.D.",
+   "ustadz_slug": "maulana-laeda",
+   "utama": true,
+   "sampul": null
+  },
+  {
+   "id": "PLBTwFpDLeH2w",
+   "judul": "Semua Kajian | Ustaz Arif Ahmadi Yusuf, Lc.",
+   "jumlah": 1,
+   "kelompok": "induk",
+   "ustadz": "Arif Ahmadi Yusuf, Lc.",
+   "utama": true,
+   "sampul": null
+  },
+  {
+   "id": "PLI0ueLJGNS9g",
+   "judul": "Semua Kajian | Ustaz Sayyid Syadly, Lc.",
+   "jumlah": 25,
+   "kelompok": "induk",
+   "ustadz": "Sayyid Syadly, Lc.",
+   "ustadz_slug": "sayyid-syadly",
+   "utama": true,
+   "sampul": null
+  },
+  {
+   "id": "PLQGvruUCN4AI",
+   "judul": "Semua Kajian | Ustaz Darul Idam, Lc., M.A.",
+   "jumlah": 14,
+   "kelompok": "induk",
+   "ustadz": "Darul Idam, Lc., M.A.",
+   "ustadz_slug": "darul-idam",
+   "utama": true,
+   "sampul": null
+  },
+  {
+   "id": "PLIgW_s77Jj84",
+   "judul": "Semua Kajian | Ustaz Berian Muntaqo Fatkhuri, Lc., M.A.",
+   "jumlah": 30,
+   "kelompok": "induk",
+   "ustadz": "Berian Muntaqo Fatkhuri, Lc., M.A.",
+   "ustadz_slug": "berian-muntaqo-fatkhuri",
+   "utama": true,
+   "sampul": null
+  },
+  {
+   "id": "PLfRSNc4F8krs",
+   "judul": "Semua Kajian | Ustaz Rusmin Nuryadin, Lc.",
+   "jumlah": 6,
+   "kelompok": "induk",
+   "ustadz": "Rusmin Nuryadin, Lc.",
+   "ustadz_slug": "rusmin-nuryadin",
+   "utama": true,
+   "sampul": null
+  },
+  {
+   "id": "PLCH4pcY5qkk0",
+   "judul": "Semua Kajian | Ustaz Imran Bukhari Ibrahim, Lc., M.H.",
+   "jumlah": 18,
+   "kelompok": "induk",
+   "ustadz": "Imran Bukhari Ibrahim, Lc., M.H.",
+   "ustadz_slug": "imran-bukhari-ibrahim",
+   "utama": true,
+   "sampul": null
+  },
+  {
+   "id": "PLQJl-2BJN3oo",
+   "judul": "Semua Kajian | Ustaz Muhammad Rasdil Amirullah, Lc.",
+   "jumlah": 15,
+   "kelompok": "induk",
+   "ustadz": "Muhammad Rasdil Amirullah, Lc.",
+   "ustadz_slug": "muhammad-rasdil-amirullah",
+   "utama": true,
+   "sampul": null
+  },
+  {
+   "id": "PLYYAsKjXSVHc",
+   "judul": "Semua Kajian | Ustaz Abdurrabbani Usman Nur, Lc., M.A.",
+   "jumlah": 11,
+   "kelompok": "induk",
+   "ustadz": "Abdurrabbani Usman Nur, Lc., M.A.",
+   "utama": true,
+   "sampul": null,
+   "ustadz_slug": "rabbani"
+  },
+  {
+   "id": "PLZy7s6suwtIE",
+   "judul": "Semua Kajian | Ustaz Mubarak Umar, Lc., M.A.",
+   "jumlah": 32,
+   "kelompok": "induk",
+   "ustadz": "Mubarak Umar, Lc., M.A.",
+   "ustadz_slug": "mubarak-umar",
+   "utama": true,
+   "sampul": null
+  },
+  {
+   "id": "PLaxtmof_-pDU",
+   "judul": "Semua Kajian | Ustaz Syahrul Bardin, S.H., Lc.",
+   "jumlah": 20,
+   "kelompok": "induk",
+   "ustadz": "Syahrul Bardin, S.H., Lc.",
+   "ustadz_slug": "syahrul-bardin",
+   "utama": true,
+   "sampul": null
+  },
+  {
+   "id": "PLIuITg0lDarQ",
+   "judul": "Semua Kajian | Ustaz Faisal Reza Saputra, B.A.",
+   "jumlah": 11,
+   "kelompok": "induk",
+   "ustadz": "Faisal Reza Saputra, B.A.",
+   "ustadz_slug": "faisal-reza-saputra",
+   "utama": true,
+   "sampul": null
+  },
+  {
+   "id": "PLOE1F6herEpk",
+   "judul": "Semua Kajian | Ustaz Fahmi Alfian, Lc., M.A.",
+   "jumlah": 54,
+   "kelompok": "induk",
+   "ustadz": "Fahmi Alfian, Lc., M.A.",
+   "ustadz_slug": "fahmi-alfian",
+   "utama": true,
+   "sampul": null
+  },
+  {
+   "id": "PLc42U_gkZbw8",
+   "judul": "Semua Kajian | Ustaz Abdullah Azzam Bisri, Lc.",
+   "jumlah": 11,
+   "kelompok": "induk",
+   "ustadz": "Abdullah Azzam Bisri, Lc.",
+   "ustadz_slug": "abdullah-azzam-bisri",
+   "utama": true,
+   "sampul": null
+  },
+  {
+   "id": "PLcvf_aW5rb4o",
+   "judul": "Semua Kajian | Ustaz Usamah Maming, Lc., M.A.",
+   "jumlah": 20,
+   "kelompok": "induk",
+   "ustadz": "Usamah Maming, Lc., M.A.",
+   "ustadz_slug": "usamah-maming",
+   "utama": true,
+   "sampul": null
+  },
+  {
+   "id": "PLMZPorczRkmI",
+   "judul": "Semua Kajian | Ustaz Ridwan Nursalam, Lc., M.A., Ph.D.",
+   "jumlah": 30,
+   "kelompok": "induk",
+   "ustadz": "Ridwan Nursalam, Lc., M.A., Ph.D.",
+   "ustadz_slug": "ridwan-nursalam",
+   "utama": true,
+   "sampul": null
+  },
+  {
+   "id": "PLTIJsgO2_btg",
+   "judul": "Semua Kajian | Dr. Akrama Hatta, Lc., M.A.",
+   "jumlah": 1,
+   "kelompok": "induk",
+   "ustadz": "Dr. Akrama Hatta, Lc., M.A.",
+   "utama": true,
+   "sampul": null
+  },
+  {
+   "id": "PLcMX_MJKpko8",
+   "judul": "Semua Kajian | Dr. Eko Misbahuddin, Lc., M.A.",
+   "jumlah": 22,
+   "kelompok": "induk",
+   "ustadz": "Dr. Eko Misbahuddin, Lc., M.A.",
+   "utama": true,
+   "sampul": null,
+   "ustadz_slug": "abu-zulfa"
+  },
+  {
+   "id": "PLOKvhMY2e9fE",
+   "judul": "Semua Kajian | Ustaz Muhammad Fakhrurrazi Anshar, B.SH., M.A.",
+   "jumlah": 1,
+   "kelompok": "induk",
+   "ustadz": "Muhammad Fakhrurrazi Anshar, B.SH., M.A.",
+   "utama": true,
+   "sampul": null
+  },
+  {
+   "id": "PLWZ_y0C2kUps",
+   "judul": "Kajian Bersama",
+   "jumlah": 9,
+   "kelompok": "bersama",
+   "sampul": null
+  },
+  {
+   "id": "PLPAG2YxXsIc8",
+   "judul": "Semua Kajian Ramadan",
+   "jumlah": 87,
+   "kelompok": "musiman",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIhDK5kNS7UUpMvZ6Isj9DNi",
+   "judul": "Serial Puasa dan Ramadhan",
+   "jumlah": 8,
+   "kelompok": "musiman",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIhz-fYvFIqI4969eMPGNkBk",
+   "judul": "Serial Haji dan Umrah",
+   "jumlah": 0,
+   "kelompok": "musiman",
+   "sampul": null
+  },
+  {
+   "id": "PLP1RXmhHcU-o",
+   "judul": "Semua Kajian Dzulhijjah",
+   "jumlah": 32,
+   "kelompok": "musiman",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIieQb8w6rLxNUC8GHTrnpgU",
+   "judul": "Serial Bulan Muharram",
+   "jumlah": 0,
+   "kelompok": "musiman",
+   "sampul": null
+  },
+  {
+   "id": "PLRe9iJX5fZ9s",
+   "judul": "Semua Kajian Rabiulawal",
+   "jumlah": 3,
+   "kelompok": "musiman",
+   "sampul": null
+  },
+  {
+   "id": "PLaYGmkBjOLiE",
+   "judul": "Semua Kajian Syawal",
+   "jumlah": 9,
+   "kelompok": "musiman",
+   "sampul": null
+  },
+  {
+   "id": "PLI22oFQaSP_4",
+   "judul": "Semua Kajian Muharram",
+   "jumlah": 8,
+   "kelompok": "musiman",
+   "sampul": null
+  },
+  {
+   "id": "PLJ_Wt_KZ0NLQ",
+   "judul": "Semua Kajian Haji dan Umrah",
+   "jumlah": 24,
+   "kelompok": "musiman",
+   "sampul": null
+  },
+  {
+   "id": "PLG79UQY66tWw",
+   "judul": "Semua Kajian Rajab",
+   "jumlah": 15,
+   "kelompok": "musiman",
+   "sampul": null
+  },
+  {
+   "id": "PLImG88iuPYZ0",
+   "judul": "Semua Kajian Syakban",
+   "jumlah": 14,
+   "kelompok": "musiman",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIg00W-ro_220JQ2YnVlzMUM",
+   "judul": "KAJIAN SPESIAL MENYAMBUT RAMADAN",
+   "jumlah": 0,
+   "kelompok": "musiman",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIhWptxQgRgyHqBX6sGNq9QF",
+   "judul": "Serial Bulan Syawal",
+   "jumlah": 0,
+   "kelompok": "musiman",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIiCJiaTclpmhAQlgfc96tRg",
+   "judul": "Serial Bulan Dzulhijjah",
+   "jumlah": 0,
+   "kelompok": "musiman",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIhF_iw4BrsWA-GyhQq3OWDa",
+   "judul": "KAJIAN SEPUTAR BULAN HARAM DAN HAJI",
+   "jumlah": 0,
+   "kelompok": "musiman",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIjhhLGSvNChFRbgMzBY_z3F",
+   "judul": "Kajian Ramadan 1447 H",
+   "jumlah": 0,
+   "kelompok": "musiman",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIiw3S2TvPdczFqpBd6dyBB6",
+   "judul": "Kajian Seputar Bulan dalam Islam",
+   "jumlah": 0,
+   "kelompok": "musiman",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIjmhGIGQAp_4evAuzQMudsh",
+   "judul": "Serial Bulan Rajab",
+   "jumlah": 0,
+   "kelompok": "musiman",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIiAr50KfykUsA30Z2MZHrV0",
+   "judul": "Serial Bulan Syakban",
+   "jumlah": 6,
+   "kelompok": "musiman",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIgAUP6NLZKvPS6jNaW98TVC",
+   "judul": "Serial Bulan Rabiulawal Cinta Rasulullah ﷺ",
+   "jumlah": 1,
+   "kelompok": "musiman",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIiFgVx_DLwnuX6PjsrD4tD1",
+   "judul": "Fikih Puasa Wanita Muslimah | Ustaz Maulana Laeda, Lc., M.A., Ph.D.",
+   "jumlah": 1,
+   "kelompok": "musiman",
+   "ustadz": "Maulana Laeda, Lc., M.A., Ph.D.",
+   "ustadz_slug": "maulana-laeda",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIggSKEoBjA2fmIcBhq6xT95",
+   "judul": "Serial Fatawa Puasa",
+   "jumlah": 24,
+   "kelompok": "musiman",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIj_wQyGThwJD8XWLuOGoBdj",
+   "judul": "Serial Fikih Puasa | Ustaz Nur Muhammad Iskandar, B.A., M.A.",
+   "jumlah": 3,
+   "kelompok": "musiman",
+   "ustadz": "Nur Muhammad Iskandar, B.A., M.A.",
+   "sampul": null,
+   "ustadz_slug": "nur-muhammad-iskandar"
+  },
+  {
+   "id": "PLGsEbktiqgvQ",
+   "judul": "Semua Kajian | Dr. Akram Yusuf al-Qawasmi",
+   "jumlah": 331,
+   "kelompok": "induk",
+   "ustadz": "Dr. Akram Yusuf al-Qawasmi",
+   "utama": true,
+   "sampul": null
+  },
+  {
+   "id": "PLUz4ODCUQSPk",
+   "judul": "Semua Kajian | Syekh Ahmad Al-Misry",
+   "jumlah": 9,
+   "kelompok": "induk",
+   "ustadz": "Syekh Ahmad Al-Misry",
+   "utama": true,
+   "sampul": null
+  },
+  {
+   "id": "PLZrnUs9UxjqY",
+   "judul": "Semua Kajian | Syaikh Abu Hisham Al Sonidy",
+   "jumlah": 1,
+   "kelompok": "induk",
+   "ustadz": "Syaikh Abu Hisham Al Sonidy",
+   "utama": true,
+   "sampul": null
+  },
+  {
+   "id": "PLF5TfLBNJhuU",
+   "judul": "Semua Kajian | Syekh Abdurrahman Asy-Syihri",
+   "jumlah": 19,
+   "kelompok": "induk",
+   "ustadz": "Syekh Abdurrahman Asy-Syihri",
+   "utama": true,
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIg9lUPmYvsnCr0tAZkt9rUf",
+   "judul": "شرح وتعليق على كتاب المهذب للإمام الشيرازي (تحقيق د. محمد الزحيلي) د. أكرم يوسف القواسمي",
+   "jumlah": 318,
+   "kelompok": "serial",
+   "ustadz": "Dr. Akram Yusuf al-Qawasmi",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIhH0lkgqRHOnkXCIQ8iHBz7",
+   "judul": "شرح مسائل الحج من فتح القريب للشيخ د. أكرم بن يوسف القواسمي",
+   "jumlah": 8,
+   "kelompok": "serial",
+   "ustadz": "Dr. Akram Yusuf al-Qawasmi",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIgHneUsxcsOdNqCJTNqY6L3",
+   "judul": "Syekh Abdurrahman Asy-Syihri",
+   "jumlah": 19,
+   "kelompok": "serial",
+   "ustadz": "Syekh Abdurrahman Asy-Syihri",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIjLbzZ7rGDJ0l0pmp7ehpej",
+   "judul": "اليوم العلمي",
+   "jumlah": 1,
+   "kelompok": "serial",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIgk_QuFdRe913jcqhy3j7PZ",
+   "judul": "Serial Fatawa Ramadan | Syekh Ahmad Al-Misry",
+   "jumlah": 7,
+   "kelompok": "serial",
+   "ustadz": "Syekh Ahmad Al-Misry",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIizzwRZ1TSpUdJVOCUhGpQ4",
+   "judul": "المدخل إلى مذهب الإمام الشافعي",
+   "jumlah": 3,
+   "kelompok": "serial",
+   "sampul": null
+  },
+  {
+   "id": "PL06pKp9jodIh4OsQhwfZqRX2m-PFZSX2E",
+   "judul": "Kegiatan Markaz Inayah",
+   "jumlah": 13,
+   "kelompok": "khusus",
+   "sampul": null
+  }
+ ]
+}
