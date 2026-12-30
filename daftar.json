@@ -1,0 +1,50 @@
+{
+ "duration_predictor": {
+  "n": 3700147,
+  "p": [
+   "https://cdn.jsdelivr.net/gh/markazinayah-hue/mi@ee9c28463bb96e29e93d6d248fe173f4e267a093/duration_predictor-0.bin"
+  ],
+  "h": "c3eb91414d5ff8a7a239b7fe9e34e7e2bf8a8140d8375ffb14718b1c639325db"
+ },
+ "text_encoder": {
+  "n": 36416150,
+  "p": [
+   "https://cdn.jsdelivr.net/gh/markazinayah-hue/mi@ee9c28463bb96e29e93d6d248fe173f4e267a093/text_encoder-0.bin",
+   "https://cdn.jsdelivr.net/gh/markazinayah-hue/mi@ee9c28463bb96e29e93d6d248fe173f4e267a093/text_encoder-1.bin"
+  ],
+  "h": "c7befd5ea8c3119769e8a6c1486c4edc6a3bc8365c67621c881bbb774b9902ff"
+ },
+ "vector_estimator": {
+  "n": 78400833,
+  "p": [
+   "https://cdn.jsdelivr.net/gh/markazinayah-hue/mi@4c5b6a004feedc611f80649350de77f46ea5c961/vector_estimator-0.bin",
+   "https://cdn.jsdelivr.net/gh/markazinayah-hue/mi@4c5b6a004feedc611f80649350de77f46ea5c961/vector_estimator-1.bin",
+   "https://cdn.jsdelivr.net/gh/markazinayah-hue/mi@e06a1f6f957325ef8c2b556fc49cf79e402e0f70/vector_estimator-2.bin",
+   "https://cdn.jsdelivr.net/gh/markazinayah-hue/mi@e06a1f6f957325ef8c2b556fc49cf79e402e0f70/vector_estimator-3.bin",
+   "https://cdn.jsdelivr.net/gh/markazinayah-hue/mi@e06a1f6f957325ef8c2b556fc49cf79e402e0f70/vector_estimator-4.bin"
+  ],
+  "h": "20cd86fa5c6effedfda0e7cffe5b0569ca401c440a0c3a1d72bf39286c0db3fd"
+ },
+ "vocoder": {
+  "n": 25991073,
+  "p": [
+   "https://cdn.jsdelivr.net/gh/markazinayah-hue/mi@4990b917f44945c026d69bf633d08bdf48419780/vocoder-0.bin",
+   "https://cdn.jsdelivr.net/gh/markazinayah-hue/mi@4990b917f44945c026d69bf633d08bdf48419780/vocoder-1.bin"
+  ],
+  "h": "e923d60f53f95eb1ce235f1dc33ec56d9c057823c96fa6f8acf98f32b0da6152"
+ },
+ "voice": {
+  "n": 517168,
+  "p": [
+   "https://cdn.jsdelivr.net/gh/markazinayah-hue/mi@ee9c28463bb96e29e93d6d248fe173f4e267a093/voice-0.bin"
+  ],
+  "h": "67d5209b0ee8ce6c74105ffbe12fe6a7628aea3b4ba2fcb308a4a67938a93ce8"
+ },
+ "unicode_indexer": {
+  "n": 262144,
+  "p": [
+   "https://cdn.jsdelivr.net/gh/markazinayah-hue/mi@ee9c28463bb96e29e93d6d248fe173f4e267a093/unicode_indexer-0.bin"
+  ],
+  "h": "8402ca48e5189a8950138580b0fff64db6f072f24ac07cd54ba8b2fbb9883b30"
+ }
+}
