@@ -131,7 +131,7 @@ const MesinReels = (() => {
         const ke = n, sk = K && ke === kini; let e = (K ? redup || o.pasti ? o.q + .5 : o.q - K[Math.min(o.gerak === 'baris' ? n - L.k.indexOf(k) : ke, K.length - 1)] + .14 : o.t - n * jeda) / (o.gerak === 'ketik' ? .12 : K ? .28 : .45); n++; if (!K && o.gerak === 'baris') e = (o.t - i * o.lama / T.br.length) / .6; if (e <= 0) return;
         const z = lembut(e), x = o.rtl ? x0 + L.w - k.x : x0 + k.x, kiri = o.rtl ? x - k.w : x; g.save();
         if (k.hi && o.stabilo) { g.globalAlpha *= 1; g.fillStyle = o.stabilo; const m = T.u * .1; g.beginPath(); g.moveTo(kiri - m, y - T.u * .72); g.lineTo(kiri - m + (k.w + 2 * m) * z, y - T.u * .78); g.lineTo(kiri - m + (k.w + 2 * m) * z, y + T.u * .2); g.lineTo(kiri - m, y + T.u * .24); g.fill(); }
-        if (sk && o.sorot === 'kotak') { const m = T.u * .13; g.fillStyle = o.aksen; kotak(g, kiri - m, y - T.u * .86, k.w + 2 * m, T.u * 1.16, T.u * .2); g.fill(); }
+        if (sk && o.sorot === 'kotak') { const m = T.u * .1; g.fillStyle = o.aksen; kotak(g, kiri - m, y - T.u * .86, k.w + 2 * m, T.u * 1.16, T.u * .2); g.fill(); }
         if (K && redup && ke > kini && o.q < K[K.length - 1]) g.globalAlpha *= .34;
         g.fillStyle = sk ? (o.sorot === 'kotak' ? o.lawan : o.aksen) : k.hi ? o.aksen : o.warna;
         if (sk && o.sorot !== 'kotak') { g.translate(0, -T.u * .04); }
@@ -146,7 +146,7 @@ const MesinReels = (() => {
         else if (o.gerak === 'buka' && o.gaya !== 'pijar') { g.beginPath(); g.rect(o.rtl ? kiri + k.w * (1 - z) - 10 : kiri - 10, y - T.u * 1.5, k.w * z + 20, T.u * 2.4); g.clip(); }
         else if (o.gerak === 'pudar') g.globalAlpha *= jepit(e * .8);
         else if (o.gerak === 'naik') { g.translate(0, (1 - z) * 42); g.globalAlpha *= z; }
-        if (o.gaya === 'bayang') { g.shadowColor = '#000000a0'; g.shadowBlur = T.u * .18; g.shadowOffsetY = T.u * .06; } else if (o.gaya === 'tepi') { g.strokeStyle = o.lawan; g.lineWidth = T.u * .13; g.lineJoin = 'round'; g.strokeText(k.s, x, y); } else if (o.gaya === 'timbul') { const n = Math.max(4, Math.round(T.u * .1)), f = g.fillStyle; g.fillStyle = o.sisi; for (let d = n; d > 0; d -= 1.5) g.fillText(k.s, x + d * .8, y + d); g.fillStyle = f; } else if (o.gaya === 'pijar') { g.shadowColor = o.aksen; g.shadowBlur = T.u * .35; }
+        if (sk && o.sorot === 'kotak') { /* di dalam kotak, tulisannya polos supaya jelas */ } else if (o.gaya === 'bayang') { g.shadowColor = '#000000a0'; g.shadowBlur = T.u * .18; g.shadowOffsetY = T.u * .06; } else if (o.gaya === 'tepi') { g.strokeStyle = o.lawan; g.lineWidth = T.u * .13; g.lineJoin = 'round'; g.strokeText(k.s, x, y); } else if (o.gaya === 'timbul') { const n = Math.max(4, Math.round(T.u * .1)), f = g.fillStyle; g.fillStyle = o.sisi; for (let d = n; d > 0; d -= 1.5) g.fillText(k.s, x + d * .8, y + d); g.fillStyle = f; } else if (o.gaya === 'pijar') { g.shadowColor = o.aksen; g.shadowBlur = T.u * .35; }
         g.fillText(k.s, x, y);
         if (k.hi && o.garis) { g.strokeStyle = o.aksen; g.lineWidth = 6; g.lineCap = 'round'; g.beginPath(); g.moveTo(kiri, y + T.u * .2); g.quadraticCurveTo(kiri + k.w * z / 2, y + T.u * .3, kiri + k.w * z, y + T.u * .18); g.stroke(); }
         g.restore();
