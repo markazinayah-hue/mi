@@ -896,9 +896,8 @@ const SuaraReels = (() => {
   tb.forEach((b, i) => { const c = b.cloneNode(true); c.removeAttribute('role'); c.onclick = () => { bukaTab(i); requestAnimationFrame(() => scrollBy(0, pn[i].getBoundingClientRect().top - tinggiLekat() - 8)); }; $('tabs2').append(c); });
   tb.forEach((b, i) => { b.onclick = () => bukaTab(i); b.onkeydown = e => { const d = { ArrowRight: 1, ArrowLeft: -1 }[e.key]; if (d) { const k = (i + d + tb.length) % tb.length; bukaTab(k); tb[k].focus(); } }; });
   /* di HP: pratinjau kecil, tombol utama, dan tab menempel di atas selama pengaturan terlihat */
-  let kLihat = true, pLihat = false; const lekat = () => { const a = !$('mini').hidden, b = !kLihat && pLihat && innerWidth < 860; if (a === b) return; $('mini').hidden = !b; if (b) lukis(); };
-  new IntersectionObserver(e => { const x = e[e.length - 1]; kLihat = x.isIntersecting || x.boundingClientRect.top > 0; lekat(); }, { threshold: .25 }).observe(kanvas);
-  new IntersectionObserver(e => { pLihat = e[e.length - 1].isIntersecting; lekat(); }, { rootMargin: '-300px 0px 0px 0px' }).observe(document.querySelector('#mi-reels .kanan')); addEventListener('resize', lekat);
+  let tl_ = 0; const kananE = document.querySelector('#mi-reels .kanan'), lekat = () => { tl_ = 0; const k = kanvas.getBoundingClientRect(), p = kananE.getBoundingClientRect(), b = innerWidth < 860 && k.bottom - k.height * .25 < 0 && p.bottom > 300; if (b === !$('mini').hidden) return; $('mini').hidden = !b; if (b) lukis(); }, cekLekat = () => { if (!tl_) tl_ = requestAnimationFrame(lekat); };
+  addEventListener('scroll', cekLekat, { passive: true }); addEventListener('resize', cekLekat); new ResizeObserver(cekLekat).observe(kananE); cekLekat();
   $('mbesar').onclick = () => keHasil(); $('mputar').onclick = putar; $('macak').onclick = () => $('acak').click(); $('mbuat').onclick = () => { $('buat').scrollIntoView({ block: 'center' }); $('buat').click(); };
 
   /* ---------- Mulai ---------- */
